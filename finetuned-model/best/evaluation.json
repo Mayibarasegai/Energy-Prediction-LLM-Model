@@ -1,0 +1,25 @@
+{
+  "score": 0.4542104253344267,
+  "tasks": {
+    "forecast": {
+      "nll": 0.6397498345863052,
+      "examples": 16,
+      "tokens": 171
+    },
+    "numerical": {
+      "nll": 0.2843073651609981,
+      "examples": 16,
+      "tokens": 327
+    },
+    "scenario": {
+      "nll": 0.19847833063555823,
+      "examples": 16,
+      "tokens": 946
+    },
+    "qa": {
+      "nll": 0.6943061709548453,
+      "examples": 16,
+      "tokens": 736
+    }
+  }
+}

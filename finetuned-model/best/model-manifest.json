@@ -1,0 +1,39 @@
+{
+  "name": "EnQW",
+  "base_model": "Qwen/Qwen3.5-9B",
+  "training_completed_step": 32734,
+  "selected_step": 20200,
+  "validation_nll": 0.4542104253344267,
+  "deployment_base": {
+    "format": "Q4_K_M GGUF",
+    "url": "https://huggingface.co/lmstudio-community/Qwen3.5-9B-GGUF/resolve/1379f25c6b505a3fc737bd7818cb09389cf807c1/Qwen3.5-9B-Q4_K_M.gguf",
+    "sha256": "cd76ec205963b3b33350093e6904d9de16c4e666fd104e1f632d25c7f15f2a13"
+  },
+  "files": [
+    {
+      "path": "adapter_config.json",
+      "bytes": 1105,
+      "sha256": "58954e07f34f34856b39de979a9507b5967b8a3952675e955b70b48e1f998c2a"
+    },
+    {
+      "path": "adapter_model.safetensors",
+      "bytes": 5113688,
+      "sha256": "17bffc281ab072330a50ab0eeda7373bcbd44745ef715b6427b588720a4143d1"
+    },
+    {
+      "path": "evaluation.json",
+      "bytes": 470,
+      "sha256": "0f214736e687d71a7df2a5580a9db15fda62a0fd6668b47e314f21f8b9365f9f"
+    },
+    {
+      "path": "gguf/energy-lora-20200-17bffc281a.gguf",
+      "bytes": 2557120,
+      "sha256": "ba79209629e102655db5ddb67a950776dfd42b3a7e84a7621317758d27e0dfd2"
+    },
+    {
+      "path": "selection.json",
+      "bytes": 146,
+      "sha256": "417a9682a9e9601dbcce3e7819c1950eed18288bb318af19d55af17cab903179"
+    }
+  ]
+}
