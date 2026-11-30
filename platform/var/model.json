@@ -1,0 +1,10 @@
+{
+  "model": "Qwen3.5-9B",
+  "step": 20200,
+  "score": 0.4542104253344267,
+  "adapter_sha256": "17bffc281ab072330a50ab0eeda7373bcbd44745ef715b6427b588720a4143d1",
+  "base_sha256": "cd76ec205963b3b33350093e6904d9de16c4e666fd104e1f632d25c7f15f2a13",
+  "base_format": "Q4_K_M GGUF",
+  "adapter_file": "energy-lora-20200-17bffc281a.gguf",
+  "gguf_sha256": "ba79209629e102655db5ddb67a950776dfd42b3a7e84a7621317758d27e0dfd2"
+}

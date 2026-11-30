@@ -1,0 +1,22 @@
+Exception in thread Thread-2 (_readerthread):
+Traceback (most recent call last):
+  File "D:\Anaconda3\envs\ai_scientist\Lib\threading.py", line 1045, in _bootstrap_inner
+    self.run()
+  File "D:\Anaconda3\envs\ai_scientist\Lib\threading.py", line 982, in run
+    self._target(*self._args, **self._kwargs)
+  File "D:\Anaconda3\envs\ai_scientist\Lib\subprocess.py", line 1599, in _readerthread
+    buffer.append(fh.read())
+                  ^^^^^^^^^
+  File "<frozen codecs>", line 322, in decode
+UnicodeDecodeError: 'utf-8' codec can't decode byte 0xb2 in position 7: invalid start byte
+W1126 19:05:41.777000 40376 site-packages\torch\utils\flop_counter.py:29] triton not found; flop counting will not work for triton kernels
+The fast path is not available because one of the required library is not installed. Falling back to torch implementation. To install follow https://github.com/fla-org/flash-linear-attention#installation and https://github.com/Dao-AILab/causal-conv1d
+H:\Case-Energy Prediction\finetuned-model\runtime\py311\bitsandbytes\backends\cuda\ops.py:213: FutureWarning: _check_is_size will be removed in a future PyTorch release along with guard_size_oblivious.     Use _check(i >= 0) instead.
+  torch._check_is_size(blocksize)
+Traceback (most recent call last):
+  File "H:\Case-Energy Prediction\finetuned-model\train.py", line 496, in <module>
+    train(args.smoke)
+  File "H:\Case-Energy Prediction\finetuned-model\train.py", line 457, in train
+    master.grad = gpu.grad.detach().cpu() if gpu.grad is not None else None
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: [enforce fail at alloc_cpu.cpp:117] data. DefaultCPUAllocator: not enough memory: you tried to allocate 786432 bytes.

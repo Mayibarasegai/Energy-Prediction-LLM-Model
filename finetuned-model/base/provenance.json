@@ -1,0 +1,7 @@
+{
+  "original_model": "Qwen/Qwen3.5-9B",
+  "repository": "techwithsergiu/Qwen3.5-text-9B-bnb-4bit",
+  "revision": "220c703421073067939e7ad5cd733b5a85e07118",
+  "sha256": "bc488058e3c236a104f503d06ac7347741a3e94da6c176efd3e1b4a0324c96a3",
+  "quantization": "NF4 double quant, text-only"
+}

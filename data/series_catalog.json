@@ -1,0 +1,512 @@
+{
+  "EER_EPD2DC_PF4_Y05LA_DPG": {
+    "name": "Weekly Los Angeles, CA Ultra-Low Sulfur CARB Diesel Spot Price",
+    "unit": "Dollars per Gallon",
+    "frequency": "weekly",
+    "family": "spot",
+    "source": "https://www.eia.gov/dnav/pet/xls/PET_PRI_SPT_S1_W.xls",
+    "first": "1996-04-26",
+    "last": "2026-11-20",
+    "n": 1327
+  },
+  "EER_EPD2DXL0_PF4_RGC_DPG": {
+    "name": "Weekly U.S. Gulf Coast Ultra-Low Sulfur No 2 Diesel Spot Price",
+    "unit": "Dollars per Gallon",
+    "frequency": "weekly",
+    "family": "spot",
+    "source": "https://www.eia.gov/dnav/pet/xls/PET_PRI_SPT_S1_W.xls",
+    "first": "2006-06-16",
+    "last": "2026-11-20",
+    "n": 1065
+  },
+  "EER_EPD2DXL0_PF4_Y35NY_DPG": {
+    "name": "Weekly New York Harbor Ultra-Low Sulfur No 2 Diesel Spot Price",
+    "unit": "Dollars per Gallon",
+    "frequency": "weekly",
+    "family": "spot",
+    "source": "https://www.eia.gov/dnav/pet/xls/PET_PRI_SPT_S1_W.xls",
+    "first": "2006-06-16",
+    "last": "2026-11-20",
+    "n": 1067
+  },
+  "EER_EPD2F_PF4_Y35NY_DPG": {
+    "name": "Weekly New York Harbor No. 2 Heating Oil Spot Price FOB",
+    "unit": "Dollars per Gallon",
+    "frequency": "weekly",
+    "family": "spot",
+    "source": "https://www.eia.gov/dnav/pet/xls/PET_PRI_SPT_S1_W.xls",
+    "first": "1986-06-06",
+    "last": "2026-11-20",
+    "n": 2024
+  },
+  "EER_EPJK_PF4_RGC_DPG": {
+    "name": "Weekly U.S. Gulf Coast Kerosene-Type Jet Fuel Spot Price FOB",
+    "unit": "Dollars per Gallon",
+    "frequency": "weekly",
+    "family": "spot",
+    "source": "https://www.eia.gov/dnav/pet/xls/PET_PRI_SPT_S1_W.xls",
+    "first": "1990-04-06",
+    "last": "2026-11-20",
+    "n": 1851
+  },
+  "EER_EPLLPA_PF4_Y44MB_DPG": {
+    "name": "Weekly Mont Belvieu, TX Propane Spot Price FOB",
+    "unit": "Dollars per Gallon",
+    "frequency": "weekly",
+    "family": "spot",
+    "source": "https://www.eia.gov/dnav/pet/xls/PET_PRI_SPT_S1_W.xls",
+    "first": "1992-07-03",
+    "last": "2026-11-20",
+    "n": 1727
+  },
+  "EER_EPMRR_PF4_Y05LA_DPG": {
+    "name": "Weekly Los Angeles Reformulated RBOB Regular Gasoline Spot Price",
+    "unit": "Dollars per Gallon",
+    "frequency": "weekly",
+    "family": "spot",
+    "source": "https://www.eia.gov/dnav/pet/xls/PET_PRI_SPT_S1_W.xls",
+    "first": "2003-09-26",
+    "last": "2026-11-20",
+    "n": 1209
+  },
+  "EER_EPMRU_PF4_RGC_DPG": {
+    "name": "Weekly U.S. Gulf Coast Conventional Gasoline Regular Spot Price FOB",
+    "unit": "Dollars per Gallon",
+    "frequency": "weekly",
+    "family": "spot",
+    "source": "https://www.eia.gov/dnav/pet/xls/PET_PRI_SPT_S1_W.xls",
+    "first": "1986-06-06",
+    "last": "2026-11-20",
+    "n": 2038
+  },
+  "EER_EPMRU_PF4_Y35NY_DPG": {
+    "name": "Weekly New York Harbor Conventional Gasoline Regular Spot Price FOB",
+    "unit": "Dollars per Gallon",
+    "frequency": "weekly",
+    "family": "spot",
+    "source": "https://www.eia.gov/dnav/pet/xls/PET_PRI_SPT_S1_W.xls",
+    "first": "1986-06-06",
+    "last": "2026-11-20",
+    "n": 2066
+  },
+  "EMD_EPD2D_PTE_NUS_DPG": {
+    "name": "Weekly U.S. No 2 Diesel Retail Prices",
+    "unit": "Dollars per Gallon",
+    "frequency": "weekly",
+    "family": "retail diesel",
+    "source": "https://www.eia.gov/petroleum/gasdiesel/xls/psw18vwall.xls",
+    "first": "1994-03-21",
+    "last": "2026-11-23",
+    "n": 1706
+  },
+  "EMD_EPD2D_PTE_R10_DPG": {
+    "name": "Weekly East Coast No 2 Diesel Retail Prices",
+    "unit": "Dollars per Gallon",
+    "frequency": "weekly",
+    "family": "retail diesel",
+    "source": "https://www.eia.gov/petroleum/gasdiesel/xls/psw18vwall.xls",
+    "first": "1994-03-21",
+    "last": "2026-11-23",
+    "n": 1706
+  },
+  "EMD_EPD2D_PTE_R1X_DPG": {
+    "name": "Weekly New England (PADD 1A) No 2 Diesel Retail Prices",
+    "unit": "Dollars per Gallon",
+    "frequency": "weekly",
+    "family": "retail diesel",
+    "source": "https://www.eia.gov/petroleum/gasdiesel/xls/psw18vwall.xls",
+    "first": "1997-05-26",
+    "last": "2026-11-23",
+    "n": 1540
+  },
+  "EMD_EPD2D_PTE_R1Y_DPG": {
+    "name": "Weekly Central Atlantic (PADD 1B) No 2 Diesel Retail Prices",
+    "unit": "Dollars per Gallon",
+    "frequency": "weekly",
+    "family": "retail diesel",
+    "source": "https://www.eia.gov/petroleum/gasdiesel/xls/psw18vwall.xls",
+    "first": "1997-05-26",
+    "last": "2026-11-23",
+    "n": 1540
+  },
+  "EMD_EPD2D_PTE_R1Z_DPG": {
+    "name": "Weekly Lower Atlantic (PADD 1C) No 2 Diesel Retail Prices",
+    "unit": "Dollars per Gallon",
+    "frequency": "weekly",
+    "family": "retail diesel",
+    "source": "https://www.eia.gov/petroleum/gasdiesel/xls/psw18vwall.xls",
+    "first": "1997-05-26",
+    "last": "2026-11-23",
+    "n": 1540
+  },
+  "EMD_EPD2D_PTE_R20_DPG": {
+    "name": "Weekly Midwest No 2 Diesel Retail Prices",
+    "unit": "Dollars per Gallon",
+    "frequency": "weekly",
+    "family": "retail diesel",
+    "source": "https://www.eia.gov/petroleum/gasdiesel/xls/psw18vwall.xls",
+    "first": "1994-03-21",
+    "last": "2026-11-23",
+    "n": 1706
+  },
+  "EMD_EPD2D_PTE_R30_DPG": {
+    "name": "Weekly Gulf Coast No 2 Diesel Retail Prices",
+    "unit": "Dollars per Gallon",
+    "frequency": "weekly",
+    "family": "retail diesel",
+    "source": "https://www.eia.gov/petroleum/gasdiesel/xls/psw18vwall.xls",
+    "first": "1994-03-21",
+    "last": "2026-11-23",
+    "n": 1706
+  },
+  "EMD_EPD2D_PTE_R40_DPG": {
+    "name": "Weekly Rocky Mountain No 2 Diesel Retail Prices",
+    "unit": "Dollars per Gallon",
+    "frequency": "weekly",
+    "family": "retail diesel",
+    "source": "https://www.eia.gov/petroleum/gasdiesel/xls/psw18vwall.xls",
+    "first": "1994-03-21",
+    "last": "2026-11-23",
+    "n": 1706
+  },
+  "EMD_EPD2D_PTE_R50_DPG": {
+    "name": "Weekly West Coast No 2 Diesel Retail Prices",
+    "unit": "Dollars per Gallon",
+    "frequency": "weekly",
+    "family": "retail diesel",
+    "source": "https://www.eia.gov/petroleum/gasdiesel/xls/psw18vwall.xls",
+    "first": "1994-03-21",
+    "last": "2026-11-23",
+    "n": 1706
+  },
+  "EMD_EPD2D_PTE_R5XCA_DPG": {
+    "name": "Weekly West Coast (PADD 5) Except California No 2 Diesel Retail Prices",
+    "unit": "Dollars per Gallon",
+    "frequency": "weekly",
+    "family": "retail diesel",
+    "source": "https://www.eia.gov/petroleum/gasdiesel/xls/psw18vwall.xls",
+    "first": "2011-12-12",
+    "last": "2026-11-23",
+    "n": 781
+  },
+  "EMD_EPD2D_PTE_SCA_DPG": {
+    "name": "Weekly California No 2 Diesel Retail Prices",
+    "unit": "Dollars per Gallon",
+    "frequency": "weekly",
+    "family": "retail diesel",
+    "source": "https://www.eia.gov/petroleum/gasdiesel/xls/psw18vwall.xls",
+    "first": "1995-07-03",
+    "last": "2026-11-23",
+    "n": 1639
+  },
+  "EMM_EPMR_PTE_NUS_DPG": {
+    "name": "Weekly U.S. Regular All Formulations Retail Gasoline Prices",
+    "unit": "Dollars per Gallon",
+    "frequency": "weekly",
+    "family": "retail gasoline",
+    "source": "https://www.eia.gov/petroleum/gasdiesel/xls/pswrgvwall.xls",
+    "first": "1990-08-20",
+    "last": "2026-11-23",
+    "n": 1887
+  },
+  "EMM_EPMR_PTE_R10_DPG": {
+    "name": "Weekly East Coast Regular All Formulations Retail Gasoline Prices",
+    "unit": "Dollars per Gallon",
+    "frequency": "weekly",
+    "family": "retail gasoline",
+    "source": "https://www.eia.gov/petroleum/gasdiesel/xls/pswrgvwall.xls",
+    "first": "1992-05-11",
+    "last": "2026-11-23",
+    "n": 1803
+  },
+  "EMM_EPMR_PTE_R20_DPG": {
+    "name": "Weekly Midwest Regular All Formulations Retail Gasoline Prices",
+    "unit": "Dollars per Gallon",
+    "frequency": "weekly",
+    "family": "retail gasoline",
+    "source": "https://www.eia.gov/petroleum/gasdiesel/xls/pswrgvwall.xls",
+    "first": "1992-05-11",
+    "last": "2026-11-23",
+    "n": 1803
+  },
+  "EMM_EPMR_PTE_R30_DPG": {
+    "name": "Weekly Gulf Coast Regular All Formulations Retail Gasoline Prices",
+    "unit": "Dollars per Gallon",
+    "frequency": "weekly",
+    "family": "retail gasoline",
+    "source": "https://www.eia.gov/petroleum/gasdiesel/xls/pswrgvwall.xls",
+    "first": "1992-05-11",
+    "last": "2026-11-23",
+    "n": 1803
+  },
+  "EMM_EPMR_PTE_R40_DPG": {
+    "name": "Weekly Rocky Mountain Regular All Formulations Retail Gasoline Prices",
+    "unit": "Dollars per Gallon",
+    "frequency": "weekly",
+    "family": "retail gasoline",
+    "source": "https://www.eia.gov/petroleum/gasdiesel/xls/pswrgvwall.xls",
+    "first": "1992-05-11",
+    "last": "2026-11-23",
+    "n": 1803
+  },
+  "EMM_EPMR_PTE_R50_DPG": {
+    "name": "Weekly West Coast Regular All Formulations Retail Gasoline Prices",
+    "unit": "Dollars per Gallon",
+    "frequency": "weekly",
+    "family": "retail gasoline",
+    "source": "https://www.eia.gov/petroleum/gasdiesel/xls/pswrgvwall.xls",
+    "first": "1992-05-11",
+    "last": "2026-11-23",
+    "n": 1803
+  },
+  "EMM_EPMR_PTE_SCA_DPG": {
+    "name": "Weekly California Regular All Formulations Retail Gasoline Prices",
+    "unit": "Dollars per Gallon",
+    "frequency": "weekly",
+    "family": "retail gasoline",
+    "source": "https://www.eia.gov/petroleum/gasdiesel/xls/pswrgvwall.xls",
+    "first": "2000-05-22",
+    "last": "2026-11-23",
+    "n": 1384
+  },
+  "RBRTE": {
+    "name": "Weekly Europe Brent Spot Price FOB",
+    "unit": "Dollars per Barrel",
+    "frequency": "weekly",
+    "family": "spot",
+    "source": "https://www.eia.gov/dnav/pet/xls/PET_PRI_SPT_S1_W.xls",
+    "first": "1987-05-15",
+    "last": "2026-11-20",
+    "n": 2060
+  },
+  "RNGWHHD": {
+    "name": "Weekly Henry Hub Natural Gas Spot Price",
+    "unit": "Dollars per Million Btu",
+    "frequency": "weekly",
+    "family": "spot gas",
+    "source": "https://www.eia.gov/dnav/ng/hist_xls/RNGWHHDw.xls",
+    "first": "1997-01-10",
+    "last": "2026-11-20",
+    "n": 1558
+  },
+  "RWTC": {
+    "name": "Weekly Cushing, OK WTI Spot Price FOB",
+    "unit": "Dollars per Barrel",
+    "frequency": "weekly",
+    "family": "spot",
+    "source": "https://www.eia.gov/dnav/pet/xls/PET_PRI_SPT_S1_W.xls",
+    "first": "1986-01-03",
+    "last": "2026-11-20",
+    "n": 2113
+  },
+  "WB_ALUMINUM": {
+    "name": "Aluminum",
+    "unit": "$/mt",
+    "frequency": "monthly",
+    "family": "Pink Sheet commodities",
+    "source": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
+    "first": "1960-01-31",
+    "last": "2026-10-31",
+    "n": 802
+  },
+  "WB_COAL_AUSTRALIAN": {
+    "name": "Coal, Australian",
+    "unit": "$/mt",
+    "frequency": "monthly",
+    "family": "Pink Sheet energy",
+    "source": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
+    "first": "1970-01-31",
+    "last": "2026-10-31",
+    "n": 682
+  },
+  "WB_COAL_SOUTH_AFRICAN": {
+    "name": "Coal, South African",
+    "unit": "$/mt",
+    "frequency": "monthly",
+    "family": "Pink Sheet energy",
+    "source": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
+    "first": "1984-01-31",
+    "last": "2026-10-31",
+    "n": 514
+  },
+  "WB_COPPER": {
+    "name": "Copper",
+    "unit": "$/mt",
+    "frequency": "monthly",
+    "family": "Pink Sheet commodities",
+    "source": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
+    "first": "1960-01-31",
+    "last": "2026-10-31",
+    "n": 802
+  },
+  "WB_CRUDE_OIL_AVERAGE": {
+    "name": "Crude oil, average",
+    "unit": "$/bbl",
+    "frequency": "monthly",
+    "family": "Pink Sheet energy",
+    "source": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
+    "first": "1960-01-31",
+    "last": "2026-10-31",
+    "n": 802
+  },
+  "WB_CRUDE_OIL_BRENT": {
+    "name": "Crude oil, Brent",
+    "unit": "$/bbl",
+    "frequency": "monthly",
+    "family": "Pink Sheet energy",
+    "source": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
+    "first": "1960-01-31",
+    "last": "2026-10-31",
+    "n": 802
+  },
+  "WB_CRUDE_OIL_DUBAI": {
+    "name": "Crude oil, Dubai",
+    "unit": "$/bbl",
+    "frequency": "monthly",
+    "family": "Pink Sheet energy",
+    "source": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
+    "first": "1960-01-31",
+    "last": "2026-10-31",
+    "n": 802
+  },
+  "WB_CRUDE_OIL_WTI": {
+    "name": "Crude oil, WTI",
+    "unit": "$/bbl",
+    "frequency": "monthly",
+    "family": "Pink Sheet energy",
+    "source": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
+    "first": "1982-01-31",
+    "last": "2026-10-31",
+    "n": 538
+  },
+  "WB_GOLD": {
+    "name": "Gold",
+    "unit": "$/troy oz",
+    "frequency": "monthly",
+    "family": "Pink Sheet commodities",
+    "source": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
+    "first": "1960-01-31",
+    "last": "2026-10-31",
+    "n": 802
+  },
+  "WB_IRON_ORE_CFR_SPOT": {
+    "name": "Iron ore, cfr spot",
+    "unit": "$/dmtu",
+    "frequency": "monthly",
+    "family": "Pink Sheet commodities",
+    "source": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
+    "first": "1960-01-31",
+    "last": "2026-10-31",
+    "n": 802
+  },
+  "WB_LIQUEFIED_NATURAL_GAS_JAPAN": {
+    "name": "Liquefied natural gas, Japan",
+    "unit": "$/mmbtu",
+    "frequency": "monthly",
+    "family": "Pink Sheet energy",
+    "source": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
+    "first": "1977-01-31",
+    "last": "2026-10-31",
+    "n": 598
+  },
+  "WB_MAIZE": {
+    "name": "Maize",
+    "unit": "$/mt",
+    "frequency": "monthly",
+    "family": "Pink Sheet commodities",
+    "source": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
+    "first": "1960-01-31",
+    "last": "2026-10-31",
+    "n": 802
+  },
+  "WB_NATURAL_GAS_EUROPE": {
+    "name": "Natural gas, Europe",
+    "unit": "$/mmbtu",
+    "frequency": "monthly",
+    "family": "Pink Sheet energy",
+    "source": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
+    "first": "1960-01-31",
+    "last": "2026-10-31",
+    "n": 802
+  },
+  "WB_NATURAL_GAS_INDEX": {
+    "name": "Natural gas index",
+    "unit": "2010=100",
+    "frequency": "monthly",
+    "family": "Pink Sheet energy",
+    "source": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
+    "first": "1977-01-31",
+    "last": "2026-10-31",
+    "n": 598
+  },
+  "WB_NATURAL_GAS_US": {
+    "name": "Natural gas, US",
+    "unit": "$/mmbtu",
+    "frequency": "monthly",
+    "family": "Pink Sheet energy",
+    "source": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
+    "first": "1960-01-31",
+    "last": "2026-10-31",
+    "n": 802
+  },
+  "WB_SILVER": {
+    "name": "Silver",
+    "unit": "$/troy oz",
+    "frequency": "monthly",
+    "family": "Pink Sheet commodities",
+    "source": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
+    "first": "1960-01-31",
+    "last": "2026-10-31",
+    "n": 802
+  },
+  "WB_WHEAT_US_HRW": {
+    "name": "Wheat, US HRW",
+    "unit": "$/mt",
+    "frequency": "monthly",
+    "family": "Pink Sheet commodities",
+    "source": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
+    "first": "1960-01-31",
+    "last": "2026-10-31",
+    "n": 802
+  },
+  "WDIEXUS2": {
+    "name": "Weekly U.S. Exports of Total Distillate",
+    "unit": "Thousand Barrels per Day",
+    "frequency": "weekly",
+    "family": "fundamentals",
+    "source": "https://www.eia.gov/dnav/pet/hist_xls/WDIEXUS2w.xls",
+    "first": "2010-06-04",
+    "last": "2026-11-20",
+    "n": 860
+  },
+  "WDISTUS1": {
+    "name": "Weekly U.S. Ending Stocks of Distillate Fuel Oil",
+    "unit": "Thousand Barrels",
+    "frequency": "weekly",
+    "family": "fundamentals",
+    "source": "https://www.eia.gov/dnav/pet/hist_xls/WDISTUS1w.xls",
+    "first": "1982-08-20",
+    "last": "2026-11-20",
+    "n": 2304
+  },
+  "WDIUPUS2": {
+    "name": "Weekly U.S. Product Supplied of Distillate Fuel Oil",
+    "unit": "Thousand Barrels per Day",
+    "frequency": "weekly",
+    "family": "fundamentals",
+    "source": "https://www.eia.gov/dnav/pet/hist_xls/WDIUPUS2w.xls",
+    "first": "1991-02-08",
+    "last": "2026-11-20",
+    "n": 1868
+  },
+  "WPULEUS3": {
+    "name": "Weekly U.S. Percent Utilization of Refinery Operable Capacity",
+    "unit": "Percent",
+    "frequency": "weekly",
+    "family": "fundamentals",
+    "source": "https://www.eia.gov/dnav/pet/hist_xls/WPULEUS3w.xls",
+    "first": "1990-11-02",
+    "last": "2026-11-20",
+    "n": 1882
+  }
+}

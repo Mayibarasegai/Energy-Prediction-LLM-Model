@@ -1,0 +1,11 @@
+__pycache__/
+.venv/
+models/*.gguf
+models/*.download
+models/*.ranges.json
+runtime/
+data/raw/
+data/corpus/*.jsonl
+platform/var/
+
+.release-downloads/

@@ -1,0 +1,19 @@
+{
+  "series_id": "EER_EPD2DXL0_PF4_Y35NY_DPG",
+  "name": "Weekly New York Harbor Ultra-Low Sulfur No 2 Diesel Spot Price",
+  "source": "https://www.eia.gov/dnav/pet/xls/PET_PRI_SPT_S1_W.xls",
+  "as_of": "2026-11-20",
+  "latest_input": "2026-11-06",
+  "target_date": "2026-12-18",
+  "horizon": 4,
+  "frequency": "weekly",
+  "unit": "Dollars per Gallon",
+  "selected_method": "persistence",
+  "price": 4.618,
+  "all_baselines": {
+    "persistence": 4.618,
+    "moving_average_4": 4.90075,
+    "ridge": 4.370164536733467
+  },
+  "model_explanation": "系统预测纽约港超低硫 2 号柴油现货价格将在 2026-12-18 达到 4.618 美元/加仑，该预测基于“持续性”方法得出。本地基线显示，采用持续性方法的预测值（4.618）与最新输入价格完全一致，而移动平均和岭回归基线则分别反映了 4.90075 和 4.370164536733467 的不同信号。"
+}

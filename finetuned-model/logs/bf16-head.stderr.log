@@ -1,0 +1,23 @@
+Exception in thread Thread-2 (_readerthread):
+Traceback (most recent call last):
+  File "D:\Anaconda3\envs\ai_scientist\Lib\threading.py", line 1045, in _bootstrap_inner
+    self.run()
+  File "D:\Anaconda3\envs\ai_scientist\Lib\threading.py", line 982, in run
+    self._target(*self._args, **self._kwargs)
+  File "D:\Anaconda3\envs\ai_scientist\Lib\subprocess.py", line 1599, in _readerthread
+    buffer.append(fh.read())
+                  ^^^^^^^^^
+  File "<frozen codecs>", line 322, in decode
+UnicodeDecodeError: 'utf-8' codec can't decode byte 0xb2 in position 7: invalid start byte
+W1126 18:49:43.950000 46332 site-packages\torch\utils\flop_counter.py:29] triton not found; flop counting will not work for triton kernels
+The fast path is not available because one of the required library is not installed. Falling back to torch implementation. To install follow https://github.com/fla-org/flash-linear-attention#installation and https://github.com/Dao-AILab/causal-conv1d
+Traceback (most recent call last):
+  File "H:\Case-Energy Prediction\finetuned-model\train.py", line 410, in <module>
+    train(args.smoke)
+  File "H:\Case-Energy Prediction\finetuned-model\train.py", line 303, in train
+    core, tokenizer = load_base()
+                      ^^^^^^^^^^^
+  File "H:\Case-Energy Prediction\finetuned-model\train.py", line 159, in load_base
+    value = torch.empty(mapped.shape, dtype=mapped.dtype, device=target)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 1.89 GiB. GPU 0 has a total capacity of 8.00 GiB of which 3.47 GiB is free. Of the allocated memory 3.32 GiB is allocated by PyTorch, and 81.79 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)

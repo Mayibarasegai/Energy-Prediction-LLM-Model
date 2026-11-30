@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="本地能源价格预测与市场研究工作台">
+  <title>能源研究台 · 市场预测</title>
+  <link rel="icon" type="image/svg+xml" href="/brand.svg">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" type="module"></script>
+</head>
+<body>
+  <svg class="symbol-bank" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 19V5m0 14h16M7 15l4-4 3 2 5-6"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5Zm-9 9 9 5 9-5M3 16l9 5 9-5"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M13 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9Zm0 0v6h6M8 13h8m-8 4h6"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="m8 5 7 7-7 7"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-4-4 4 4 4-4M5 15v5h14v-5"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="14" rx="2"/><path d="M4 10h16M10 10v9"/></symbol>
+    <symbol id="i-db" viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 2c.7 6 3.3 8.6 9 10-5.7 1.4-8.3 4-9 10-.7-6-3.3-8.6-9-10 5.7-1.4 8.3-4 9-10Z"/></symbol>
+    <symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 17V5m-5 5 5-5 5 5M4 16v4h16v-4"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="M12 19V5m-6 6 6-6 6 6"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="5.5"/><path d="m15 15 5 5"/></symbol>
+  </svg>
+  <div class="shell">
+    <aside class="sidebar" aria-label="能源品种与导航" data-aria-label="能源品种与导航">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true"><svg viewBox="0 0 36 36"><path d="M8 25 15 13l5 8 7-12"/><path d="M9 29h18"/></svg></div>
+        <div><strong data-i18n="能源研究台">能源研究台</strong><span>ENERGY DESK</span></div>
+      </div>
+      <nav class="navigation" aria-label="功能" data-aria-label="功能">
+        <button type="button" class="nav-btn selected" id="nav-market"><svg><use href="#i-chart"/></svg><span data-i18n="市场预测">市场预测</span></button>
+        <button type="button" class="nav-btn" id="nav-scenario"><svg><use href="#i-layers"/></svg><span data-i18n="情景研判">情景研判</span></button>
+        <button type="button" class="nav-btn" id="nav-upload"><svg><use href="#i-file"/></svg><span data-i18n="附件问答">附件问答</span></button>
+      </nav>
+      <div class="watch-heading"><h2 data-i18n="市场自选">市场自选</h2><button type="button" class="icon-button quiet" id="open-catalog" aria-label="浏览全部品种" data-aria-label="浏览全部品种"><svg><use href="#i-plus"/></svg></button></div>
+      <div class="watchlist" id="watchlist" aria-live="polite"></div>
+      <button class="browse-markets" type="button" id="browse-catalog"><span data-i18n="浏览全部品种">浏览全部品种</span><svg><use href="#i-arrow"/></svg></button>
+      <div class="sidebar-foot">
+        <svg><use href="#i-db"/></svg>
+        <div><strong data-i18n="本地历史数据">本地历史数据</strong><span data-i18n="EIA · 世界银行">EIA · 世界银行</span></div>
+      </div>
+    </aside>
+
+    <main class="main" id="main">
+      <header class="topbar">
+        <div class="breadcrumbs"><span data-i18n="研究工作台">研究工作台</span><svg><use href="#i-arrow"/></svg><strong data-i18n="市场预测">市场预测</strong></div>
+        <div class="top-actions">
+          <button type="button" class="secondary button language-button" id="language" aria-label="Switch to English">EN</button>
+          <span class="status" id="model-status" aria-live="polite"><i></i><span data-i18n="加载本地模型">加载本地模型</span></span>
+          <button type="button" class="secondary button" id="export" disabled><svg><use href="#i-download"/></svg><span data-i18n="导出 CSV">导出 CSV</span></button>
+        </div>
+      </header>
+
+      <div class="workspace">
+        <div class="main-heading">
+          <h1 data-i18n="市场预测">市场预测</h1>
+          <button class="button secondary mobile-picker" type="button" id="mobile-catalog"><svg><use href="#i-search"/></svg><span data-i18n="切换品种">切换品种</span></button>
+        </div>
+        <div class="dashboard">
+          <div class="market-column">
+            <section class="metrics" aria-label="价格概览" data-aria-label="价格概览" aria-live="polite">
+              <div class="metric"><div class="metric-label" data-i18n="模型输入截止价">模型输入截止价</div><div class="metric-value" id="current-price">—</div><div class="metric-detail" id="current-note" data-i18n="等待历史数据">等待历史数据</div></div>
+              <div class="metric forecast-metric"><div class="metric-label" data-i18n="模型目标价">模型目标价</div><div class="metric-value accent" id="target-price">—</div><div class="metric-detail" id="target-note" data-i18n="等待预测">等待预测</div></div>
+              <div class="metric"><div class="metric-label" data-i18n="较输入截止价">较输入截止价</div><div class="metric-value" id="target-change">—</div><div class="metric-detail" id="change-note" data-i18n="目标价变化幅度">目标价变化幅度</div></div>
+            </section>
+
+            <section class="panel chart-panel" aria-labelledby="instrument">
+              <div class="chart-header">
+                <div><div class="instrument-row"><h2 id="instrument" data-i18n="市场价格">市场价格</h2><span class="ticker" id="ticker"></span></div><p id="instrument-sub" class="muted compact" data-i18n="历史与预测路径">历史与预测路径</p></div>
+                <div class="segmented" id="history-controls" aria-label="图表的历史时间范围" data-aria-label="图表的历史时间范围">
+                  <button type="button" data-days="92" data-i18n="3 月">3 月</button><button type="button" data-days="183" data-i18n="6 月">6 月</button>
+                  <button type="button" data-days="366" aria-pressed="true" data-i18n="1 年">1 年</button><button type="button" data-days="1098" data-i18n="3 年">3 年</button>
+                </div>
+              </div>
+              <div class="chart-controls">
+                <label class="control-group model-control"><span data-i18n="预测模型">预测模型</span>
+                  <select id="model-select">
+                    <option value="enqw_daily" data-i18n="EnQW · 日频">EnQW · 日频</option>
+                    <option value="ridge" data-i18n="岭回归 · 日频">岭回归 · 日频</option>
+                    <option value="damped_trend" data-i18n="阻尼趋势 · 日频">阻尼趋势 · 日频</option>
+                    <option value="enqw" id="native-model" data-i18n="EnQW · 原频率">EnQW · 原频率</option>
+                  </select>
+                </label>
+                <div class="control-group"><span data-i18n="预测期限">预测期限</span><div class="segmented" id="horizons" aria-label="预测期限" data-aria-label="预测期限"></div></div>
+                <label class="control-group date-control"><span data-i18n="预测时点">预测时点</span><input id="origin" type="date" aria-describedby="origin-note"></label>
+                <button class="link-button" id="latest" type="button" hidden data-i18n="回到最新">回到最新</button>
+                <button class="button secondary zoom-button" id="forecast-view" type="button" aria-pressed="false" disabled data-i18n="仅看预测">仅看预测</button>
+                <span class="visually-hidden" id="origin-note" data-i18n="日期会匹配到不晚于选择日期的可用观测期。">日期会匹配到不晚于选择日期的可用观测期。</span>
+              </div>
+              <p id="notice" class="notice" role="status" hidden></p>
+              <div id="plot" class="plot" aria-label="时间序列图" data-aria-label="时间序列图">
+                <div class="chart-placeholder" data-i18n="正在读取本地市场数据">正在读取本地市场数据</div>
+              </div>
+              <p id="forecast-note" class="forecast-note muted" hidden></p>
+              <div class="chart-footer">
+                <div class="legend" aria-label="曲线显示选项" data-aria-label="曲线显示选项">
+                  <button type="button" class="legend-item" data-line="history" aria-pressed="true"><i></i><span data-i18n="历史观测">历史观测</span></button>
+                  <button type="button" class="legend-item" data-line="forecast" aria-pressed="true"><i></i><span id="forecast-legend" data-i18n="模型预测">模型预测</span></button>
+                  <button type="button" class="legend-item" data-line="realized" aria-pressed="false" hidden><i></i><span data-i18n="事后实测">事后实测</span></button>
+                </div>
+                <button type="button" class="link-button" id="open-data" disabled><svg><use href="#i-grid"/></svg><span data-i18n="查看数据">查看数据</span></button>
+              </div>
+              <div class="data-strip">
+                <button class="link-button" id="show-freshness" type="button"><svg><use href="#i-db"/></svg><span data-i18n="数据更新">数据更新</span></button>
+                <span id="published-date"></span><span id="feed-state" aria-live="polite"></span>
+              </div>
+            </section>
+
+            <section class="panel insights" id="insights">
+              <div class="section-title"><div><h2 data-i18n="分析与判断">分析与判断</h2><p class="muted compact" id="analysis-caption" data-i18n="以当前预测时点的可用数据为准">以当前预测时点的可用数据为准</p></div><button id="analyze" type="button" class="link-button" disabled><svg><use href="#i-spark"/></svg><span data-i18n="用模型解读">用模型解读</span></button></div>
+              <div class="insight-grid">
+                <div><span data-i18n="预期方向">预期方向</span><strong id="insight-direction">—</strong><small data-i18n="目标价相对输入截止价">目标价相对输入截止价</small></div>
+                <div><span data-i18n="近期变化">近期变化</span><strong id="insight-recent">—</strong><small data-i18n="最近四期累计变化">最近四期累计变化</small></div>
+              </div>
+            </section>
+            <section class="panel insights" id="tracking" aria-labelledby="tracking-title" hidden>
+              <div class="section-title"><div><h2 id="tracking-title" data-i18n="实测跟踪">实测跟踪</h2>
+                <p class="muted compact" data-i18n="三种模型使用同一批目标日评分。MAE 为平均绝对误差，越低越好。">三种模型使用同一批目标日评分。MAE 为平均绝对误差，越低越好。</p></div></div>
+              <div class="insight-grid tracking-grid" id="tracking-models"></div>
+              <p class="muted compact tracking-note" id="tracking-note"></p>
+              <details id="tracking-detail" hidden>
+                <summary data-i18n="查看近期配对">查看近期配对</summary>
+                <div class="data-scroll"><table><thead><tr>
+                  <th data-i18n="预测发出日">预测发出日</th><th data-i18n="目标日">目标日</th><th data-i18n="实测价">实测价</th>
+                  <th>EnQW</th><th data-i18n="岭回归">岭回归</th><th data-i18n="阻尼趋势">阻尼趋势</th>
+                </tr></thead><tbody id="tracking-rows"></tbody></table></div>
+              </details>
+            </section>
+          </div>
+
+          <aside class="panel assistant" id="assistant" aria-label="研究助手" data-aria-label="研究助手">
+            <div class="assistant-head">
+              <span class="assistant-icon"><svg><use href="#i-spark"/></svg></span>
+              <div><h2 data-i18n="研究助手">研究助手</h2><p id="assistant-model" class="muted compact" data-i18n="EnQW · 能源微调">EnQW · 能源微调</p></div>
+              <button class="icon-button quiet" id="clear-conversation" aria-label="清空对话" data-aria-label="清空对话" title="清空对话" data-title="清空对话" type="button"><svg><use href="#i-x"/></svg></button>
+            </div>
+            <div class="assistant-tabs" aria-label="研究模式" data-aria-label="研究模式">
+              <button type="button" data-mode="chat" aria-pressed="true" data-i18n="市场问答">市场问答</button>
+              <button type="button" data-mode="scenario" aria-pressed="false" data-i18n="情景研判">情景研判</button>
+            </div>
+            <div id="messages" class="messages" role="log" aria-live="polite" tabindex="0">
+              <div class="welcome" id="assistant-welcome">
+                <h3 data-i18n="从当前行情开始">从当前行情开始</h3>
+                <p data-i18n="可结合所选市场、预测曲线和附件生成分析。">可结合所选市场、预测曲线和附件生成分析。</p>
+                <div class="presets" id="presets"></div>
+              </div>
+            </div>
+            <div class="assistant-compose">
+              <input id="files" type="file" multiple accept=".pdf,.docx,.xlsx,.csv,.tsv,.txt,.md,.json" hidden>
+              <div id="file-list" class="file-list"></div>
+              <button type="button" class="dropzone" id="upload">
+                <svg><use href="#i-upload"/></svg><span><strong data-i18n="添加研究附件">添加研究附件</strong><small data-i18n="拖放或点击 · PDF / Word / Excel / 文本">拖放或点击 · PDF / Word / Excel / 文本</small></span>
+              </button>
+              <p id="attachment-status" class="inline-status" aria-live="polite"></p>
+              <form class="composer" id="question-form">
+                <textarea id="question" rows="2" maxlength="900" aria-label="向研究助手提问" data-aria-label="向研究助手提问" placeholder="输入问题，或描述你要分析的情景…" data-placeholder="输入问题，或描述你要分析的情景…"></textarea>
+                <button type="submit" class="send" id="send" aria-label="发送问题" data-aria-label="发送问题"><svg><use href="#i-send"/></svg></button>
+              </form>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </main>
+  </div>
+  <dialog id="catalog-dialog" class="dialog">
+    <div class="dialog-heading"><div><h2 data-i18n="切换市场">切换市场</h2><p class="muted compact" data-i18n="搜索品种、代码或数据源">搜索品种、代码或数据源</p></div><form method="dialog"><button class="icon-button quiet" aria-label="关闭" data-aria-label="关闭"><svg><use href="#i-x"/></svg></button></form></div>
+    <div class="search-field"><svg><use href="#i-search"/></svg><input id="market-search" type="search" placeholder="如：原油、柴油、WTI" data-placeholder="如：原油、柴油、WTI" aria-label="搜索品种" data-aria-label="搜索品种"></div>
+    <div class="catalog-results" id="catalog-results"></div>
+  </dialog>
+  <dialog id="data-dialog" class="dialog data-dialog">
+    <div class="dialog-heading"><div><h2 data-i18n="曲线数据">曲线数据</h2><p class="muted compact" id="data-meta"></p></div><form method="dialog"><button class="icon-button quiet" aria-label="关闭" data-aria-label="关闭"><svg><use href="#i-x"/></svg></button></form></div>
+    <div class="data-scroll"><table><thead><tr><th data-i18n="日期">日期</th><th data-i18n="历史观测">历史观测</th><th data-i18n="模型预测">模型预测</th><th data-i18n="事后实测">事后实测</th></tr></thead><tbody id="data-rows"></tbody></table></div>
+    <a class="link-button data-source" id="data-source" target="_blank" rel="noopener noreferrer" data-i18n="查看原始数据">查看原始数据</a>
+  </dialog>
+
+  <dialog id="freshness-dialog" class="dialog">
+    <div class="dialog-heading"><h2 data-i18n="数据更新">数据更新</h2><form method="dialog"><button class="icon-button quiet" aria-label="关闭" data-aria-label="关闭"><svg><use href="#i-x"/></svg></button></form></div>
+    <p class="muted compact" id="sync-policy"></p>
+    <dl class="detail-list" id="freshness-details"></dl>
+    <button type="button" class="button secondary" id="refresh-data" data-i18n="立即检查">立即检查</button>
+  </dialog>
+</body>
+</html>

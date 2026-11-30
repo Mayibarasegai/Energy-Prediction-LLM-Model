@@ -1,0 +1,1161 @@
+<!doctype html>
+<script language="javascript">
+<!--
+function validate(){	
+		if(document.forms.frmGlossary.glossary.value == "")
+		{
+		  alert("You must enter a value in the search term field!"); 
+		}
+		document.frmGlossary.submit();	
+ } 	
+		//-->
+</script>
+
+<html>
+
+<head>
+    <title>Glossary - U.S. Energy Information Administration (EIA)</title>
+    <meta name="description" content="Official Energy Statistics from the U.S. Government">
+    <meta property="og:title" content="Glossary - U.S. Energy Information Administration (EIA)">
+    <meta property="og:description" content="Official Energy Statistics from the U.S. Government">
+    <meta property="og:url" content="/tools/glossary/index.php">
+    <meta name="url" content="/tools/glossary/index.php">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0" />
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta http-equiv="Content-Language" content="en-us" />
+<meta http-equiv="X-UA-Compatible" content="IE=Edge" />
+<meta name="robots" content="all" />
+<meta name="agency" content="EIA - Energy Information Administration" />
+<meta name="subject" content="official energy statistics, data, analysis and forecasting" />
+<meta name="Description" content="Energy Information Administration - EIA - Official Energy Statistics from the U.S. Government" />
+<link rel="shortcut icon" href="//www.eia.gov/favicon.ico" />
+<link rel="icon" href="//www.eia.gov/favicon.ico" type="image/x-icon">
+<link rel="shortcut icon" type="image/vnd.microsoft.icon" href="//www.eia.gov/favicon.ico" />
+
+<link href="/global/styles/global.min.css?v=10.07.26" type="text/css" media="screen, projection" rel="stylesheet" />
+<link href="/global/styles/global.print.min.css?v=09.01.26" type="text/css" media="print" rel="stylesheet" />
+
+<script src="/global/scripts/vendor/jquery/jquery.min.js"></script>
+<script src="/global/scripts/vendor/jquery-migrate/jquery.migrate.min.js"></script>
+<script src="/global/scripts/vendor/jquery-ui/jquery.ui.min.js"></script>
+<script src="/global/scripts/vendor/jquery-ui/jquery.ui.touch-punch.min.js"></script>
+
+<script type="text/javascript" src="/global/scripts/jquery/highcharts/3.0.10/js/highcharts.js"></script>		<script type="text/javascript" src="/global/scripts/jquery/highcharts/3.0.10/js/highcharts-more.js"></script>
+
+		<script type="text/javascript" src="/global/scripts/jquery/highcharts/3.0.10/js/modules/exporting.js"></script>
+
+		<script type="text/javascript" src="/global/scripts/jquery/highcharts/3.0.10/js/modules/no-data-to-display.js"></script>
+
+		
+<script src="/global/scripts/jquery/ga/ga-file-downloads.js"></script>
+	
+	<!-- Global site tag (gtag.js) - Google Analytics -->
+	<script async src="https://www.googletagmanager.com/gtag/js?id=UA-25837230-1"></script>
+	<script>
+	  window.dataLayer = window.dataLayer || [];
+	  function gtag(){dataLayer.push(arguments);}
+	  gtag('js', new Date());
+
+	  gtag('config', 'UA-25837230-1');
+	</script>
+
+
+
+<script type="text/javascript" src="/global/survey/engine/js/survey_engine.js"></script>
+<link href="/global/survey/engine/css/layout.css" rel="stylesheet" type="text/css" media="screen" />
+</head>
+
+<body>
+	<div class="l-body-wrapper glossary" id="top" name="top">
+	<div id="sticker">
+    <ul>
+        <li><a href="http://x.com/eiagov/" target="_blank" class="ico-sticker twitter"></a></li>
+        <li><a href="https://www.facebook.com/eiagov" target="_blank" class="ico-sticker facebook"></a></li>
+    </ul>
+</div>	<header>
+	<div class="print">
+		<img src="/global/images/logos/eia_logo_print.png" alt="U.S. Energy Information Administration logo" />
+	</div>
+	<a href="#page-sub-nav" class="eia-accessibility">Skip to sub-navigation</a>
+	<nav class="primary-navigation">
+		<a class="logo" href="/">
+			<h1>U.S. Energy Information Administration - EIA - Independent Statistics and Analysis</h1>
+		</a>
+		<div class="nav-mobile">
+			<div class="search-menu-toggle">
+				<span class="ico-menu search-icon"></span>
+			</div>
+			<div class="nav-primary-item-link menu-toggle" data-topic="topic-1">
+				<div class="bars">
+					<div class="toggle-bar"></div>
+					<div class="toggle-bar"></div>
+					<div class="toggle-bar"></div>
+				</div>
+				<p>Menu</p>
+			</div>
+		</div>
+		<ul class="nav-primary">
+			<li class="nav-primary-item">
+				<div class="nav-primary-item-link" data-topic="topic-1">Statistics</div>
+			</li>
+			<li class="nav-primary-item">
+				<div class="nav-primary-item-link" data-topic="topic-2">Analysis</div>
+			</li>
+			<li class="nav-primary-item">
+				<div class="nav-primary-item-link" data-topic="topic-3">Tools</div>
+			</li>
+			<li class="nav-primary-item">
+				<div class="nav-primary-item-link" data-topic="topic-4">Education</div>
+			</li>
+			<li class="nav-primary-item">
+				<div class="nav-primary-item-link" data-topic="topic-5">News</div>
+			</li>
+			<li class="nav-primary-item search-toggle-button">
+				<div class="nav-primary-item-link search-menu-toggle">
+					<span class="ico-menu search-icon"></span>
+				</div>
+			</li>
+		</ul>
+		<div class="nav-search search-panel form-wrapper hide-search-panel">
+			<div class="search">
+				<form accept-charset="UTF-8" action="//search.usa.gov/search" id="search_form" method="get">
+					<input name="utf8" type="hidden" value="&#x2713;" />
+					<input id="affiliate" name="affiliate" type="hidden" value="eia.doe.gov" />
+					<!-- label class="accessibility" for="query">Enter Search Term(s):</label -->
+					<!-- span class="ico-menu search-icon"></span -->
+					<input autocomplete="off" class="usagov-search-autocomplete header-search-input" name="query" id="query" type="text" placeholder="Search eia.gov" />
+					<button type="submit" name="search" id="goBtn" class="button primary">Search</button>
+				</form>
+								<script>
+				//<![CDATA[
+				var usasearch_config = {
+					siteHandle: "eia.doe.gov"
+				};
+				var script = document.createElement("script");
+				script.type = "text/javascript";
+				script.src = "/global/scripts/search.usa.gov/remote.loader.js"; // NOTE this may need to be updated from //search.usa.gov/javascripts/remote.loader.js" periodically
+				document.getElementsByTagName("head")[0].appendChild(script);
+				//]]>
+				</script>
+							</div>
+		</div>
+	</nav>
+</header>	<div class="l-outer-wrapper">
+		<div class="l-inner-wrapper">
+			
+
+
+
+<div class="l-row header l-full-width-col no-sub-navigation">
+    <div class="title-banner bg-glossary">
+        <h1>Glossary</h1>
+    </div>
+</div>
+<div id="page-sub-nav" class="eia-accessibility">
+    This page has no sub-navigation. <a href="#page-content">Skip to page content</a>.
+</div>
+<div id="page-content"></div>
+	<div class="l-row l-full-width-col">
+		<div class="l-col">
+			<div class="primary sub-head-foot">
+				<div class="az-list">
+      <a href="index.php?id=A" id="A">A</a>
+      <a href="index.php?id=B" id="B">B</a>
+      <a href="index.php?id=C" id="C">C</a>
+      <a href="index.php?id=D" id="D">D</a>
+      <a href="index.php?id=E" id="E">E</a>
+      <a href="index.php?id=F" id="F">F</a>
+      <a href="index.php?id=G" id="G">G</a>
+      <a href="index.php?id=H" id="H">H</a>
+      <a href="index.php?id=I" id="I">I</a>
+      <a href="index.php?id=J" id="J">J</a>
+      <a href="index.php?id=K" id="K">K</a>
+      <a href="index.php?id=L" id="L">L</a>
+      <a href="index.php?id=M" id="M">M</a>
+      <a href="index.php?id=N" id="N">N</a>
+      <a href="index.php?id=O" id="O">O</a>
+      <a href="index.php?id=P" id="P">P</a>
+      <a href="index.php?id=Q" id="Q">Q</a>
+      <a href="index.php?id=R" id="R">R</a>
+      <a href="index.php?id=S" id="S">S</a>
+      <a href="index.php?id=T" id="T">T</a>
+      <a href="index.php?id=U" id="U">U</a>
+      <a href="index.php?id=V" id="V">V</a>
+      <a href="index.php?id=W" id="W">W</a>
+      <a href="index.php?id=XYZ" id="XYZ">XYZ</a>
+
+</div>				<div class="form-container do-not-print">
+					<form action="/tools/glossary/index.php" method="post" name="frmGlossary">
+						<label>Search glossary terms:</label>
+						<input class="fancy-search-box" name="glossary" placeholder="Search the glossary" onfocus="this.placeholder=''" onblur="this.placeholder='Search the glossary'" type="text" />
+						<button class="search-submit"></button>
+					</form>
+				</div>
+				<p>Browse terms related to these fuel groups:<span class="pipe"></span><a href="index.php?id=alternative fuels">alternative fuels</a><span class="pipe">|</span><a href="index.php?id=coal">coal</a><span class="pipe">|</span><a href="index.php?id=electricity">electricity</a><span class="pipe">|</span><a href="index.php?id=natural gas">natural gas</a><span class="pipe">|</span><a href="index.php?id=nuclear">nuclear</a><span class="pipe">|</span><a href="index.php?id=petroleum">petroleum</a><span class="pipe">|</span><a href="index.php?id=renewable">renewable</a></p>
+			</div>
+			<div class="primary">
+
+								<span class="filtered-term">coal</span>
+				                                        <p><strong><a name="agglom_char"></a>Agglomerating character:</strong>&nbsp;&nbsp;Agglomeration describes the caking properties of coal. Agglomerating character is determined by examination and testing of the residue when a small powdered sample is heated to 950 degrees Centigrade under specific conditions. If the sample is "agglomerating," the residue will be coherent, show swelling or cell structure, and be capable of supporting a 500-gram weight without pulverizing.</p>
+                                             <p><strong><a name="amer_ind_coal_lease"></a>American Indian Coal Lease:</strong>&nbsp;&nbsp;A lease granted to a mining company to produce coal from land held in trust by the United States for Native Americans, Native American tribes, and Alaska Natives in exchange for royalties and other revenues. </p>
+                                             <p><strong><a name="anthr"></a>Anthracite:</strong>&nbsp;&nbsp;The highest rank of coal; used primarily for residential and commercial space heating. It is a hard, brittle, and black lustrous coal, often referred to as hard coal, containing a high percentage of fixed carbon and a low percentage of volatile matter. The moisture content of fresh-mined anthracite generally is less than 15 percent. The heat content of anthracite ranges from 22 to 28 million Btu per ton on a moist, mineral-matter-free basis. The heat content of anthracite coal consumed in the United States averages 25 million Btu per ton, on the as-received basis (i.e., containing both inherent moisture and mineral matter). Note: Since the 1980's, anthracite refuse or mine waste has been used for steam electric power generation. This fuel typically has a heat content of 15 million Btu per ton or less.</p>
+                                             <p><strong><a name="arc_arb"></a>As-received condition or as-received basis (coal):</strong>&nbsp;&nbsp;Coal in the condition as received by the consumer or the laboratory analyzing the coal. </p>
+                                             <p><strong><a name="ash"></a>Ash:</strong>&nbsp;&nbsp;Impurities consisting of silica, iron, alumina, and other noncombustible matter that are contained in coal. Ash increases the weight of coal, adds to the cost of handling, and can affect its burning characteristics Ash content is measured as a percent by weight of coal on an "as received" or a "dry" (moisture-free, usually part of a laboratory analysis) basis.</p>
+                                             <p><strong><a name="auger_mine"></a>Auger mine:</strong>&nbsp;&nbsp;A surface mine in which the coal bed is removed by means of a large diameter drill. Usually operated only when the overburden becomes too thick for economical strip mining.</p>
+                                             <p><strong><a name="aapc"></a>Average Annual Percent Change (Coal):</strong>&nbsp;&nbsp;The average annual percent change over a period of several years that is calculated by taking the nth root [where n is the number of years in the period of interest] of the result of the current year's value divided by the value of the first year of the period; this result then has 1 (one) subtracted from it and that result is then multiplied by 100. <br>
+<IMG height=47 alt="equation for average annual percentage change" 
+src="/images/aapc.bmp" width=186>
+<br>Where V0 = the value for the base period.<br>
+Vn= the value for the n th period. <br>
+n = the number of periods.</p>
+                                             <p><strong><a name="ave_daily_prod"></a>Average daily production:</strong>&nbsp;&nbsp;The ratio of the total production at a mining operation to the total number of production days worked at the operation.</p>
+                                             <p><strong><a name="ave_mine_price"></a>Average mine price:</strong>&nbsp;&nbsp;The ratio of the total value of the coal produced at the mine to the total production tonnage.</p>
+                                             <p><strong><a name="average_coal"></a>Average Number of Employees (coal):</strong>&nbsp;&nbsp;The average number of employees working in a specific year at coal mines and preparation plants. Includes maintenance, office, as well as production-related employees.</p>
+                                             <p><strong><a name="average_market"></a>Average Open Market Sales Price (coal):</strong>&nbsp;&nbsp;The ratio, for a specified time period, of the total value of the open market sales of coal produced at the mine to the value of the total open market sales tonnage.</p>
+                                             <p><strong><a name="ave_prod_miner_day"></a>Average production per miner per day:</strong>&nbsp;&nbsp;The product of the average production per miner per hour at a mining operation and the average length of a production shift at the operation.</p>
+                                             <p><strong><a name="ave_prod_miner_hour"></a>Average production per miner per hour:</strong>&nbsp;&nbsp;The ratio of the total production at a mining operation to the total direct labor hours worked at the operation.</p>
+                                             <p><strong><a name="average_percentage"></a>Average Recovery Percentage (coal):</strong>&nbsp;&nbsp;The percentage of coal that can be recovered from known coal reserves at reporting mines, weight averaged for all mines in the reported geographic area. </p>
+                                             <p><strong><a name="bit_coal"></a>Bituminous coal:</strong>&nbsp;&nbsp;A dense coal, usually black, sometimes dark brown, often with well-defined bands of bright and dull material, used primarily as fuel in steam-electric power generation, with substantial quantities also used for heat and power applications in manufacturing and to make coke. Bituminous coal is the most abundant coal in active U.S. mining regions. Its moisture content usually is less than 20 percent. The heat content of bituminous coal ranges from 21 to 30 million Btu per ton on a moist, mineral-matter-free basis. The heat content of bituminous coal consumed in the United States averages 24 million Btu per ton, on the as-received basis (i.e., containing both inherent moisture and mineral matter).</p>
+                                             <p><strong><a name="breeze"></a>Breeze:</strong>&nbsp;&nbsp;The fine screenings from crushed coke. Usually breeze will pass through a 1/2-inch or 3/4-inch screen opening. It is most often used as a fuel source in the process of agglomerating iron ore.</p>
+                                             <p><strong><a name="brit_th_unit"></a>British thermal unit:</strong>&nbsp;&nbsp;The quantity of heat required to raise the temperature of 1 pound of liquid water by 1 degree Fahrenheit at the temperature at which water has its greatest density (approximately 39 degrees Fahrenheit).</p>
+                                             <p><strong><a name="Btu"></a>Btu:</strong>&nbsp;&nbsp;The abbreviation for  <a href="index.php?id=B#brit_th_unit">British Thermal Unit(s)</a>.</p>
+                                             <p><strong><a name="cannel_coal"></a>Cannel coal:</strong>&nbsp;&nbsp;A compact, tough variety of coal, originating from organic spore residues, that is non-caking, contains a high percentage of volatile matter, ignites easily, and burns with a luminous smoky flame.</p>
+                                             <p><strong><a name="capac_util"></a>Capacity utilization:</strong>&nbsp;&nbsp;Capacity utilization is computed by dividing production by productive capacity and multiplying by 100.</p>
+                                             <p><strong><a name="capt_coal"></a>Captive coal:</strong>&nbsp;&nbsp;Coal produced to satisfy the needs of the mine owner, or of a parent, subsidiary, or other affiliate of the mine owner (for example, steel companies and electricity generators), rather than for open market sale.</p>
+                                             <p><strong><a name="carb_dioxide"></a>Carbon dioxide (CO<sub><font size=2>2</font></sub>):</strong>&nbsp;&nbsp;A colorless, odorless, non-poisonous gas that is a normal part of Earth's atmosphere. Carbon dioxide is a product of fossil-fuel combustion as well as other processes. It is considered a greenhouse gas as it traps heat (infrared energy) radiated by the Earth into the atmosphere and thereby contributes to the potential for global warming. The global warming potential (GWP) of other greenhouse gases is measured in relation to that of carbon dioxide, which by international scientific convention is assigned a value of one (1). Also see <a href="index.php?id=G#global_warm_pot">Global warming potential (GWP)</a> and <a href="index.php?id=G#greenh_gases">Greenhouse gases</a>.</p>
+                                             <p><strong><a name="census_division"></a>Census division:</strong>&nbsp;&nbsp;Any of nine geographic areas of the United States as defined by the U.S. Department of Commerce, Bureau of the Census. The divisions, each consisting of several States, are defined as follows:  <ul><li> <b>New England</b>: Connecticut, Maine, Massachusetts, New Hampshire,  Rhode Island, and Vermont; </li> <li> <b>Middle Atlantic</b>: New Jersey, New York, and Pennsylvania;   </li> <li> <b>East North Central</b>: Illinois, Indiana, Michigan, Ohio, and Wisconsin;    </li> <li> <b>West North Central</b>: Iowa, Kansas, Minnesota, Missouri, Nebraska,      North Dakota, and South Dakota;   </li> <li> <b>South Atlantic</b>: Delaware, District of Columbia, Florida, Georgia, Maryland, North Carolina, South Carolina, Virginia, and West      Virginia;    </li> <li> <b>East South Central</b>: Alabama, Kentucky, Mississippi, and Tennessee;   </li> <li> <b>West South Central</b>: Arkansas, Louisiana, Oklahoma, and Texas;    </li> <li> <b>Mountain</b>: Arizona, Colorado, Idaho, Montana, Nevada, New Mexico, Utah, and Wyoming;   </li> <li> <b>Pacific</b>: Alaska, California, Hawaii, Oregon, and Washington. </ul><I>Note</I>: Each division is a sub-area within a broader Census Region. For the relationship between Regions and divisions, see <a href="index.php?id=C#cens_reg_division">Census Region/division</a>. In some cases, the Pacific division is subdivided into the Pacific Contiguous area (California, Oregon, and Washington)and the Pacific Noncontiguous area (Alaska and Hawaii).</p>
+                                             <p><strong><a name="census_region"></a>Census Region:</strong>&nbsp;&nbsp;Any of four geographic areas of the United States as defined by the U.S. Department of Commerce, Bureau of the Census. The Regions, each consisting of various States selected according to population size and physical location, are defined as follows:   <ul> <li> <b>Northeast</b>: Connecticut, Maine, Massachusetts, New Hampshire, New Jersey, New York, Pennsylvania, Rhode Island, and Vermont.    </li> <li> <b>South</b>: Alabama, Arkansas, Delaware, District of Columbia, Florida, Georgia, Kentucky, Louisiana, Maryland, Mississippi, North Carolina, Oklahoma, South Carolina, Tennessee, Texas, Virginia,      and West Virginia.    </li> <li> <b>Midwest</b>: Illinois, Indiana, Iowa, Kansas, Michigan, Minnesota,  Missouri, Nebraska, North Dakota, Ohio, South Dakota, and Wisconsin.    </li> <li> <b>West</b>: Alaska, Arizona, California, Colorado, Hawaii, Idaho, Montana, Nevada, New Mexico, Oregon, Utah, Washington, and Wyoming.</ul><I>Note</I>: Each region comprises two or three sub-areas called Census divisions. For the relationship between Regions and divisions, see <a href="index.php?id=C#cens_reg_division">Census Region/division</a>.</p>
+                                             <p><strong><a name="cens_reg_division"></a>Census Region/division:</strong>&nbsp;&nbsp;An hierarchical organization of the <b>United States</b> according to geographic areas and sub-areas as follows: <ul> <b>Northeast Region:</b>   New England division and  Middle Atlantic division <br> <b>South Region:</b>    South Atlantic division,  East South Central division and West South Central division <br><b>Midwest Region:</b>    East North Central division and West North Central division <br><b>West Region:</b>     Mountain division and Pacific division </ul><I>Note</I>: In some cases, the Pacific division is subdivided into the Pacific Contiguous area (California, Oregon, and Washington) and the Pacific Noncontiguous area (Alaska and Hawaii).</p>
+                                             <p><strong><a name="CIF_cargo"></a>CIF (cargo, insurance and freight):</strong>&nbsp;&nbsp;CIF refers to cargos for which the seller pays for the transportation and insurance up to the port of destination.</p>
+                                             <p><strong><a name="CIF_cost"></a>CIF (cost, insurance, freight):</strong>&nbsp;&nbsp;This term refers to a type of sale in which the buyer of the product agrees to pay a unit price that includes the f.o.b. value of the product at the point of origin plus all costs of insurance and transportation. This type of a transaction differs from a "delivered" purchase, in that the buyer accepts the quantity as determined at the loading port (as certified by the Bill of Lading and Quality Report) rather than pay based on the quantity and quality ascertained at the unloading port. It is similar to the terms of an f.o.b. sale, except that the seller, as a service for which he is compensated, arranges for transportation and insurance.</p>
+                                             <p><strong><a name="coal"></a>Coal:</strong>&nbsp;&nbsp;A readily combustible black or brownish-black rock whose composition, including inherent moisture, consists of more than 50 percent by weight and more than 70 percent by volume of carbonaceous material. It is formed from plant remains that have been compacted, hardened, chemically altered, and metamorphosed by heat and pressure over geologic time.</p>
+                                             <p><strong><a name="coal_anal"></a>Coal analysis:</strong>&nbsp;&nbsp;Determines the composition and properties of coal so it can be ranked and used most effectively.  <ul> <li> <b>Proximate analysis,</b> determines, on an as-received basis, the      moisture content, volatile matter (gases released when coal is heated), fixed carbon (solid fuel left after the volatile matter is driven off), and ash (impurities consisting of silica, iron,      alumina, and other incombustible matter). The moisture content affects the ease with which coal can be handled and burned. The amount of volatile matter and fixed carbon provides guidelines for determining the intensity of the heat produced. Ash increases the  weight of coal, adds to the cost of handling, and can cause problems such as clinkering and slagging in boilers and furnaces.    </li> <li> <b>Ultimate analysis</b> determines the amount of carbon, hydrogen, oxygen, nitrogen, and sulfur. Heating value is determined in terms      of Btu, both on an as received basis (including moisture) and on a  dry basis.    </li> <li> <b>Agglomerating</b> refers to coal that softens when heated and forms a  hard gray coke; this coal is called caking coal. Not all caking coals are coking coals. The agglomerating value is used to differentiate between coal ranks and also is a guide to determine how a particular coal reacts in a furnace.    </li> <li> <b>Agglutinating</b> refers to the binding qualities of a coal. The agglutinating value is an indication of how well a coke made from  a particular coal will perform in a blast furnace. It is also called a caking index.    </li> <li> <b>Other tests</b> include the determination of the ash softening temperature, the ash fusion temperature (the temperature at which the ash forms clinkers or slag), the free swelling index (a guide to a coal's coking characteristics), the Gray King test (which determines the suitability of coal for making coke), and the Hardgrove grindability index (a measure of the ease with which coal can be pulverized). In a petrographic analysis, thin sections of coal or highly polished blocks of coal are studied with a microscope to determine the physical composition, both for scientific purposes and for estimating the rank and coking potential.</li> </ul></p>
+                                             <p><strong><a name="coal_bed"></a>Coal bed:</strong>&nbsp;&nbsp;A bed or stratum of coal. Also called a coal seam.</p>
+                                             <p><strong><a name="coal_bed_degas"></a>Coal bed degasification:</strong>&nbsp;&nbsp;This refers to the removal of methane or coal bed gas from a coal mine before or during mining.</p>
+                                             <p><strong><a name="coal_blending"></a>Coal Blending:</strong>&nbsp;&nbsp;The process of combining two or more coals with different characteristics to obtain coal with a certain quality, such as low sulfur content. </p>
+                                             <p><strong><a name="coal_briquet"></a>Coal briquets:</strong>&nbsp;&nbsp;Anthracite, bituminous, and lignite briquets comprise the secondary solid fuels manufactured from coal by a process in which the coal is partly dried, warmed to expel excess moisture, and then compressed into briquets, usually without the use of a binding substance. In the reduction of briquets to coal equivalent, different conversion factors are applied according to their origin from hard coal, peat, brown coal, or lignite.</p>
+                                             <p><strong><a name="coal_carbon"></a>Coal carbonized:</strong>&nbsp;&nbsp;The amount of coal decomposed into solid coke and gaseous products by heating in a coke oven in a limited air supply or in the absence of air.</p>
+                                             <p><strong><a name="coal_chem"></a>Coal chemicals:</strong>&nbsp;&nbsp;Coal chemicals are obtained from the gases and vapor recovered from the manufacturing of coke. Generally, crude tar, ammonia, crude light oil, and gas are the basic products recovered. They are refined or processed to yield a variety of chemical materials.</p>
+                                             <p><strong><a name="coal_classification"></a>Coal Classification:</strong>&nbsp;&nbsp;In the United States, coals are classified by rank progressively from lignite (least carbonaceous) to anthracite (most carbonaceous) based on the proximate analyses of various properties (fixed carbon, volatile matter, heating value, and agglomerating character), following methods prescribed by the <a href = "http://www.astm.org/">American Society for Testing and Materials</a>. The International Coal Classification of the Economic Commission for Europe recognizes two broad categories of coal, “brown coal” and “hard coal.” In terms of U.S. coal classification, the international classification of brown coal includes lignite and lower-ranked subbituminous coal, whereas hard coal includes all higher rank coals.   See <a href="index.php?id=C#coal_rank">Coal Rank</a>.</p>
+                                             <p><strong><a name="coal_coke"></a>Coal coke:</strong>&nbsp;&nbsp;See <a href="index.php?id=C#coke">Coke (coal)</a>.</p>
+                                             <p><strong><a name="coal_cons"></a>Coal consumption:</strong>&nbsp;&nbsp;The quantity of coal burned for the generation of electric power (in short tons), including fuel used for maintenance of standby service.</p>
+                                             <p><strong><a name="coal_deliv"></a>Coal delivered:</strong>&nbsp;&nbsp;Coal which has been delivered from the coal supplier to any site belonging to the electric power company.</p>
+                                             <p><strong><a name="coal_exports"></a>Coal exports:</strong>&nbsp;&nbsp;Amount of U.S. coal shipped to foreign destinations, as reported in the U.S. Department of Commerce, Bureau of Census, "Monthly Report EM 545."</p>
+                                             <p><strong><a name="coal_face"></a>Coal face:</strong>&nbsp;&nbsp;This is the exposed area from which coal is extracted.</p>
+                                             <p><strong><a name="coal_fin_rep_region"></a>Coal financial reporting regions:</strong>&nbsp;&nbsp;A geographic classification of areas with coal resources which is used for financial reporting of coal statistics. <ul><li> <b>Eastern Region.</b> Consists of the Appalachian Coal Basin. The following comprise the Eastern Region: Alabama, eastern Kentucky,      Georgia, Maryland, Mississippi, Ohio, Pennsylvania, Virginia, Tennessee, North Carolina, and West Virginia.</li>     <li> <b>Midwest Region.</b> Consists of the Illinois and Michigan Coal Basins.  The following comprise the Midwest Region: Illinois, Indiana, Michigan, and western Kentucky.</li>  <li> <b>Western Region.</b> Consists of the Northern Rocky, Southern Rocky, West Coast Coal Basins and Western Interior. The following comprise the Western Region: Alaska, Arizona, Arkansas, California, Colorado, Idaho, Iowa, Kansas, Louisiana, Missouri,  Montana, New Mexico, North Dakota, Oklahoma, Oregon, Texas, South      Dakota, Utah, Washington, and Wyoming. </li> </ul></p>
+                                             <p><strong><a name="coal_fines"></a>Coal fines:</strong>&nbsp;&nbsp;Coal with a maximum particle size usually less than one-sixteenth inch and rarely above one-eighth inch.</p>
+                                             <p><strong><a name="coal_gas"></a>Coal gas:</strong>&nbsp;&nbsp;Substitute natural gas produced synthetically by the chemical reduction of coal at a coal gasification facility.</p>
+                                             <p><strong><a name="coal_gasi"></a>Coal gasification:</strong>&nbsp;&nbsp;The process of converting coal into gas. The basic process involves crushing coal to a powder, which is then heated in the presence of steam and oxygen to produce a gas. The gas is then refined to reduce sulfur and other impurities. The gas can be used as a fuel or processed further and concentrated into chemical or liquid fuel.</p>
+                                             <p><strong><a name="coal_grade"></a>Coal grade:</strong>&nbsp;&nbsp;This classification refers to coal quality and use.   <ul> <li><b>Briquettes</b> are made from compressed coal dust, with or without a binding agent such as asphalt. </li>  <li> <b>Cleaned coal or prepared coal</b> has been processed to reduce the amount of impurities present and improve the burning characteristics.</li>    <li> <b>Compliance coal</b> is a coal, or a blend of coal, that meets sulfur dioxide emission standards for air quality without the need for flue-gas desulfurization.</li>    <li> <b>Culm and silt</b> are waste materials from preparation plants. In the anthracite region, culm consists of coarse rock fragments containing as much as 30 percent small-sized coal. Silt is a mixture of very fine coal particles (approximately 40 percent) and rock dust that has settled out from waste water from the plants. The terms culm and silt are sometimes used interchangeably and are sometimes called refuse. Culm and silt have a heat value ranging from 8 to 17 million Btu per ton.</li>    <li><b>Low-sulfur coal</b> generally contains 1 percent or less sulfur by weight. For air quality standards, "low sulfur coal" contains 0.6 pounds or less sulfur per million Btu, which is equivalent to 1.2  pounds of sulfur dioxide per million Btu.</li>   <li> <b>Metallurgical coal (or coking coal)</b> meets the requirements for making coke. It must have a low ash and sulfur content and form a coke that is capable of supporting the charge of iron ore and limestone in a blast furnace. A blend of two or more bituminous coals is usually required to make coke.</li>    <li><b>Pulverized coal</b> is a coal that has been crushed to a fine dust in a grinding mill. It is blown into the combustion zone of a furnace and burns very rapidly and efficiently.</li>   <li> <b>Slack coal</b> usually refers to bituminous coal one-half inch or smaller in size. </li>  <li> <b>Steam coal</b> refers to coal used in boilers to generate steam to produce electricity or for other purposes.</li>    <li><b>Stoker coal</b> refers to coal that has been crushed to specific sizes (but not powdered) for burning on a grate in automatic firing equipment.</li> </ul></p>
+                                             <p><strong><a name="coal_imp"></a>Coal imports:</strong>&nbsp;&nbsp;Amount of foreign coal shipped to the United States, as reported in the U.S. Department of Commerce, Bureau of the Census, "Monthly Report IM 145."</p>
+                                             <p><strong><a name="coal_liquef"></a>Coal liquefaction:</strong>&nbsp;&nbsp;A chemical process that converts coal into clean-burning liquid hydrocarbons, such as synthetic crude oil and methanol.</p>
+                                             <p><strong><a name="coal_mine"></a>Coal mine:</strong>&nbsp;&nbsp;An industrial operation for extracting coal from the ground.  Mines include earth-moving and excavating operations and usually incorporate activities related to the processing (cleaning and crushing or sizing) and transporting of coal (such as loading the coal into a rail car) to the end user.</p>
+                                             <p><strong><a name="coal_min_prod"></a>Coal mining productivity:</strong>&nbsp;&nbsp;Coal mining productivity is calculated by dividing total coal production by the total direct labor hours worked by all mine employees.</p>
+                                             <p><strong><a name="coal_prep"></a>Coal preparation:</strong>&nbsp;&nbsp;The process of sizing and cleaning coal to meet market specifications by removing impurities such as rock, sulfur, etc. It may include crushing, screening, or mechanical cleaning.</p>
+                                             <p><strong><a name="coal_preparation"></a>Coal Preparation Processes (Cleaning/Beneficiation/Processing):</strong>&nbsp;&nbsp;In its broadest sense, preparation is any processing of mined coal to prepare it for market, including crushing and screening or sieving the coal to reach a uniform size, which normally results in removal of some non-coal or waste material. The term coal preparation most commonly refers to processing, including crushing and screening, passing the material through one or more processes to remove impurities, sizing the product, and loading for shipment. Many of the processes separate rock, clay, and other minerals from coal in a liquid medium; hence, the term washing is widely used.  In some cases, coal passes through a drying step before loading.  See <a href="index.php?id=C#coal_washing">Coal Washing</a>.</p>
+                                             <p><strong><a name="coal_prod_dist"></a>Coal producing districts:</strong>&nbsp;&nbsp;A classification of coal fields defined in the Bituminous Coal Act of 1937. The districts were originally established to aid in formulating minimum prices of bituminous and subbituminous coal and lignite. Because much statistical information was compiled in terms of these districts, their use for statistical purposes has continued since the abandonment of that legislation in 1943. District 24 was added for the anthracite-producing district in Pennsylvania.</p>
+                                             <p><strong><a name="coal_prod"></a>Coal production:</strong>&nbsp;&nbsp;The sum of sales, mine consumption, issues to miners, and issues to coke, briquetting, and other ancillary plants at mines. Production data include quantities extracted from surface and underground mines, and normally exclude wastes removed at mines or associated reparation plants.</p>
+                                             <p><strong><a name="coal_rank"></a>Coal rank:</strong>&nbsp;&nbsp;The classification of coals according to their degree of progressive alteration from lignite to anthracite. In the United States, the standard ranks of coal include lignite, subbituminous coal, bituminous coal, and anthracite and are based on fixed carbon, volatile matter, heating value, and agglomerating (or caking) properties.</p>
+                                             <p><strong><a name="coal_samp"></a>Coal sampling:</strong>&nbsp;&nbsp;The collection and proper storage and handling of a relatively small quantity of coal for laboratory analysis. Sampling may be done for a wide range of purposes, such as: coal resource exploration and assessment, characterization of their serves or production of a mine, to characterize the results of coal cleaning processes, to monitor coal shipments or receipts for adherence to coal quality contract specifications, or to subject a coal to specific combustion or reactivity tests related to the customer's intended use. During pre-development phases, such as exploration and resource assessment, sampling typically is from natural outcrops, test pits, old or existing mines in the region, drill cuttings, or drilled cores. Characterization of a mine's reserves or production may use sample collection in the mine, representative cuts from coal conveyors or from handling and loading equipment, or directly from stockpiles or shipments (coal rail cars or barges). Contract specifications rely on sampling from the production flow at the mining or coal handling facility or at the loadout, or from the incoming shipments at the receiver's facility. In all cases, the value of a sample taken depends on its being representative of the coal under consideration, which in turn requires that appropriate sampling procedures be carefully followed. For coal resource and estimated reserve characterization, appropriate types of samples include:  <ul> <li> <b>Face channel or channel sample</b>: a sample taken at the exposed coal in a mine by cutting away any loose or weathered coal then collecting on a clean surface a sample of the coal seam by chopping out a channel of uniform width and depth; a face channel or face sample is taken at or near the working face, the most freshly exposed coal where actual removal and loading of mined coal is taking place. Any partings greater than 3/8 inch and/or mineral concretions greater than 1/2 inch thick and 2 inches in maximum diameter are normally discarded from a channel sample so as better to represent coal that has been mined, crushed, and screened to remove at least gross non-coal materials. </li>  <li>  <b>Column sample</b>: a channel or drill core sample taken to represent the entire geologic coalbed; it includes all partings and impurities that may exist in the coalbed. </li>    <li>  <b>Bench sample</b>: a face or channel sample taken of just that contiguous portion of a coalbed that is considered practical to mine, also known as a "bench;"  For example, bench samples may be taken of minable coal where impure coal that makes up part of the geologic coalbed is likely to be left in the mine, or where thick partings split the coal into two or more distinct minable seams,  or where extremely thick coalbeds cannot be recovered by normal mining equipment, so that the coal is mined in multiple passes, or benches, usually defined along natural bedding planes. </li>   <li>  <b>Composite sample</b>: a recombined coalbed sample produced by averaging together thickness-weighted coal analyses from partial samples of the coalbed, such as from one or more bench samples, from one or more mine exposures or outcrops where the entire bed could not be accessed in one sample, or from multiple drill cores that were required to retrieve all local sections of a coal seam.</li></ul></p>
+                                             <p><strong><a name="coal_stocks"></a>Coal stocks:</strong>&nbsp;&nbsp;Coal quantities that are held in storage for future use and disposition. <I>Note</I>: When coal data are collected for a particular reporting period (month, quarter, or year), coal stocks are commonly measured as of the last day of this period.</p>
+                                             <p><strong><a name="coal_sulfur"></a>Coal sulfur:</strong>&nbsp;&nbsp;Coal sulfur occurs in three forms: organic, sulfate, and pyritic. Organic sulfur is an integral part of the coal matrix and cannot be removed by conventional physical separation. Sulfate sulfur is usually negligible. Pyritic sulfur occurs as the minerals pyrite and marcasite; larger sizes generally can be removed by cleaning the coal.</p>
+                                             <p><strong><a name="coal_synfuel"></a>Coal synfuel:</strong>&nbsp;&nbsp;Coal-based solid fuel that has been processed by a coal synfuel plant; and coal-based fuels such as briquettes, pellets, or extrusions, which are formed from fresh or recycled coal and binding materials.</p>
+                                             <p><strong><a name="coal_type"></a>Coal type:</strong>&nbsp;&nbsp;The classification is based on physical characteristics or microscopic constituents. Examples of coal types are banded coal, bright coal, cannel coal, and splint coal. The term is also used to classify coal according to heat and sulfur content. See <a href="index.php?id=C#coal_grade">Coal grade</a>.</p>
+                                             <p><strong><a name="coal_washing"></a>Coal Washing:</strong>&nbsp;&nbsp;The treatment of coal to remove waste material such as:
+<i>Dense (heavy) medium processes</i> use a thick solution, usually a mixture of magnetite and water, to separate coal from impurities, such as sulfur, ash, and mercury, by gravity separation. <i>Flotation processes</i> treat fine-sized coal with an oil-based reagent that attracts air bubbles in a liquid medium; the coal floats to the surface as froth, leaving the refuse below. <i>Hydraulic processes</i> use currents of water to separate coal from impurities. <i>Pneumatic processes</i> use currents of air to separate coal from impurities. 
+</p>
+                                             <p><strong><a name="coal_zone"></a>Coal zone:</strong>&nbsp;&nbsp;A series of laterally extensive and (or) lenticular coal beds and associated strata that arbitrarily can be viewed as a unit. Generally, the coal beds in a coal zone are assigned to the same geologic member or formation.</p>
+                                             <p><strong><a name="coal_prod_region"></a>Coal-producing regions:</strong>&nbsp;&nbsp;A geographic classification of areas where coal is produced.<p> 
+<ul>  <li>
+<b>Appalachian Region</b>: Consists of Alabama, Eastern Kentucky, Maryland, Ohio, Pennsylvania, Tennessee, Virginia, and West Virginia. 
+</li> <li> 
+<b>Northern Appalachian Region</b>:  Consists of Maryland, Ohio, Pennsylvania, and Northern West Virginia. 
+</li> <li> 
+<b>Central Appalachian Region</b>:  Consists of Eastern Kentucky, Virginia, Southern West Virginia, and the Tennessee counties of:  Anderson, Campbell, Claiborne, Cumberland, Fentress, Morgan, Overton, Pickett, Putnam, Roane, and Scott. 
+</li> <li> 
+<b>Southern Appalachian Region</b>:  Consists of Alabama, and the Tennessee counties of: Bledsoe, Coffee, Franklin, Grundy, Hamilton, Marion, Rhea, Sequatchie, Van Buren, Warren, and White. 
+</li> <li> 
+<b>Interior Region (with Gulf Coast)</b>:  Consists of Arkansas, Illinois, Indiana, Kansas, Louisiana, Mississippi, Missouri, Oklahoma,  
+Texas, and Western Kentucky. 
+</li> <li> 
+<b>Illinois Basin</b>:  Consists of Illinois, Indiana, and Western Kentucky.  
+</li> <li>
+<b>Western Region</b>:   Consists of Alaska, Arizona, Colorado, Montana, New Mexico, North Dakota, Utah, Washington, and Wyoming. 
+</li> <li> 
+<b>Powder River Basin</b>:  Consists of the Montana counties of Big Horn, Custer, Powder River, Rosebud, and Treasure and the Wyoming counties of Campbell, Converse, Crook, Johnson, Natrona, Niobrara, Sheridan, and Weston. 
+</li> <li> 
+<b>Uinta Basin</b>: Consists of the Colorado counties of Delta, Garfield, Gunnison, Mesa, Moffat, Pitkin, Rio Blanco, Routt and the Utah  
+counties of Carbon, Duchesne, Emery, Grand, Sanpete, Sevier, Uintah, Utah, and Wasatch.
+</li> </ul></p>
+                                             <p><strong><a name="coal-producing states"></a>Coal-Producing States:</strong>&nbsp;&nbsp;The States where mined and/or purchased coal originates are defined as follows:  Alabama,  
+Alaska, Arizona, Arkansas, Colorado, Illinois, Indiana, Kansas, Kentucky Eastern, Kentucky Western, Louisiana, Maryland, Mississippi, Missouri, Montana, New Mexico, North Dakota, Ohio, Oklahoma, Pennsylvania anthracite, Pennsylvania bituminous, Tennessee, Texas, Utah, Virginia, Washington, West Virginia Northern, West Virginia Southern, and Wyoming.  
+<p> 
+The following coal-producing States are split in origin of coal, as defined by: 
+<ul> <li> 
+<b>Kentucky, Eastern</b>. All mines in the following counties in Eastern Kentucky: Bell, Boyd, Breathitt, Carter, Clay, Clinton, Elliot, Estill, Floyd, Greenup, Harlan, Jackson, Johnson, Knott, Knox, Laurel, Lawrence, Lee, Leslie, Letcher, Lewis, Magoffin, Martin, McCreary,  
+Menifee, Morgan, Owsley, Perry, Pike, Powell, Pulaski, Rockcastle, Rowan, Wayne, Whitley, and Wolfe. 
+</li> <li>
+<b>Kentucky, Western</b>.  All mines in the following counties in Western Kentucky: Breckinridge, Butler, Caldwell, Christian, Crittenden, Daviess, Edmonson, Grayson, Hancock, Hart, Henderson, Hopkins, Logan, McLean, Muhlenberg, Ohio, Todd, Union, Warren, and  
+Webster. 
+</li> <li>
+<b>Pennsylvania Anthracite</b>.  All mines in the following counties: Carbon, Columbia, Dauphin, Lackawanna, Lebanon, Luzerne, Northumberland, Schuylkill, Sullivan, and Susquehanna. All anthracite mines in Bradford County. 
+</li> <li>
+<b>Pennsylvania Bituminous</b>.  All mines located in the following counties: Allegheny, Armstrong, Beaver, Bedford, Butler, Cambria, Clarion, Clearfield, Elk, Fayette, Greene, Indiana, Jefferson, Lawrence, Lycoming, Somerset, Venango, Washington, and Westmoreland, and all bituminous mines in Bradford County. 
+</li> <li>
+<b>West Virginia, Northern</b>.  All mines in the following counties (formerly defined as Coal-Producing Districts 1, 3, ): Barbour, Brooke, Braxton, Calhoun, Doddridge, Gilmer, Grant, Hancock, Harrison, Jackson, Lewis, Marion, Marshall, Mineral, Monongalia, Ohio, Pleasants, Preston, Randolph, Ritchie, Roane, Taylor, Tucker, Tyler, Upshur, Webster, Wetzel, Wirt, and Wood. 
+</li> <li>
+<b>West Virginia, Southern</b>.  All mines in the following counties (formerly Defined  as Coal-Producing Districts 7 ): Boone, Cabell, Clay, Fayette, Greenbrier, Kanawha, Lincoln, Logan, Mason, McDowell, Mercer, Mingo, Nicholas, Pocahontas, Putnam, Raleigh, Summers, Wayne, and Wyoming.
+</li> </ul></p>
+                                             <p><strong><a name="coal_bed_meth"></a>Coalbed Methane Well Gas:</strong>&nbsp;&nbsp;Methane produced from coal seams. Coalbed methane is formed during coalification, which is the geologic process that transforms organic material into coal.</p>
+                                             <p><strong><a name="cogen2"></a>Cogenerator:</strong>&nbsp;&nbsp;A generating facility that produces electricity and another form of useful thermal energy (such as heat or steam), used for industrial, commercial, heating, or cooling purposes. To receive status as a qualifying facility (QF) under the Public Utility Regulatory Policies Act (PURPA), the facility must produce electric energy and "another form of useful thermal energy through the sequential use of energy" and meet certain ownership, operating, and efficiency criteria established by the Federal Energy Regulatory Commission (FERC).(See the Code of Federal Regulations, Title 18, Part 292.)</p>
+                                             <p><strong><a name="coke"></a>Coke (coal):</strong>&nbsp;&nbsp;A solid carbonaceous residue derived from low-ash, low-sulfur bituminous coal from which the volatile constituents are driven off by baking in an oven at temperatures as high as 2,000 degrees Fahrenheit so that the fixed carbon and residual ash are fused together. Coke is used as a fuel and as a reducing agent in smelting iron ore in a blast furnace. Coke from coal is grey, hard, and porous and has a heating value of 24.8 million Btu per ton.</p>
+                                             <p><strong><a name="coke_petro"></a>Coke (petroleum):</strong>&nbsp;&nbsp;A residue high in carbon content and low in hydrogen that is the final product of thermal decomposition in the condensation process in cracking. This product is reported as marketable coke or catalyst coke. The conversion is 5 barrels (of 42 U.S. gallons each) per short ton.</p>
+                                             <p><strong><a name="coke_battery"></a>Coke Battery:</strong>&nbsp;&nbsp;A series of coke ovens stacked in rows into which coal is loaded and processed into coke. </p>
+                                             <p><strong><a name="coke_oven"></a>Coke Oven:</strong>&nbsp;&nbsp;A chamber of brick or other heat-resistant material in which coal is heated to separate the coal gas, coal water, and tar.  The coal gas and coal water fuse together with carbon and the remaining ash, forming a hard residue commonly referred to as coke.  Coke is primarily used in steel production.  There are two types of coke ovens:  (1) beehive ovens, which were originally built round with a spherical top like an old-fashioned beehive, and have an opening in the top and various small openings for draft at the base. The ovens were developed into banks (rows) of joining cubicles.  During the heating process of the coal, tar, gas, and other byproducts are lost. (2) Byproduct ovens, which were built in rectangular form with the front and back removable, and which are arranged so that all volatile byproducts can be pumped out.</p>
+                                             <p><strong><a name="coke_pl"></a>Coke plants:</strong>&nbsp;&nbsp;Plants where coal is carbonized for the manufacture of coke in slot or beehive ovens.</p>
+                                             <p><strong><a name="coking_coal"></a>Coking coal:</strong>&nbsp;&nbsp;Bituminous coal suitable for making coke. See <a href="index.php?id=C#coke ">coke (coal)</a>.</p>
+                                             <p><strong><a name="compl_coal"></a>Compliance coal:</strong>&nbsp;&nbsp;A coal or a blend of coals that meets sulfur dioxide emission standards for air quality without the need for flue gas desulfurization.</p>
+                                             <p><strong><a name="cont_mining"></a>Continuous mining:</strong>&nbsp;&nbsp;A form of room pillar mining in which a continuous mining machine extracts and removes coal from the working face in one operation; no blasting is required.</p>
+                                             <p><strong><a name="conv_mining"></a>Conventional mining:</strong>&nbsp;&nbsp;The oldest form of room pillar mining, which consists of a series of operations that involve cutting the coal bed, so it breaks easily when blasted with explosives or high pressure air, and then loading the broken coal.</p>
+                                             <p><strong><a name="CIF"></a>Cost, insurance, freight (CIF):</strong>&nbsp;&nbsp;A type of sale in which the buyer of the product agrees to pay a unit price that includes the f.o.b. value of the product at the point of origin plus all costs of insurance and transportation. This type of transaction differs from a "delivered" purchase in that the buyer accepts the quantity as determined at the loading port (as certified by the Bill of Lading and Quality Report) rather than pay on the basis of the quantity and quality ascertained at the unloading port. It is similar to the terms of an f.o.b. sale except that the seller, as a service for which he is compensated, arranges for transportation and insurance.</p>
+                                             <p><strong><a name="culm"></a>Culm:</strong>&nbsp;&nbsp;Waste from Pennsylvania anthracite preparation plants, consisting of coarse rock fragments containing as much as 30 percent small sized coal; sometimes defined as including very fine coal particles called silt. Its heat value ranges from 8 to 17 million Btu per short ton.</p>
+                                             <p><strong><a name="cum_depl"></a>Cumulative depletion:</strong>&nbsp;&nbsp;The sum in tons of coal extracted and lost in mining as of a stated date for a specified area or a specified coal bed.</p>
+                                             <p><strong><a name="customs_district-coal"></a>Customs district (coal):</strong>&nbsp;&nbsp;Customs districts, as defined by the Bureau of the Census, U.S. Department of Commerce, " Monthly Report EM 545, " are as follows:   <ul> <li> <b>Eastern</b>: Bridgeport, CT, Washington, DC, Boston, MA, Baltimore, MD, Portland, ME, Buffalo, NY, New York City, NY, Ogdensburg, NY, Philadelphia, PA, Providence, RI, Norfolk, VA, St. Albans, VT.</li>   <li> <b>Southern</b>: Mobile, AL, Savannah, GA, Miami, FL, Tampa, FL, New Orleans, LA, Wilmington, NC, San Juan, PR, Charleston, SC, Dallas-Fort Worth, TX, El Paso, TX, Houston-Galveston, TX, Laredo, TX, Virgin Islands.</li>    <li><b> Western</b>: Anchorage, AK, Nogales, AZ, Los Angeles, CA, San Diego, CA, San Francisco, CA, Honolulu, HI, Great Falls, MT, Portland, OR, Seattle, WA.</li>    <li><b>Northern</b>: Chicago, IL, Detroit, MI, Duluth, MN, Minneapolis, MN, St. Louis, MO, Pembina, ND, Cleveland, OH, Milwaukee, WI.</li> </ul></p>
+                                             <p><strong><a name="demo_reserv_base"></a>Demonstrated reserve base (coal):</strong>&nbsp;&nbsp;A collective term for the sum of coal in both measured and indicated resource categories of reliability, representing 100 percent of the in-place coal in those categories as of a certain date that meet specific minability criteria.  Includes beds of bituminous coal and anthracite 28 or more inches thick and beds of subbituminuous coal 60 or more inches thick that can occur at depths of up to 1,000 feet. Includes beds of lignite 60 or more inches thick that can be surface mined. Includes also thinner and/or deeper beds that presently are being mined or for which there is evidence that they could be mined commercially at a given time.  Represents that portion of the identified coal resource from which reserves are calculated.</p>
+                                             <p><strong><a name="dem_res"></a>Demonstrated resources:</strong>&nbsp;&nbsp;Same qualifications as identified resources, but include measured and indicated degrees of geologic assurance and excludes the inferred.</p>
+                                             <p><strong><a name="dep_res"></a>Depleted resources:</strong>&nbsp;&nbsp;Resources that have been mined; include coal recovered, coal lost in mining, and coal reclassified as subeconomic because of mining.</p>
+                                             <p><strong><a name="dep_coal"></a>Depletion (coal):</strong>&nbsp;&nbsp;The subtraction of both tonnage produced and the tonnage lost to mining from identified resources to determine the remaining tonnage as of a certain time.</p>
+                                             <p><strong><a name="dep_factor"></a>Depletion factor:</strong>&nbsp;&nbsp;The multiplier applied to the tonnage produced to compute depletion. This multiplier takes into account both the tonnage recovered and the tonnage lost due to mining. The depletion factor is the reciprocal of the recovery factor in relation to a given quantity of production.</p>
+                                             <p><strong><a name="dir_labor_hr"></a>Direct labor hours:</strong>&nbsp;&nbsp;Direct labor hours worked by all mining employees at a mining operation during the year. Includes hours worked by those employees engaged in production, preparation, development, maintenance, repair, shop or yard work management, and technical or engineering work. Excludes office workers. Excludes vacation and leave hours.</p>
+                                             <p><strong><a name="dredge_mine"></a>Dredge mining:</strong>&nbsp;&nbsp;A method of recovering coal from rivers or streams.</p>
+                                             <p><strong><a name="drift_mine"></a>Drift mine:</strong>&nbsp;&nbsp;A mine that opens horizontally into the coal bed or coal outcrop.</p>
+                                             <p><strong><a name="dry_coal"></a>Dry (coal) basis:</strong>&nbsp;&nbsp;Coal quality data calculated to at heoretical basis in which no moisture is associated with the sample. This basis is determined by measuring the weight loss of a sample when its inherent moisture is driven off under controlled conditions of low temperature air-drying followed by heating to just above the boiling point of water (104 to 110 degrees Centigrade).</p>
+                                             <p><strong><a name="el_power_plant"></a>Electric power plant:</strong>&nbsp;&nbsp;A station containing prime movers, electric generators, and auxiliary equipment for converting mechanical, chemical, and/or fission energy into electric energy.</p>
+                                             <p><strong><a name="el_power_syst"></a>Electric power system:</strong>&nbsp;&nbsp;An individual electric power entity--a company; an electric cooperative; a public electric supply corporation as the Tennessee Valley Authority; a similar Federal department or agency such as the Bonneville Power Administration; the Bureau of Reclamation or the Corps of Engineers; a municipally owned electric department offering service to the public; or an electric public utility district (a "PUD"); also a jointly owned electric supply project such as the Keystone.</p>
+                                             <p><strong><a name="el_util_sector"></a>Electric utility sector:</strong>&nbsp;&nbsp;The electric utility sector consists of privately and publicly owned establishments that generate, transmit, distribute, or sell electricity primarily for use by the public and that meet the definition of an electric utility. Non utility power producers are not included in the electric sector.</p>
+                                             <p><strong><a name="energy"></a>Energy:</strong>&nbsp;&nbsp;The capacity for doing work as measured by the capability of doing work (potential energy) or the conversion of this capability to motion (kinetic energy). Energy has several forms, some of which are easily convertible and can be changed to another form useful for work. Most of the world's convertible energy comes from fossil fuels that are burned to produce heat that is then used as a transfer medium to mechanical or other means in order to accomplish tasks. Electrical energy is usually measured in kilowatthours, while heat energy is usually measured in British thermal units (Btu).</p>
+                                             <p><strong><a name="energy_cons"></a>Energy consumption:</strong>&nbsp;&nbsp;The use of energy as a source of heat or power or as a raw material input to a manufacturing process.</p>
+                                             <p><strong><a name="env_restrict"></a>Environmental restrictions:</strong>&nbsp;&nbsp;In reference to coal accessibility, land-use restrictions that constrain, postpone, or prohibit mining in order to protect environmental resources of an area; for example, surface- or ground water quality, air quality affected by mining, or plants or animals or their habitats.</p>
+                                             <p><strong><a name="rrerr"></a>Estimated Recoverable Reserves (coal):</strong>&nbsp;&nbsp;An estimate of coal reserves, based on a demonstrated reserve base, adjusted for assumed accessibility and recovery factors, and does not include any specific economic feasibility criteria.</p>
+                                             <p><strong><a name="fas_value"></a>f.a.s. value:</strong>&nbsp;&nbsp;<a href="index.php?id=F#f.a.s.">Free alongside ship</a> value. The value of a commodity at the port of exportation, generally including the purchase price plus all charges incurred in placing the commodity alongside the carrier at the port of exportation in the country of exportation.</p>
+                                             <p><strong><a name="fed_coal_lease"></a>Federal coal lease:</strong>&nbsp;&nbsp;A lease granted to a mining company to produce coal from land owned and administered by the Federal Government in exchange for royalties and other revenues.</p>
+                                             <p><strong><a name="fed_ener_rc"></a>Federal Energy Regulatory Commission (FERC):</strong>&nbsp;&nbsp;The Federal agency with jurisdiction over interstate electricity sales, wholesale electric rates, hydroelectric licensing, natural gas pricing, oil pipeline rates, and gas pipeline certification. FERC is an independent regulatory agency within the Department of Energy and is the successor to the Federal Power Commission.</p>
+                                             <p><strong><a name="fixed_carb"></a>Fixed carbon:</strong>&nbsp;&nbsp;The nonvolatile matter in coal minus the ash. Fixed carbon is the solid residue other than ash obtained by prescribed methods of destructive distillation of a coal. Fixed carbon is the part of the total carbon that remains when coal is heated in a closed vessel until all matter is driven off.</p>
+                                             <p><strong><a name="floor_coal"></a>Floor (coal):</strong>&nbsp;&nbsp;The upper surface of the stratum underlying a coal seam. In coals that were formed in persistent swamp environments, the floor is typically a bed of clay, known as "underclay," representing the soil in which the trees or other coal-forming swamp vegetation was rooted.</p>
+                                             <p><strong><a name="foreign_firms_coal"></a>Foreign-controlled firms (coal):</strong>&nbsp;&nbsp;Foreign-controlled firms are U.S. coal producers with more than 50 percent of their stock or assets owned by a foreign firm.</p>
+                                             <p><strong><a name="foss_fuel_elec_gen"></a>Fossil fuel electric generation:</strong>&nbsp;&nbsp;Electric generation in which the <a href="index.php?id=P#prime_mover">prime mover</a> is an internal combustion engine or a <a href="index.php?id=T#turbine">turbine</a> rotated by high-pressure steam produced in a <a href="index.php?id=B#boiler">boiler</a> or by a hot exhaust gas produced from the burning of <a href="index.php?id=F#foss_fuel">fossil fuels</a>.</p>
+                                             <p><strong><a name="geol_ass"></a>Geologic assurance:</strong>&nbsp;&nbsp;State of sureness, confidence, or certainty of the existence of a quantity of resources based on the distance from points where coal is measured or sampled and on the abundance and quality of geologic data as related to thickness of over burden, rank, quality, thickness of coal, areal extent, geologic history, structure, and correlations of coal beds and enclosing rocks. The degree of assurance increases as the nearness to points of control, abundance, and quality of geologic data increases.</p>
+                                             <p><strong><a name="geol_cons"></a>Geologic considerations:</strong>&nbsp;&nbsp;Conditions in the coal deposit or in the rocks in which it occurs that may complicate or preclude mining. Geologic considerations are evaluated in the context of the current state of technology and regulations, so the impact on mining may change with time.</p>
+                                             <p><strong><a name="geoth_energy"></a>Geothermal energy:</strong>&nbsp;&nbsp;Hot water or steam extracted from geothermal reservoirs in the earth's crust. Water or steam extracted from geothermal reservoirs can be used for geothermal heat pumps, water heating, or electricity generation.</p>
+                                             <p><strong><a name="gob"></a>Gob:</strong>&nbsp;&nbsp;To leave in a mine coal and other materials that cannot be sold.  </p>
+                                             <p><strong><a name="gob_pile"></a>Gob Pile:</strong>&nbsp;&nbsp;A pile of loose waste material in a mine, or backfill waste material packed in stopes (steps or layers) to support the roof of a mine.  A gob pile is also called a “honey” or “refuse” pile.  This term is primarily used in underground mining.</p>
+                                             <p><strong><a name="gross_dom_prod"></a>Gross domestic product (GDP):</strong>&nbsp;&nbsp;The total value of goods and services produced by labor and property located in the United States. As long as the labor and property are located in the United States, the supplier (that is, the workers and, for property, the owners) may be either U.S. residents or residents of foreign countries.</p>
+                                             <p><strong><a name="hand_load"></a>Hand loading:</strong>&nbsp;&nbsp;An underground loading method by which coal is removed from the working face by manual labor through the use of a shovel for conveyance to the surface. Though rapidly disappearing, it is still used in small-tonnage mines.</p>
+                                             <p><strong><a name="highwall"></a>Highwall:</strong>&nbsp;&nbsp;The unexcavated face of exposed over-burden and coal in a surface mine.</p>
+                                             <p><strong><a name="hydro_power"></a>Hydroelectric power:</strong>&nbsp;&nbsp;The use of flowing water to produce electrical energy.</p>
+                                             <p><strong><a name="hypo_res_coal"></a>Hypothetical resources (coal):</strong>&nbsp;&nbsp;Undiscovered coal resources in beds that may reasonably be expected to exist in known mining districts under known geologic conditions. In general, hypothetical resources are in broad areas of coal fields where points of observation are absent and evidence is from distant outcrops, drill holes, or wells. Exploration that confirms their existence and better defines their quantity and quality would permit their reclassification as identified resources. Quantitative estimates are based on a broad knowledge of the geologic character of coalbed or region. Measurements of coal thickness are more than 6 miles apart. The assumption of continuity of coalbed is supported only by geologic evidence.</p>
+                                             <p><strong><a name="id_res"></a>Identified resources:</strong>&nbsp;&nbsp;Coal deposits whose location, rank, quality, and quantity are known from geologic evidence supported by engineering measurements. Included are beds of bituminous coal and anthracite (14 or more inches thick) and beds of subbituminous coal and lignite (30 or more inches thick) that occur at depths to 6,000 feet. The existence and quantity of these beds have been delineated within specified degrees of geologic assurance as measured, indicated, or inferred. Also included are thinner and/or deeper beds that presently are being mined or for which there is evidence that they could be mined commercially.</p>
+                                             <p><strong><a name="imp_price_defl"></a>Implicit price deflator:</strong>&nbsp;&nbsp;The implicit price deflator, published by the U.S. Department of Commerce, Bureau of Economic Analysis, is used to convert nominal figures to real figures.</p>
+                                             <p><strong><a name="ind_res_coal"></a>Indicated resources, coal:</strong>&nbsp;&nbsp;Coal for which estimates of the rank, quality, and quantity are based partly on sample analyses and measurements and partly on reasonable geologic projections. Indicated resources are computed partly from specified measurements and partly from projection of visible data for a reasonable distance on the basis of geologic evidence. The points of observation are 1/2 to 1-1/2miles apart. Indicated coal is projected to extend as a 1/2-mile-widebelt that lies more than 1/4 mile from the outcrop, points of observation, or measurement.</p>
+                                             <p><strong><a name="ind_restr_coal"></a>Industrial restrictions (coal):</strong>&nbsp;&nbsp;Land-use restrictions that constrain, postpone, or prohibit mining in order to meet other industrial needs or goals; for example, resources not mined due to safety concerns or due to industrial or societal priorities, such as to preserve oil or gas wells that penetrate the coal reserves; to protect surface features such as pipelines, power lines, or company facilities; or to preserve public or private assets, such as highways, railroads, parks, or buildings.</p>
+                                             <p><strong><a name="ind_sect"></a>Industrial sector:</strong>&nbsp;&nbsp;An energy-consuming sector that consists of all facilities and equipment used for producing, processing, or assembling goods.  The industrial sector encompasses the following types of activity manufacturing (NAICS codes 31-33); agriculture, forestry, fishing and hunting (NAICS code 11); mining, including oil and gas extraction (NAICS code 21); and construction (NAICS code 23). Overall energy use in this sector is largely for process heat and cooling and powering machinery, with lesser amounts used for facility heating, air conditioning, and lighting. Fossil fuels are also used as raw material inputs to manufactured products. Note: This sector includes generators that produce electricity and/or useful thermal output primarily to support the above-mentioned industrial activities. Various EIA programs differ in sectoral coverage.</p>
+                                             <p><strong><a name="irb"></a>Inferred reserve base (coal):</strong>&nbsp;&nbsp;the resources in the inferred reliability category that meet the same criteria of bed thickness and depth from surface as the demonstrated reserve base.</p>
+                                             <p><strong><a name="inf_res"></a>Inferred resources:</strong>&nbsp;&nbsp;Coal in unexplored extensions of demonstrated resources for which estimates of the quality and size are based on geologic evidence and projection. Quantitative estimates are based largely on broad knowledge of the geologic character of the bed or region and where few measurements of bed thickness are available. The estimates are based primarily on an assumed continuation from demonstrated coal for which there is geologic evidence. The points of observation are 1-1/2 to 6 miles apart. Inferred coal is projected to extend as a 2-1/4-mile wide belt that lies more than 3/4 mile from the outcrop, points of observation, or measurement.</p>
+                                             <p><strong><a name="interburden"></a>Interburden:</strong>&nbsp;&nbsp;Material of any nature that lies between or separates coal seams.  Term is primarily used in surface mining.</p>
+                                             <p><strong><a name="isopach"></a>Isopach:</strong>&nbsp;&nbsp;A line on a map drawn through points of equal thickness of a designated unit (such as a coal bed).</p>
+                                             <p><strong><a name="land_restrict"></a>Land-use restrictions:</strong>&nbsp;&nbsp;Constraints placed upon mining by societal policies to protect surface features or entities that could be affected by mining. Because laws and regulations may be modified or repealed, the restrictions, including industrial and environmental restrictions, are subject to change.</p>
+                                             <p><strong><a name="lignite"></a>Lignite:</strong>&nbsp;&nbsp;The lowest rank of coal, often referred to as brown coal, used almost exclusively as fuel for steam-electric power generation. It is brownish-black and has a high inherent moisture content, sometimes as high as 45 percent The heat content of lignite ranges from 9 to 17 million Btu per ton on a moist, mineral-matter-free basis. The heat content of lignite consumed in the United States averages 13 million Btu per ton, on the as-received basis (i.e. containing both inherent moisture and mineral matter).</p>
+                                             <p><strong><a name="long_min"></a>Longwall mining:</strong>&nbsp;&nbsp;An automated form of underground coal mining characterized by high recovery and extraction rates, feasible only in relatively flat-lying, thick, and uniform coalbeds. A high-powered cutting machine is passed across the exposed face of coal, shearing away broken coal, which is continuously hauled away by a floor-level conveyor system. Longwall mining extracts all machine-minable coal between the floor and ceiling within a contiguous block of coal, known as a panel, leaving no support pillars within the panel area. Panel dimensions vary over time and with mining conditions but currently average about 900 feet wide (coal face width) and more than 8,000 feet long (the minable extent of the panel, measured indirection of mining). Longwall mining is done under movable roof supports that are advanced as the bed is cut. The roof in the mined-out area is allowed to fall as the mining advances.</p>
+                                             <p><strong><a name="low_coal"></a>Low volatile bituminous coal:</strong>&nbsp;&nbsp;See <a href="index.php?id=B#bit_coal">Bituminous Coal</a>.</p>
+                                             <p><strong><a name="manufacturing"></a>Manufacturing:</strong>&nbsp;&nbsp;An energy-consuming subsector of the industrial sector that consists of all facilities and equipment engaged in the mechanical, physical, chemical, or electronic transformation of materials, substances, or components into new products. Assembly of component parts of products is included, except for that which is included in construction.</p>
+                                             <p><strong><a name="meas_resources"></a>Measured resources, coal:</strong>&nbsp;&nbsp;Coal resources for which estimates of the rank, quality, and quantity have been computed, within a margin of error of less than 20 percent, from sample analyses and measurements from closely spaced and geologically well known sample sites. Measured resources are computed from dimensions revealed in outcrops, trenches, mine workings, and drill holes. The points of observation and measurement are so closely spaced and the thickness and extent of coals are so well defined that the tonnage is judged to be accurate within 20 percent. Although the spacing of the points of observation necessary to demonstrate continuity of the coal differs from region to region, according to the character of the coalbeds, the point of observation are no greater than 1/2 mile apart. Measured coal is projected to extend as a belt 1/4 mile wide from the outcrop or points of observation or measurement.</p>
+                                             <p><strong><a name="med_coal"></a>Medium-volatile bituminous coal:</strong>&nbsp;&nbsp;See <a href="index.php?id=B#bit_coal">Bituminous coal</a>.</p>
+                                             <p><strong><a name="meta_anth"></a>Meta-anthracite:</strong>&nbsp;&nbsp;See <a href="index.php?id=A#anthr">Anthracite</a>.</p>
+                                             <p><strong><a name="metal_coal"></a>Metallurgical coal:</strong>&nbsp;&nbsp;Coking coal and pulverized coal consumed in making steel.</p>
+                                             <p><strong><a name="metric_ton"></a>Metric ton (mt):</strong>&nbsp;&nbsp;A unit of weight equal to 2,204.6 pounds.</p>
+                                             <p><strong><a name="minable"></a>Minable:</strong>&nbsp;&nbsp;Capable of being mined under current mining technology and environmental and legal restrictions, rules, and regulations.</p>
+                                             <p><strong><a name="mine_type"></a>Mine Type:</strong>&nbsp;&nbsp;See <a href="index.php?id=S#surface_mine">Surface Mine</a> and <a href="index.php?id=U#und_mine">Underground Mine</a>. </p>
+                                             <p><strong><a name="min_basis"></a>Mineral-matter-free basis:</strong>&nbsp;&nbsp;Mineral matter in coal is the parent material in coal from which ash is derived and which comes from minerals present in the original plant materials that formed the coal, or from extraneous sources such as sediments and precipitates from mineralized water. Mineral matter in coal cannot be analytically determined and is commonly calculated using data on ash and ash-forming constituents. Coal analyses are calculated to the mineral matter free basis by adjusting formulas used in calculations in order to deduct the weight of mineral matter from the total coal.</p>
+                                             <p><strong><a name="moist_basis"></a>Moist (coal) basis:</strong>&nbsp;&nbsp;Moist coal contains its natural inherent or bed moisture, but does not include water adhering to the surface. Coal analyses expressed on a moist basis are performed or adjusted so as to describe the data when the coal contains only that moisture that exists in the bed in its natural state of deposition and when the coal has not lost any moisture due to drying.</p>
+                                             <p><strong><a name="naics"></a>NAICS (<http://www.census.gov/epcd/www/naics.html>North American Industry Classification System</a>):</strong>&nbsp;&nbsp;A coding system developed jointly by the United States, Canada, and Mexico to classify businesses and industries according to the type of economic activity in which they are engaged. NAICS replaces the Standard Industrial Classification (SIC) codes.</p>
+                                             <p><strong><a name="nat_gas"></a>Natural gas:</strong>&nbsp;&nbsp;A gaseous mixture of hydrocarbon compounds, the primary one being <a href="index.php?id=M#methane">methane</a>.</p>
+                                             <p><strong><a name="ng_dry"></a>Natural gas, "dry":</strong>&nbsp;&nbsp;See <a href="index.php?id=D#dry_nat_gas">Dry natural gas</a>.</p>
+                                             <p><strong><a name="nom_price"></a>Nominal price:</strong>&nbsp;&nbsp;The price paid for a product or service at the time of the transaction. Nominal prices are those that have not been adjusted to remove the effect of changes in the purchasing power of the dollar; they reflect buying power in the year in which the transaction occurred.</p>
+                                             <p><strong><a name="non_comb_use"></a>Non-combustion use:</strong>&nbsp;&nbsp;Fossil fuels (coal, natural gas, and petroleum products) that are not burned to release energy and instead used directly as construction materials, chemical feedstocks, lubricants, solvents, waxes, and other products.  “Non-combustion use” is sometimes used synonymously with “Nonfuel use (of energy).”</p>
+                                             <p><strong><a name="non_comb_use"></a>Non-Combustion Use:</strong>&nbsp;&nbsp;Fossil fuels (coal, natural gas, and petroleum products) that are not burned to release energy and instead used directly as construction materials, chemical feedstocks, lubricants, solvents, waxes, and other products.  “Non-combustion use” is sometimes used synonymously with “Nonfuel use (of energy).”</p>
+                                             <p><strong><a name="non_met_coal"></a>Non-metallurgical coal:</strong>&nbsp;&nbsp;Coal that is not expected to be used in coke ovens to produce coke.</p>
+                                             <p><strong><a name="nonutil_pp"></a>Nonutility power producer:</strong>&nbsp;&nbsp;A corporation, person, agency, authority, or other legal entity or instrumentality that owns or operates facilities for electric generation and is not an electric utility. Nonutility power producers include qualifying cogenerators, qualifying small power producers, and other nonutility generators (including independent power producers). Non-utility power producers are without a designated franchised service area and do not file forms listed in the Code of Federal Regulations, Title 18, Part 141</p>
+                                             <p><strong><a name="naics"></a>North American Industry Classification System (NAICS):</strong>&nbsp;&nbsp;A new classification scheme, developed by the Office of Management and Budget to replace the Standard Industrial Classification (SIC) System, that categorizes establishments according to the types of production processes they primarily use.</p>
+                                             <p><strong><a name="nuc_power"></a>Nuclear electric power (nuclear power):</strong>&nbsp;&nbsp;Electricity generated by the use of the thermal energy released from the fission of nuclear fuel in a reactor.</p>
+                                             <p><strong><a name="num_mines"></a>Number of mines:</strong>&nbsp;&nbsp;The number of mines, or mines collocated with preparation plants or tipples, located in a particular geographic area (State or region). If a mine is mining coal across two counties within a State, or across two States, then it is counted as two operations. This is done so that EIA can separate production by State and county.</p>
+                                             <p><strong><a name="num_min_op"></a>Number of mining operations:</strong>&nbsp;&nbsp;The number of mining operations includes preparation plants with greater than 5,000 total direct labor hours. Mining operations that consist of a mine and preparation plant, or a preparation plant only, will be counted as two operations if the preparation plant processes both underground and surface coal. Excluded are silt, culm, refuse bank, slurry dam, and dredge operations except for Pennsylvania anthracite. Excludes mines producing less than 10,000 short tons of coal during the year.</p>
+                                             <p><strong><a name="open_mark_coal"></a>Open Market Coal:</strong>&nbsp;&nbsp;Coal sold in the open market (i.e., coal sold to companies other than in the reporting company’s parent company or an operating subsidiary of the parent company).</p>
+                                             <p><strong><a name="oper_sub"></a>Operating subsidiary:</strong>&nbsp;&nbsp;Company that operates a coal mining operation and is owned by another company (i.e., the parent company).</p>
+                                             <p><strong><a name="Other Hydrocarbons"></a>Other Hydrocarbons:</strong>&nbsp;&nbsp;Materials received by a refinery and consumed as a raw material.  Includes hydrogen, coal tar derivatives, gilsonite.  Excludes natural gas used for fuel or hydrogen feedstock. </p>
+                                             <p><strong><a name="other_ind"></a>Other industrial plant:</strong>&nbsp;&nbsp;Industrial users, not including coke plants, engaged in the mechanical or chemical transformation of materials or substances into new products (manufacturing); and companies engaged in the agriculture, mining, or construction industries.</p>
+                                             <p><strong><a name="other_power"></a>Other power producers:</strong>&nbsp;&nbsp;Independent power producers that generate electricity and cogeneration plants that are not included in the other industrial, coke and commercial sectors.</p>
+                                             <p><strong><a name="overburden"></a>Overburden:</strong>&nbsp;&nbsp;Any material, consolidated or unconsolidated, that overlies a coal deposit.</p>
+                                             <p><strong><a name="parent_company"></a>Parent company:</strong>&nbsp;&nbsp;An affiliated company that exercises ultimate control over a business entity, either directly or indirectly, through one or more intermediaries.</p>
+                                             <p><strong><a name="parting"></a>Parting:</strong>&nbsp;&nbsp;A layer of rock within a coalbed that lies roughly parallel to the coalbed and has the effect of splitting the bed into two divisions. </p>
+                                             <p><strong><a name="perc_util"></a>Percent utilization:</strong>&nbsp;&nbsp;The ratio of total production to productive capacity, times 100.</p>
+                                             <p><strong><a name="photo_energy"></a>Photovoltaic and solar thermal energy (as usedat electric utilities):</strong>&nbsp;&nbsp;Energy radiated by the sun as electromagnetic waves (electromagnetic radiation) that is converted at electric utilities into electricity by means of solar (photovoltaic) cells or concentrating (focusing) collectors.</p>
+                                             <p><strong><a name="prod_coal_stocks"></a>Producer and distributor coal stocks:</strong>&nbsp;&nbsp;Producer and distributor coal stocks consist of coal held in stock by producers/distributors at the end of a reporting period.</p>
+                                             <p><strong><a name="prod_cap"></a>Production capacity:</strong>&nbsp;&nbsp;The amount of product that can be produced from processing facilities.</p>
+                                             <p><strong><a name="prod_cap"></a>Productive capacity:</strong>&nbsp;&nbsp;The maximum amount of coal that a mining operation can produce or process during a period with the existing mining equipment and/or preparation plant in place, assuming that the labor and materials sufficient to utilize the plant and equipment are available, and that the market exists for the maximum production.</p>
+                                             <p><strong><a name="quadrillion"></a>Quadrillion:</strong>&nbsp;&nbsp;The quantity 1,000,000,000,000,000(10 to the 15th power).</p>
+                                             <p><strong><a name="quality"></a>Quality or grade (of coal):</strong>&nbsp;&nbsp;An informal classification of coal relating to its suitability for use for a particular purpose. Refers to individual measurements such as heat value, fixed carbon, moisture, ash, sulfur, major, minor, and trace elements, coking properties, petrologic properties, and particular organic constituents. The individual quality elements may be aggregated in various ways to classify coal for such special purposes as metallurgical, gas, petrochemical, and blending usages.</p>
+                                             <p><strong><a name="raw_coal"></a>Raw Coal:</strong>&nbsp;&nbsp;Coal that has received no preparation other than possibly screening. </p>
+                                             <p><strong><a name="real_price"></a>Real price:</strong>&nbsp;&nbsp;A price that has been adjusted to remove the effect of changes in the purchasing power of the dollar. Real prices, which are expressed in constant dollars, usually reflect buying power relative to a base year.</p>
+                                             <p><strong><a name="recoverability"></a>Recoverability:</strong>&nbsp;&nbsp;In reference to accessible coal resources, the condition of being physically, technologically, and economically minable. Recovery rates and recovery factors may be determined or estimated for coal resources without certain knowledge of their economic minability; therefore, the availability of recovery rates or factors does not predict recoverability.</p>
+                                             <p><strong><a name="recov_coal"></a>Recoverable coal:</strong>&nbsp;&nbsp;Coal that is, or can be, extracted from a coal bed during mining.</p>
+                                             <p><strong><a name="recoverable_resources_coal"></a>Recoverable Resources of Coal:</strong>&nbsp;&nbsp;The sum of measured resources plus indicated resources.   </p>
+                                             <p><strong><a name="recov_factor"></a>Recovery factor (coal):</strong>&nbsp;&nbsp;The percentage of total tons of coal estimated to be recoverable from a given area in relation to the total tonnage estimated to be in the demonstrated reserve base. The estimated recovery factors for the demonstrated reserve base generally are 50 percent for underground mining methods and 80 percent for surface mining methods. More precise recovery factors can be computed by determining the total coal in place and the total recoverable in any specific locale.</p>
+                                             <p><strong><a name="recov_per"></a>Recovery percentage (coal):</strong>&nbsp;&nbsp;The percentage of coal that can be recovered from the coal deposits at existing mines.</p>
+                                             <p><strong><a name="refined_coal"></a>Refined coal:</strong>&nbsp;&nbsp;A coal product that is created when impurities and/or moisture are removed to improve heat content and reduce emissions.  Includes any coal that meets the IRS definition of refined coal (<a href="http://www.irs.gov/pub/irs-drop/n-10-54.doc">Notice 2010-54</a> or any superseding IRS notices). Does not include coal processed by coal preparation plants.</p>
+                                             <p><strong><a name="refuse_bank"></a>Refuse bank:</strong>&nbsp;&nbsp;A repository for waste material generated by the coal cleaning process.</p>
+                                             <p><strong><a name="refuse_mine"></a>Refuse mine:</strong>&nbsp;&nbsp;A surface mine where coal is recovered from previously mined coal. It may also be known as a silt bank, culm bank, refuse bank, slurry dam, or dredge operation.</p>
+                                             <p><strong><a name="refuse_recov"></a>Refuse recovery:</strong>&nbsp;&nbsp;The recapture of coal from a refuse mine or the coal recaptured by that process.  The resulting product has been cleaned to reduce the concentration of noncombustible materials.</p>
+                                             <p><strong><a name="refuse_der_fuel"></a>Refuse-derived fuel (RDF):</strong>&nbsp;&nbsp;A fuel produced by shredding municipal solid waste (MSW). Noncombustible materials such as glass and metals are generally removed prior to making RDF. The residual material is sold as-is or compressed into pellets, bricks, or logs. RDF processing facilities are typically located near a source of MSW, while the RDF combustion facility can be located elsewhere.</p>
+                                             <p><strong><a name="rrrre"></a>Regional reserves, regional reserve estimates (coal):</strong>&nbsp;&nbsp;Same as reserves; alternative wording is used by EIA to distinguish regional reserves, which are derived by factoring (downward) from a demonstrated reserve base for one or more study areas or regions, from reserves at active mines, which are aggregated (upward) from reserve estimates reported by individual mines on Form EIA-7A.</p>
+                                             <p><strong><a name="remaining"></a>Remaining (resources/reserves) (coal) :</strong>&nbsp;&nbsp;The amount of coal in the ground after some mining, excluding coal in the ground spoiled or left in place for which later recovery is not feasible.</p>
+                                             <p><strong><a name="rep_yr_cal"></a>Report year (calendar):</strong>&nbsp;&nbsp;The 12-month period, January 1 through December 31</p>
+                                             <p><strong><a name="reserve"></a>Reserve:</strong>&nbsp;&nbsp;That portion of the demonstrated reserve base that is estimated to be recoverable at the time of determination. The reserve is derived by applying a recovery factor to that component of the identified coal resource designated as the demonstrated reserve base.</p>
+                                             <p><strong><a name="res_comm"></a>Residential/commercial (consumer category):</strong>&nbsp;&nbsp;Housing units, wholesale or retail businesses (except coal wholesale dealers); health institutions (hospitals, social and educational institutions (schools and universities); and Federal, state, and local governments (military installations, prisons, office buildings, etc.). Excludes shipments to Federal power projects, such as TVA, and rural electrification cooperatives, power districts, and state power projects.</p>
+                                             <p><strong><a name="resources"></a>Resources (Coal) :</strong>&nbsp;&nbsp;Naturally occurring concentrations or deposits of coal in the Earth's crust, in such forms and amounts that economic extraction is currently or potentially feasible.</p>
+                                             <p><strong><a name="roof"></a>Roof (coal):</strong>&nbsp;&nbsp;The rock immediately above a coal seam. The roof is commonly a shale, often carbonaceous and softer than rocks higher up in the roof strata.</p>
+                                             <p><strong><a name="rapm"></a>Room-and-pillar mining:</strong>&nbsp;&nbsp;The most common method of underground mining in which the mine roof is supported mainly by coal pillars left at regular intervals. Rooms are places where the coal is mined; pillars are areas of coal left between the rooms. Room-and-pillar mining is done either by conventional or continuous mining.</p>
+                                             <p><strong><a name="royalties_coal"></a>Royalties (coal):</strong>&nbsp;&nbsp;Payments from a lessee to the lessor, for the use of the lessor’s coal resources.  Payments are made in money or in for a stated share of production from the lessor’s mineral deposits.  Royalty rates may be expressed as an established minimum, a sliding-scale, or a step-scale. A step-scale royalty rate increases by steps as the average production on the lease increases. A sliding-scale royalty rate is based on average production and applies to all production from the lease. </p>
+                                             <p><strong><a name="run_coal"></a>Run-of-mine coal:</strong>&nbsp;&nbsp;Coal as it comes from the mine prior to screening or any other treatment.</p>
+                                             <p><strong><a name="sal_coal"></a>Salable coal:</strong>&nbsp;&nbsp;The shippable product of a coal mine or preparation plant. Depending on customer specifications, salable coal may be run-of-mine, crushed-and-screened (sized) coal, or the clean coal yield from a preparation plant.</p>
+                                             <p><strong><a name="sales_vol"></a>Sales volume (coal):</strong>&nbsp;&nbsp;The reported output from Federal and/or Indian lands, the basis of royalties. It is approximately equivalent to production, which includes coal sold, and coal added to stockpiles.</p>
+                                             <p><strong><a name="sample"></a>Sample (coal):</strong>&nbsp;&nbsp;A representative fraction of a coalbed collected by approved methods, guarded against contamination or adulteration, and analyzed to determine the nature; chemical, mineralogic, and (or) petrographic composition; percentage or parts-per-million content of specified constituents; heat value; and possibly the reactivity of the coal or its constituents.</p>
+                                             <p><strong><a name="scoop_loading"></a>Scoop loading:</strong>&nbsp;&nbsp;An underground loading method by which coal is removed from the working face by a tractor unit equipped with a hydraulically operated bucket attached to the front; also called a front-end loader.</p>
+                                             <p><strong><a name="seam"></a>Seam:</strong>&nbsp;&nbsp;A bed of coal lying between a roof and floor. Equivalent term to bed, commonly used by industry.</p>
+                                             <p><strong><a name="semianthracite"></a>Semianthracite:</strong>&nbsp;&nbsp;See <a href="index.php?id=A#anthr">Anthracite</a></p>
+                                             <p><strong><a name="shaft_mine"></a>Shaft mine:</strong>&nbsp;&nbsp;A mine that reaches the coal bed by means of a vertical shaft.</p>
+                                             <p><strong><a name="short_ton"></a>Short ton (st):</strong>&nbsp;&nbsp;A unit of weight equal to 2,000 pounds.</p>
+                                             <p><strong><a name="short_min"></a>Shortwall mining:</strong>&nbsp;&nbsp;A form of underground mining that involves the use of a continuous mining machine and movable roof supports to shear coal panels 150 to 200 feet wide and more than half a mile long. Although similar to longwall mining, shortwall mining is generally more flexible because of the smaller working area. Productivity is lower than with longwall mining because the coal is hauled to the mine face by shuttle cars as opposed to conveyors.</p>
+                                             <p><strong><a name="silt"></a>Silt:</strong>&nbsp;&nbsp;Waste from Pennsylvania anthracite preparation plants, consisting of coarse rock fragments containing as much as 30 percent small-sized coal; sometimes defined as including very fine coal particles called silt. Its heat value ranges from 8 to 17 million Btu per short ton. Synonymous with <b>culm</b>.</p>
+                                             <p><strong><a name="silt_culm"></a>Silt, culm, refuse bank, or slurry dam mining:</strong>&nbsp;&nbsp;A mining operation producing coal from these sources of coal.</p>
+                                             <p><strong><a name="slope_mine"></a>Slope mine:</strong>&nbsp;&nbsp;A mine that reaches the coal bed by means of an inclined opening.</p>
+                                             <p><strong><a name="slurry_dam"></a>Slurry dam:</strong>&nbsp;&nbsp;A repository for the silt or culm from a preparation plant.</p>
+                                             <p><strong><a name="solar_energy"></a>Solar energy:</strong>&nbsp;&nbsp;The radiant energy of the sun, which can be converted into other forms of energy, such as heat or electricity.</p>
+                                             <p><strong><a name="solvent_refined_coal"></a>Solvent Refined Coal (SRC):</strong>&nbsp;&nbsp;A tar-like fuel produced from coal when it is crushed and mixed with a hydrocarbon solvent at high temperature and pressure. </p>
+                                             <p><strong><a name="spec_res_coal"></a>Speculative resources (coal):</strong>&nbsp;&nbsp;Undiscovered coal in beds that may occur either in known types of deposits in a favorable geologic setting where no discoveries have been made, or in deposits that remain to be recognized. Exploration that confirms their existence and better defines their quantity and quality would permit their reclassification as identified resources.</p>
+                                             <p><strong><a name="stan_indus_clas"></a>Standard Industrial Classification (SIC):</strong>&nbsp;&nbsp;Replaced with North American Industry Classification System. See <a href="index.php?id=N#naics">NAICS</a>.</p>
+                                             <p><strong><a name="steam_coal"></a>Steam coal:</strong>&nbsp;&nbsp;Coal burned, primarily in boilers, to generate steam for the production of electricity or for process heating purposes, or used as a direct source of process heat.  Steam coal, also known as thermal coal, refers to all coal not classified as <a href="index.php?id=C#coking_coal">coking (or metallurgical) coal.</a> See <a href="index.php?id=C#coal_grade">coal grade.</a></p>
+                                             <p><strong><a name="stocks"></a>Stocks:</strong>&nbsp;&nbsp;Inventories of fuel stored for future use.</p>
+                                             <p><strong><a name="strip_ratio"></a>Strip or stripping ratio:</strong>&nbsp;&nbsp;The amount of overburden that must be removed to gain access to a unit amount of coal. A stripping ratio may be expressed as (1) thickness of overburden to thickness of coal, (2) volume of overburden to volume coal, (3) weight of overburden to weight of coal, or (4) cubic yards of overburden to tons of coal. A stripping ratio commonly is used to express the maximum thickness, volume, or weight of overburden that can be profitably removed to obtain a unit amount of coal.</p>
+                                             <p><strong><a name="sub_coal"></a>Subbituminous coal:</strong>&nbsp;&nbsp;A coal whose properties range from those of lignite to those of bituminous coal and used primarily as fuel for steam-electric power generation. It may be dull, dark brown to black, soft and crumbly, at the lower end of the range, to bright, jet black, hard, and relatively strong, at the upper end. Subbituminous coal contains 20 to 30 percent inherent moisture by weight. The heat content of subbituminous coal ranges from 17 to 24 million Btu per ton on a moist, mineral-matter-free basis. The heat content of subbituminous coal consumed in the United States averages 17 to 18 million Btu per ton, on the as-received basis (i.e., containing both inherent moisture and mineral matter).</p>
+                                             <p><strong><a name="sulffur"></a>Sulfur:</strong>&nbsp;&nbsp;A yellowish nonmetallic element, sometimes known as "brimstone." It is present at various levels of concentration in many fossil fuels whose combustion releases sulfur compounds that are considered harmful to the environment. Some of the most commonly used fossil fuels are categorized according to their sulfur content, with lower sulfur fuels usually selling at a higher price. Note: No.2 Distillate fuel is currently reported as having either a 0.05 percent or lower sulfur level for on-highway vehicle use or a greater than 0.05 percent sulfur level for off-highway use, home heating oil, and commercial and industrial uses. Residual fuel, regardless of use, is classified as having either no more than 1 percent sulfur or greater than 1 percent sulfur. Coal is also classified as being low- sulfur at concentrations of 1 percent or less or high-sulfur at concentrations greater than 1 percent.</p>
+                                             <p><strong><a name="tipple"></a>Tipple:</strong>&nbsp;&nbsp;A central facility used in loading coal for transportation by rail or truck.</p>
+                                             <p><strong><a name="trans_sec"></a>Transportation sector:</strong>&nbsp;&nbsp;An energy-consuming sector that consists of all vehicles whose primary purpose is transporting people and/or goods from one physical location to another. Included are automobiles; trucks; buses; motorcycles; trains, subways, and other rail vehicles; aircraft; and ships, barges, and other waterborne vehicles. Vehicles whose primary purpose is not transportation (e.g., construction cranes and bulldozers, farming vehicles, and warehouse tractors and forklifts) are classified in the sector of their primary use.<i> Note:</i> Various EIA programs differ in sectoral coverage.</p>
+                                             <p><strong><a name="und_mine"></a>Underground mine:</strong>&nbsp;&nbsp;A mine where coal is produced by tunneling into the earth to the coalbed, which is then mined with underground mining equipment such as cutting machines and continuous, longwall, and shortwall mining machines. Underground mines are classified according to the type of opening used to reach the coal, i.e., drift (level tunnel), slope (inclined tunnel), or shaft (vertical tunnel).</p>
+                                             <p><strong><a name="und_min_equip"></a>Underground mining equipment:</strong>&nbsp;&nbsp;<ul> <li>A <b>coal-cutting machine</b> is used in conventional mining to undercut, top cut, or shear the coal face so that coal can be fractured easily when blasted. It cuts 9 to 13 feet into the bed.<li> <b>Continuous auger machine</b> is used in mining coalbeds less than 3 feet thick. The auger has a cutting depth of about 5 feet and is 20 to 28 inches in diameter. Continuous auger mining usually uses a conveyor belt to haul the coal to the surface. <li><b>Continuous mining machine</b>, used during continuous mining, cuts or rips coal from the face and loads it into shuttle cars or conveyors in one operation. It eliminates the use of blasting devices and performs many functions of other equipment such as drills, cutting machines, and loaders. A continuous mining machine typically has a turning "drum" with sharp bits that cut and dig out the coal for 16 to 22 feet before mining stops so that the mined area can be supported with roof bolts. This machine can mine coal at the rate of 8 to 15 tons per minute. <li>There are of two types of <b>conveyor systems</b>: <ol> <li> A <b>mainline conveyor</b>, which is usually a permanent installation that carries coal to the surface. <li> A <b>section conveyor</b>, which connects the working face to the mainline conveyor.</li> </ol> <li><b>Face drill</b> is used in conventional mining to drill shot holes in the coalbed for explosive charges.<li><b> Loading machine</b> is used in conventional mining to scoop broken coal from the working area and load it into a shuttle car, which hauls the coal to mine cars or conveyors for delivery to the surface. <li><b>Longwall mining machine</b> shears coal from a long straight coal face (up to about 700 feet) by working back and forth across the face under a movable, hydraulic-jack roof-support system. The broken coal is transported by conveyor. Longwall machines can mine coal at the rate of 1,000 tons per shift. Mine locomotive, operating on tracks, is used to haul mine cars containing coal and other material, and to move personnel in specially designed "mantrip" cars. Large locomotives can haul more than 20 tons at a speed of about 10 miles per hour. Most mine locomotives run on electricity provided by a trolley wire; some are battery-powered.<li><b> Ram car or shuttle ram</b> is a rubber-tired haulage vehicle that is unloaded through the use of a movable steel plate located at the back of the haulage bed. <li><b>Roof-bolting machine, or roof bolter</b>, is used to drill holes and place bolts to support the mine roof. Roof bolting units can be installed on a continuous mining machine. <li><b>Scoop</b> is a rubber-tired haulage vehicle used in thin coalbeds. <li><b>Shortwall mining machine</b> generally is a continuous-mining machine used with a powered, self-advancing roof support system. It shears coal from a short coal face (up to about 150 feet long). The broken coal is hauled by shuttle cars to a conveyor belt. <li><b>Shuttle car</b> is a rubber-tired haulage vehicle that is unloaded by a built-in conveyor.</li> </ul></p>
+                                             <p><strong><a name="undis_res"></a>Undiscovered resources (coal):</strong>&nbsp;&nbsp;Unspecified bodies of coal surmised to exist on the basis of broad geologic knowledge and theory. Undiscovered resources include beds of bituminous coal and anthracite 14 inches or more thick and beds of sub bituminous coal and lignite 30 inches or more thick that are presumed to occur in unmapped and unexplored areas to depths of 6,000 feet. The speculative and hypothetical resource categories comprise undiscovered resources.</p>
+                                             <p><strong><a name="virgin_coal"></a>Virgin coal:</strong>&nbsp;&nbsp;Coal that has not been accessed by mining.</p>
+                                             <p><strong><a name="vol_matter"></a>Volatile matter:</strong>&nbsp;&nbsp;Those products, exclusive of moisture, given off by a material as gas or vapor. Volatile matter is determined by heating the coal to 950 degrees Centigrade under carefully controlled conditions and measuring the weight loss, excluding weight of moisture driven off at 105 degrees Centigrade.</p>
+               			</div>
+			<div class="primarysub-head-foot">
+				<div class="az-list">
+      <a href="index.php?id=A" id="A">A</a>
+      <a href="index.php?id=B" id="B">B</a>
+      <a href="index.php?id=C" id="C">C</a>
+      <a href="index.php?id=D" id="D">D</a>
+      <a href="index.php?id=E" id="E">E</a>
+      <a href="index.php?id=F" id="F">F</a>
+      <a href="index.php?id=G" id="G">G</a>
+      <a href="index.php?id=H" id="H">H</a>
+      <a href="index.php?id=I" id="I">I</a>
+      <a href="index.php?id=J" id="J">J</a>
+      <a href="index.php?id=K" id="K">K</a>
+      <a href="index.php?id=L" id="L">L</a>
+      <a href="index.php?id=M" id="M">M</a>
+      <a href="index.php?id=N" id="N">N</a>
+      <a href="index.php?id=O" id="O">O</a>
+      <a href="index.php?id=P" id="P">P</a>
+      <a href="index.php?id=Q" id="Q">Q</a>
+      <a href="index.php?id=R" id="R">R</a>
+      <a href="index.php?id=S" id="S">S</a>
+      <a href="index.php?id=T" id="T">T</a>
+      <a href="index.php?id=U" id="U">U</a>
+      <a href="index.php?id=V" id="V">V</a>
+      <a href="index.php?id=W" id="W">W</a>
+      <a href="index.php?id=XYZ" id="XYZ">XYZ</a>
+
+</div>			</div>
+			<div class="primary sub-section">
+				<a href="#top" class="top">Top</a>
+			</div>
+		</div>
+	</div>
+	        </div>
+    </div>
+</div>
+<footer class="footer">
+	<div class="footer-inner">
+		<div class="l-row  l-two-col-right address-bar">
+			<div class="l-col">
+				<ul class="above-address-links">
+					<li><a href="/about/">About EIA</a><span class="right-arrow-head"></span></li>
+					<li><a href="/beta/api/">Open Data</a><span class="right-arrow-head"></span></li>
+					<li><a href="/reports/legacy/">Legacy</a><span class="right-arrow-head"></span></li>
+					<li><a href="/about/contact/">Contact Us</a><span class="right-arrow-head"></span></li>
+				</ul>
+			</div>
+			<div class="l-col">
+				<div>U.S. Energy Information Administration</div>
+				<div>1000 Independence Ave., SW</div>
+				<div>Washington, DC 20585</div>
+			</div>
+		</div>
+		<div class="footer-links">
+			<!-- col 1 -->
+			<div>Policies</div>
+			<div><a href="/about/privacy_security_policy.php">Privacy/Security</a></div>
+			<div><a href="/about/copyrights_reuse.php">Copyright &amp; Reuse</a></div>
+			<div><a href="/about/accessibility.php">Accessibility</a></div>
+			<!-- col 2 -->
+			<div><a href="/about/information_quality_guidelines.php">Information Quality</a></div>
+			<div><a href="/about/foia.php">Freedom of Information Act (FOIA)</a></div>
+			<!-- col 3 -->
+			<div>Related Sites</div>
+			<div><a href="https://www.usa.gov/">usa.gov</a></div>
+			<div><a href="https://www.energy.gov/">U.S. Department of Energy</a></div>
+			<!-- col 4 -->
+			<div>Stay Connected</div>
+			<div><a href="http://facebook.com/eiagov/" target="_blank"><span class="ico-footer facebook"></span>Facebook</a></div>
+			<div><a href="http://x.com/eiagov/" target="_blank"><span class="ico-footer twitter"></span>X</a></div>
+			<!-- col 5 -->
+			<div><a href="http://youtube.com/eiagov/" target="_blank"><span class="ico-footer youtube"></span>Youtube</a></div>
+			<div><a href="http://linkedin.com/company/u-s-energy-information-administration" target="_blank"><span class="ico-footer linkedin"></span>LinkedIn</a></div>
+			<!-- col 6 -->
+			<div><a href="/tools/emailupdates/" target="_blank"><span class="ico-footer email"></span>Email Updates</a></div>
+			<div><a href="/tools/rssfeeds/" target="_blank"><span class="ico-footer rss"></span>RSS Feeds</a></div>
+		</div>
+	</div>
+</footer>
+<div class="mega-menu-overlay">
+	<div class="mega-menu">
+		<button type="button" class="close" tabindex="0"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg" class="p-dialog-header-close-icon p-icon" aria-hidden="true">
+				<path d="M8.01186 7.00933L12.27 2.75116C12.341 2.68501 12.398 2.60524 12.4375 2.51661C12.4769 2.42798 12.4982 2.3323 12.4999 2.23529C12.5016 2.13827 12.4838 2.0419 12.4474 1.95194C12.4111 1.86197 12.357 1.78024 12.2884 1.71163C12.2198 1.64302 12.138 1.58893 12.0481 1.55259C11.9581 1.51625 11.8617 1.4984 11.7647 1.50011C11.6677 1.50182 11.572 1.52306 11.4834 1.56255C11.3948 1.60204 11.315 1.65898 11.2488 1.72997L6.99067 5.98814L2.7325 1.72997C2.59553 1.60234 2.41437 1.53286 2.22718 1.53616C2.03999 1.53946 1.8614 1.61529 1.72901 1.74767C1.59663 1.88006 1.5208 2.05865 1.5175 2.24584C1.5142 2.43303 1.58368 2.61419 1.71131 2.75116L5.96948 7.00933L1.71131 11.2675C1.576 11.403 1.5 11.5866 1.5 11.7781C1.5 11.9696 1.576 12.1532 1.71131 12.2887C1.84679 12.424 2.03043 12.5 2.2219 12.5C2.41338 12.5 2.59702 12.424 2.7325 12.2887L6.99067 8.03052L11.2488 12.2887C11.3843 12.424 11.568 12.5 11.7594 12.5C11.9509 12.5 12.1346 12.424 12.27 12.2887C12.4053 12.1532 12.4813 11.9696 12.4813 11.7781C12.4813 11.5866 12.4053 11.403 12.27 11.2675L8.01186 7.00933Z" fill="currentColor"></path>
+			</svg></button>
+		<div class="topic-selectors">
+			<div class="topic-selector topic-selector-1" data-topic="topic-1" data-topic-selector="inactive">Statistics</div>
+			<div class="topic-selector topic-selector-2" data-topic="topic-2" data-topic-selector="inactive">Analysis</div>
+			<div class="topic-selector topic-selector-3" data-topic="topic-3" data-topic-selector="inactive">Tools</div>
+			<div class="topic-selector topic-selector-4" data-topic="topic-4" data-topic-selector="inactive">Education</div>
+			<div class="topic-selector topic-selector-5" data-topic="topic-5" data-topic-selector="inactive">News</div>
+		</div>
+		<div class="topics">
+			<div class="topic topic-1" data-topic-panel="inactive">
+				<div class="column">
+					<div class="petroleum">
+						<span class="ico-menu petroleum-icon"></span>
+						<span>
+							<h3>
+								<a href="/petroleum/" title="Petroleum & Other Liquids">Petroleum &amp; Other Liquids</a>
+							</h3>
+							<p>Crude oil, gasoline, heating oil, diesel, propane, and other liquids including biofuels and natural gas liquids.</p>
+						</span>
+					</div>
+					<div class="natural-gas">
+						<span class="ico-menu natural-gas-icon"></span>
+						<span>
+							<h3>
+								<a href="/naturalgas/" title="Natural Gas">Natural Gas</a>
+							</h3>
+							<p>Exploration and reserves, storage, imports and exports, production, prices, sales.</p>
+						</span>
+					</div>
+
+					<div class="electricity">
+						<span class="ico-menu electricity-icon"></span>
+						<span>
+							<h3>
+								<a href="/electricity/" title="Electricity">Electricity</a>
+							</h3>
+							<p>Sales, revenue and prices, power plants, fuel use, stocks, generation, trade, demand &amp; emissions.</p>
+						</span>
+					</div>
+					<div class="coal">
+						<span class="ico-menu coal-icon"></span>
+						<span>
+							<h3>
+								<a href="/coal/" title="Coal">Coal</a>
+							</h3>
+							<p>Reserves, production, prices, employment and productivity, distribution, stocks, imports and exports.</p>
+						</span>
+					</div>
+					<div class="nuclear">
+						<span class="ico-menu nuclear-icon"></span>
+						<span>
+							<h3>
+								<a href="/nuclear/" title="Nuclear & Uranium">Nuclear &amp; Uranium</a>
+							</h3>
+							<p>Uranium fuel, nuclear reactors, generation, spent fuel.</p>
+						</span>
+					</div>
+
+					<div class="renewable">
+						<span class="ico-menu renewable-icon"></span>
+						<span>
+							<h3>
+								<a href="/renewable/" title="Renewable & Alternative Fuels">Renewable &amp; Alternative Fuels</a>
+							</h3>
+							<p>Includes hydropower, solar, wind, geothermal, biomass and ethanol.</p>
+						</span>
+					</div>
+
+					<div class="survey-forms">
+						<span class="ico-menu survey-forms-icon"></span>
+						<span>
+							<h3>
+								<a href="/survey/" title="EIA Survey Forms">EIA Survey Forms</a>
+							</h3>
+							<p>Forms EIA uses to collect energy data including descriptions, links to survey instructions, and additional information.</p>
+													</span>
+					</div>
+
+				</div>
+				<div class="column">
+
+					<div class="total-energy">
+						<span class="ico-menu total-energy-icon"></span>
+						<span>
+							<h3>
+								<a href="/totalenergy/" title="Total Energy">Total Energy</a>
+							</h3>
+							<p>Comprehensive data summaries, comparisons, analysis, and projections integrated across all energy sources.</p>
+							<ul>
+								<li>
+									<a href="/totalenergy/data/monthly/" title="Monthly Energy Review">Monthly Energy Review</a>
+								</li>
+								<!--li>
+										<a href="/totalenergy/data/annual/" title="Annual Energy Review">Annual Energy Review</a>
+									</li-->
+							</ul>
+						</span>
+					</div>
+
+					<div class="consumption">
+						<span class="ico-menu consumption-icon"></span>
+						<span>
+							<h3>
+								<a href="/consumption/" title="Consumption & Efficiency">Consumption &amp; Efficiency</a>
+							</h3>
+							<p>Energy use in homes, commercial buildings, manufacturing, and transportation.</p>
+							<ul>
+								<li>
+									<a href="/consumption/residential/" title="Residential Energy Consumption Survey (RECS)">Residential Energy Consumption Survey (RECS)</a>
+								</li>
+								<li>
+									<a href="/consumption/commercial/" title="Commercial Buildings Energy Consumption Survey (CBECS)">Commercial Buildings Energy Consumption Survey (CBECS)</a>
+								</li>
+								<li>
+									<a href="/consumption/manufacturing/" title="Manufacturing Energy Consumption Survey (MECS)">Manufacturing Energy Consumption Survey (MECS)</a>
+								</li>
+							</ul>
+						</span>
+					</div>
+
+					<div class="states">
+						<span class="ico-menu states-icon"></span>
+						<span>
+							<h3>
+								<a href="/states/" title="U.S. States">U.S. States</a>
+							</h3>
+							<p>State energy information, including overviews, rankings, data, and analyses.</p>
+							<!--ul>
+									<li>
+										<a href="/state/seds/" title="State Energy Data System (SEDS)">State Energy Data System (SEDS)</a>
+									</li>
+								</ul-->
+						</span>
+					</div>
+					<div class="international">
+						<span class="ico-menu international-icon"></span>
+						<span>
+							<h3>
+								<a href="/international/" title="International">International</a>
+							</h3>
+							<p>International energy information, including overviews, rankings, data, and analyses.</p>
+							<!--ul>
+									<li>
+										<a href="/international/data/browser/" title="International Energy Statistics">International Energy Statistics</a>
+									</li>
+								</ul-->
+						</span>
+					</div>
+
+					<div class="environment">
+						<span class="ico-menu environment-icon"></span>
+						<span>
+							<h3>
+								<a href="/environment/" title="Environment">Environment</a>
+							</h3>
+							<p>Greenhouse gas data, voluntary reporting, electric power plant emissions.</p>
+							<ul>
+								<li><a href="/environment/emissions/carbon/" title="U.S. Energy-Related Carbon Dioxide Emissions">U.S. Energy-Related Carbon Dioxide Emissions</a></li>
+								<!-- li><a href="/environment/emissions/state/analysis/" title="Energy-Related Carbon Dioxide Emissions at the State Level, 2005-2016">Energy-Related Carbon Dioxide Emissions at the State Level, 2005-2016</a></li -->
+								<li><a href="/environment/emissions/state/" title="Energy-Related Carbon Dioxide Emissions at the State Level">Energy-Related Carbon Dioxide Emissions at the State Level</a></li>
+							</ul>
+						</span>
+					</div>
+				</div>
+			</div>
+
+			<div class="topic topic-2" data-topic-panel="inactive">
+				<div class="column">
+					<div>
+						<span class="ico-menu analysis-projections-icon"></span>
+						<span>
+							<h3>
+								<a href="/analysis/" title="Analysis">Analysis and Projections</a>
+							</h3>
+							<p>Monthly and yearly energy forecasts, analysis of energy topics, financial analysis, congressional reports.</p>
+							<ul>
+								<li>
+									<a href="/outlooks/steo/" title="Short-Term Energy Outlook">Short-Term Energy Outlook</a>
+								</li>
+								<li>
+									<a href="/outlooks/aeo/" title="Annual Energy Outlook">Annual Energy Outlook</a>
+								</li>
+							</ul>
+						</span>
+					</div>
+
+					<div>
+						<span class="ico-menu markets-finance-icon"></span>
+						<span>
+							<h3>
+								<!--Special Reports-->
+								<a href="/reports/#T138" title="Special Reports">Special Reports</a>
+							</h3>
+							<p>Special market analysis and/or data requests.</p>
+							<ul>
+								<li>
+									<a href="/analysis/requests/residential/utility/" title="Residential Utility Disconnections Report">EIA-112 Residential Utility Disconnections</a>
+								</li>
+								<li>
+									<a href="/international/analysis/special-topics/SHIP_Act" title="SHIP Act">SHIP Act</a>
+								</li>
+								<li>
+									<a href="/finance/markets/crudeoil/" title="Energy & Financial Markets: What Drives Crude Oil Prices?">Energy &amp; Financial Markets: What Drives Crude Oil Prices?</a>
+								</li>
+							</ul>
+						</span>
+					</div>
+				</div>
+
+				<div class="column">
+					<div class="international">
+						<span class="ico-menu international-icon"></span>
+						<span>
+							<h3>
+								<a href="/international/" title="International">International</a>
+							</h3>
+							<p>International energy analyses.</p>
+							<ul>
+								<li>
+									<a href="/international/analysis/world" title="Regional Analysis Briefs">Regional Analysis Briefs</a>
+								</li>
+								<li>
+									<a href="/international/analysis/world" title="Country Analysis Briefs">Country Analysis Briefs</a>
+								</li>
+								<li>
+									<a href="/international/analysis/special-topics/World_Oil_Transit_Chokepoints" title="World Oil Transit Chokepoints">World Oil Transit Chokepoints</a>
+								</li>
+								<li>
+									<a href="/international/analysis/special-topics/OPEC_Revenues_Fact_Sheet" title="OPEC Revenue">OPEC Revenue</a>
+								</li>
+
+								<li>
+									<a href="/outlooks/steo/report/energysecurity/article.php" title="Global Energy Security data">Global Energy Security Data</a>
+								</li>
+
+							</ul>
+						</span>
+					</div>
+				</div>
+			</div>
+			<div class="topic topic-3" data-topic-panel="inactive">
+				<div class="column">
+					<!--div class="eia-glossary">
+									<span class="ico-menu eia-glossary-icon"></span>
+									<span>
+										<h3>
+											<a href="/tools/glossary/" title="Glossary">Glossary</a>
+										</h3>
+										<div class="form-wrapper">
+    <form action="/tools/glossary/index.php" method="post" name="frmGlossary">
+        <input class="fancy-search-box" name="glossary" placeholder="Search the glossary" onfocus="this.placeholder=''" onblur="this.placeholder='Search the glossary'"
+            type="text" />
+        <button class="search-submit"></button>
+    </form>
+</div>								</div-->
+					<div class="data-tools-model">
+						<span class="ico-menu data-tools-model-icon"></span>
+						<span>
+							<h3>
+								<a href="/tools/" title="Data Tools, Apps, & Maps">Data Tools, Apps, &amp; Maps</a>
+							</h3>
+							<p>Tools to customize searches, view specific data sets, study detailed documentation, and access time-series data.</p>
+						</span>
+					</div>
+					<div class="open-data">
+						<span class="ico-menu open-data-icon"></span>
+						<span>
+							<h3>
+								<a href="/opendata/" title="Open Data">Open Data</a>
+							</h3>
+							<p>EIA's free and open data available as API, Excel add-in, bulk files, and widgets</p>
+						</span>
+					</div>
+					<div class="beta">
+						<span class="ico-menu beta-icon"></span>
+						<span>
+							<h3>
+								<a href="/beta" title="EIA Beta">EIA Beta</a>
+							</h3>
+							<p>Come test out some of the products still in development and let us know what you think!</p>
+						</span>
+					</div>
+					<div class="open-source-code">
+						<span class="ico-menu open-source-code-icon"></span>
+						<span>
+							<h3>
+								<a href="/tools/open-source-code/" title="Open Source Code">Open Source Code</a>
+							</h3>
+							<p>EIA's open source code, available on GitHub.</p>
+						</span>
+					</div>
+				</div>
+				<div class="column">
+					<div class="reports">
+						<span class="ico-menu reports-icon"></span>
+						<span>
+							<h3>
+								<a href="/reports/" title="All Reports & Products">All Reports &amp; Products</a>
+							</h3>
+							<div id="header-tag-search" class="reports-publication-search form-wrapper">
+	<form id="header-bookshelf-search-form">
+		<input type="text" class="fancy-search-box" value="" tabindex="-1" placeholder="Enter tags. Tags should be separated with the + character" onfocus="this.placeholder=''" onblur="this.placeholder='Enter tags. Tags should be separated with the + character'" />
+		<button class="search-submit" id="goBtn"></button>
+		<div id="header-tags-search" class="tags-search">
+			<ul class="bookshelftags"></ul>
+		</div>
+	</form>
+</div>
+
+
+
+
+
+						</span>
+					</div>
+					<!--div class="survey-forms">
+									<span class="ico-menu survey-forms-icon"></span>
+									<span>
+										<h3>
+											<a href="/survey/" title="EIA Survey Forms">EIA Survey Forms</a>
+										</h3>
+										<p>Forms EIA uses to collect energy data including descriptions, links to survey instructions, and additional information.</p>
+																			</span>
+								</div-->
+					<div class="email-complex">
+						<span class="ico-menu email-complex-icon"></span>
+						<span>
+							<h3>
+								<a href="/tools/emailupdates/" title="Email Updates">Email Updates</a>
+							</h3>
+							<p>Sign up for email subscriptions to receive messages about specific EIA products</p>
+						</span>
+					</div>
+					<div class="rss-complex">
+						<span class="ico-menu rss-complex-icon"></span>
+						<span>
+							<h3>
+								<a href="/tools/rssfeeds/" title="RSS Feeds">RSS Feeds</a>
+							</h3>
+							<p>Subscribe to feeds for updates on EIA products including Today in Energy and What's New.</p>
+						</span>
+					</div>
+					<div class="follow-us">
+						<span class="ico-menu follow-us-icon"></span>
+						<span>
+							<h3>Follow us. . .</h3>
+							<p>
+								<a href="http://facebook.com/eiagov/" title="facebook" target="_blank">
+									<span class="ico-menu facebook"></span>
+								</a>
+								<a href="http://x.com/eiagov/" title="twitter" target="_blank">
+									<span class="ico-menu twitter"></span>
+								</a>
+								<a href="http://youtube.com/eiagov/" title="youtube" target="_blank">
+									<span class="ico-menu youtube"></span>
+								</a>
+								<!--a href="https://www.flickr.com/photos/eiagov/" title="flickr">
+                                            <span class="ico-menu flickr"></span>
+                                        </a-->
+								<a href="https://www.linkedin.com/company/u-s-energy-information-administration" title="linkedin">
+									<span class="ico-menu linkedin"></span>
+								</a>
+							</p>
+						</span>
+
+					</div>
+				</div>
+				<div class="a-z-bottom" style="--d: 280ms;">
+	<div class="nav-menu a-z-index">
+		<span class="ico-menu a-z-index-icon"></span>
+		<span>
+			<h3>
+				<a href="/tools/a-z/" title="A-Z Index">A-Z Index</a>
+			</h3>
+			<div class="a-z-list">
+				<a href="/tools/a-z/index.php?id=a" title="A">A</a> |
+				<a href="/tools/a-z/index.php?id=b" title="B">B</a> |
+				<a href="/tools/a-z/index.php?id=c" title="C">C</a> |
+				<a href="/tools/a-z/index.php?id=d" title="D">D</a> |
+				<a href="/tools/a-z/index.php?id=e" title="E">E</a> |
+				<a href="/tools/a-z/index.php?id=f" title="F">F</a> |
+				<a href="/tools/a-z/index.php?id=g" title="G">G</a> |
+				<a href="/tools/a-z/index.php?id=h" title="H">H</a> |
+				<a href="/tools/a-z/index.php?id=i" title="I">I</a> |
+				<a href="/tools/a-z/index.php?id=j" title="J">J</a> |
+				<a href="/tools/a-z/index.php?id=k" title="K">K</a> |
+				<a href="/tools/a-z/index.php?id=l" title="L">L</a> |
+				<a href="/tools/a-z/index.php?id=m" title="M">M</a> |
+				<a href="/tools/a-z/index.php?id=n" title="N">N</a> |
+				<a href="/tools/a-z/index.php?id=o" title="O">O</a> |
+				<a href="/tools/a-z/index.php?id=p" title="P">P</a> |
+				<a href="/tools/a-z/index.php?id=q" title="Q">Q</a> |
+				<a href="/tools/a-z/index.php?id=r" title="R">R</a> |
+				<a href="/tools/a-z/index.php?id=s" title="S">S</a> |
+				<a href="/tools/a-z/index.php?id=t" title="T">T</a> |
+				<a href="/tools/a-z/index.php?id=u" title="U">U</a> |
+				<a href="/tools/a-z/index.php?id=v" title="V">V</a> |
+				<a href="/tools/a-z/index.php?id=w" title="W">W</a> |
+				<a href="/tools/a-z/index.php?id=xyz" title="XYZ">XYZ</a>
+			</div>
+		</span> 
+	</div>
+</div>			</div>
+			<div class="topic topic-4" data-topic-panel="inactive">
+				<div class="column">
+					<!--div class="today-in-energy">
+									<span class="ico-menu today-in-energy-icon"></span>
+									<span>
+										<h3>
+											<a href="/todayinenergy/" title="Today in Energy">Today in Energy</a>
+										</h3>
+										<p>Short, timely articles with graphics on energy, facts, issues, and trends.</p>
+									</span>
+								</div-->
+					<div>
+						<span class="ico-menu energy-explained-icon"></span>
+						<span style="width: 100%;">
+							<h3>
+								<a href="/energyexplained/" title="Energy Explained">Energy Explained</a>
+							</h3>
+							<div class="temporary-class">
+								<ul class="energy-explained-list left">
+									<li>
+										<a href="/energyexplained/what-is-energy/" title="What is Energy?">What is Energy?</a>
+									</li>
+									<li>
+										<a href="/energyexplained/units-and-calculators/" title="Units & Calculators">Units &amp; Calculators</a>
+									</li>
+									<li>
+										<a href="/energyexplained/us-energy-facts/" title="U.S. Energy Facts">U.S. Energy Facts</a>
+									</li>
+									<li>
+										<a href="/energyexplained/use-of-energy/" title="Use of Energy">Use of Energy</a>
+									</li>
+									<li>
+										<a href="/energyexplained/energy-and-the-environment/" title="Energy & Environment">Energy &amp; Environment</a>
+									</li>
+									<li>
+										<a href="/energyexplained/oil-and-petroleum-products/" title="Petroleum">Petroleum</a>
+									</li>
+									<li>
+										<a href="/energyexplained/hydrocarbon-gas-liquids/" title="Hydrocarbon Gas Liquids">Hydrocarbon Gas Liquids</a>
+									</li>
+									<li>
+										<a href="/energyexplained/natural-gas/" title="Natural Gas">Natural Gas</a>
+									</li>
+								</ul>
+								<ul class="energy-explained-list right">
+									<li>
+										<a href="/energyexplained/coal/" title="Coal">Coal</a>
+									</li>
+									<li>
+										<a href="/energyexplained/nuclear/" title="Nuclear">Nuclear</a>
+									</li>
+									<li>
+										<a href="/energyexplained/electricity/" title="Electricity">Electricity</a>
+									</li>
+									<li>
+										<a href="/energyexplained/hydrogen/" title="Hydrogen">Hydrogen</a>
+									</li>
+									<li>
+										<a href="/energyexplained/hydropower/" title="Hydropower">Hydropower</a>
+									</li>
+									<li>
+										<a href="/energyexplained/biofuels/" title="Biofuels">Biofuels</a>
+									</li>
+									<li>
+										<a href="/energyexplained/biomass/" title="Biomass">Biomass</a>
+									</li>
+									<li>
+										<a href="/energyexplained/wind/" title="Wind">Wind</a>
+									</li>
+									<li>
+										<a href="/energyexplained/geothermal/" title="Geothermal">Geothermal</a>
+									</li>
+									<li>
+										<a href="/energyexplained/solar/" title="Solar">Solar</a>
+									</li>
+								</ul>
+							</div>
+						</span>
+					</div>
+					<div class="teachers">
+						<span class="ico-menu teachers-icon"></span>
+						<span>
+							<h3>
+								<a href="/kids/energy.php?page=6" title="For Teachers">For Teachers</a>
+							</h3>
+							<p>Lesson plans, science fair experiments, field trips, teacher guide, and career corner.</p>
+						</span>
+					</div>
+				</div>
+				<div class="column">
+					<div class="eia-glossary">
+						<span class="ico-menu eia-glossary-icon"></span>
+						<span>
+							<h3>
+								<a href="/tools/glossary/" title="Glossary">Glossary</a>
+							</h3>
+							<div class="form-wrapper">
+    <form action="/tools/glossary/index.php" method="post" name="frmGlossary">
+        <input class="fancy-search-box" name="glossary" placeholder="Search the glossary" onfocus="this.placeholder=''" onblur="this.placeholder='Search the glossary'"
+            type="text" />
+        <button class="search-submit"></button>
+    </form>
+</div>						</span>
+					</div>
+					<div>
+						<span class="ico-menu faq-icon"></span>
+						<span style="width: 100%">
+							<h3>
+								<a href="/tools/faqs/" title="FAQs">FAQs</a>
+							</h3>
+							<div class="temporary-class">
+								<ul class="faq-list left">
+									<li>
+										<a href="/tools/faqs/#coal" title="Coal">Coal</a>
+									</li>
+									<li>
+										<a href="/tools/faqs/#conversion equivalents" title="Conversion & Equivalents">Conversion &amp; Equivalents</a>
+									</li>
+									<li>
+										<a href="/tools/faqs/index.php#oil/petroleum" title="Oil/Petroleum">Oil/Petroleum</a>
+									</li>
+									<li>
+										<a href="/tools/faqs/#diesel" title="Diesel">Diesel</a>
+									</li>
+									<li>
+										<a href="/tools/faqs/#electricity" title="Electricity">Electricity</a>
+									</li>
+									<li>
+										<a href="/tools/faqs/#environment" title="Environment">Environment</a>
+									</li>
+								</ul>
+								<ul class="faq-list right">
+									<li>
+										<a href="/tools/faqs/index.php#gasoline" title="Gasoline">Gasoline</a>
+									</li>
+									<li>
+										<a href="/tools/faqs/index.php#generalenergy" title="General Energy">General Energy</a>
+									</li>
+									<li>
+										<a href="/tools/faqs/index.php#naturalgas" title="Natural Gas">Natural Gas</a>
+									</li>
+									<li>
+										<a href="/tools/faqs/index.php#nuclear" title="Nuclear">Nuclear</a>
+									</li>
+									<li>
+										<a href="/tools/faqs/index.php#prices" title="Prices">Prices</a>
+									</li>
+									<li>
+										<a href="/tools/faqs/index.php#renewables" title="Renewables">Renewables</a>
+									</li>
+								</ul>
+							</div>
+						</span>
+					</div>
+					<div class="energy-kids">
+						<a href="/kids/" class="energy-kids" title="energy kids">
+							<svg id="nav-kids" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 431.38 105.45">
+								<polygon points="410.24 96.12 9.24 96.12 27.24 80.12 428.24 80.12 410.24 96.12" fill="#e4f6ff" />
+								<image width="373" height="332" transform="translate(176.25 11.28) scale(0.24)" xlink:href="/global/images/energy-kids/energy-ant.png" />
+								<path d="M46.38,74.79H35.65a0.59,0.59,0,0,0-.71.62,3.67,3.67,0,0,0,1.61,2.79A5.37,5.37,0,0,0,40,79.51a8.12,8.12,0,0,0,2.43-.42,7.89,7.89,0,0,0,2.2-1,2.41,2.41,0,0,1,1.23-.55,1.55,1.55,0,0,1,1.16.73,2.42,2.42,0,0,1,.57,1.51q0,1.64-2.05,3.17a13.59,13.59,0,0,1-8.37,2.71,11.89,11.89,0,0,1-8-2.78,11.4,11.4,0,0,1-2.6-3.31,11.57,11.57,0,0,1-1.35-5.43,11.08,11.08,0,0,1,2.33-6.89,12.23,12.23,0,0,1,5.11-3.95,12.84,12.84,0,0,1,5-1,11.31,11.31,0,0,1,7.37,2.46,9.85,9.85,0,0,1,2.46,2.92,7.64,7.64,0,0,1,1.07,3.74A4.38,4.38,0,0,1,48,73.84,1.84,1.84,0,0,1,46.38,74.79ZM36.25,70.52h2.3A1.24,1.24,0,0,0,40,69.18a2.86,2.86,0,0,0-.71-2,2.38,2.38,0,0,0-1.85-.78,2.35,2.35,0,0,0-2,1,3.18,3.18,0,0,0-.68,1.89,1.19,1.19,0,0,0,.33,1A1.84,1.84,0,0,0,36.25,70.52Z" class="hello" fill="@{fill-color}" />
+								<path d="M77.72,70.71l0.32,8a3.25,3.25,0,0,0,.29,1.35,11.51,11.51,0,0,0,1.4,1.67,1.44,1.44,0,0,1,.34,1,2.18,2.18,0,0,1-1.8,2.1,23.53,23.53,0,0,1-6.43.59,12.66,12.66,0,0,1-4.45-.55A1.92,1.92,0,0,1,66,83.07a1.3,1.3,0,0,1,.14-0.67,11.94,11.94,0,0,1,.91-1.06q0.91-1,.91-6.39a11.21,11.21,0,0,0-.73-4.65A2.66,2.66,0,0,0,63,70.07a7.73,7.73,0,0,0-.57,3.56v4.52A6.68,6.68,0,0,0,62.59,80a11.28,11.28,0,0,0,1.13,1.94,1.76,1.76,0,0,1,.25.94q0,1.35-1.87,2a19.52,19.52,0,0,1-5.84.64q-6.34,0-6.34-2.62a1.48,1.48,0,0,1,.2-0.83A4.15,4.15,0,0,1,51,81.22a1.89,1.89,0,0,0,.75-1,17.71,17.71,0,0,0,.3-2.75q0.16-2.6.16-5.45A5.59,5.59,0,0,0,52,70a3.76,3.76,0,0,0-1.38-1.2,1.71,1.71,0,0,1-.18-3,15,15,0,0,1,3.28-1.47q2.19-.78,4.22-1.31a13.33,13.33,0,0,1,2.78-.54,1.52,1.52,0,0,1,1.15.5,1.69,1.69,0,0,1,.47,1.19s0,0.24,0,.57a2.6,2.6,0,0,0,0,.32,0.9,0.9,0,0,0,.91,1.09,1.63,1.63,0,0,0,1.16-.87,6.51,6.51,0,0,1,5.7-2.83A8.1,8.1,0,0,1,75,63.93a5.79,5.79,0,0,1,2,2.52A14.08,14.08,0,0,1,77.72,70.71Z" class="hello" fill="@{fill-color}" />
+								<path d="M100.89,74.79H90.17a0.59,0.59,0,0,0-.71.62,3.66,3.66,0,0,0,1.61,2.79,5.37,5.37,0,0,0,3.46,1.31,8.11,8.11,0,0,0,2.43-.42,7.9,7.9,0,0,0,2.2-1,2.41,2.41,0,0,1,1.23-.55,1.55,1.55,0,0,1,1.16.73,2.42,2.42,0,0,1,.57,1.51q0,1.64-2.05,3.17a13.59,13.59,0,0,1-8.37,2.71,11.89,11.89,0,0,1-8-2.78,11.4,11.4,0,0,1-2.6-3.31,11.57,11.57,0,0,1-1.35-5.43A11.09,11.09,0,0,1,82,67.22a12.23,12.23,0,0,1,5.11-3.95,12.84,12.84,0,0,1,5-1,11.31,11.31,0,0,1,7.37,2.46A9.86,9.86,0,0,1,102,67.67a7.64,7.64,0,0,1,1.07,3.74,4.38,4.38,0,0,1-.62,2.43A1.84,1.84,0,0,1,100.89,74.79ZM90.76,70.52h2.3a1.24,1.24,0,0,0,1.46-1.35,2.86,2.86,0,0,0-.71-2A2.38,2.38,0,0,0,92,66.4a2.35,2.35,0,0,0-2,1,3.18,3.18,0,0,0-.68,1.89,1.19,1.19,0,0,0,.33,1A1.84,1.84,0,0,0,90.76,70.52Z" class="hello" fill="@{fill-color}" />
+								<path d="M114.3,62.43a2,2,0,0,1,1.47.34,6.11,6.11,0,0,1,.47,2.19q0.11,1,.71,1a1.12,1.12,0,0,0,.87-0.66,5.48,5.48,0,0,1,4.77-2.85A4.56,4.56,0,0,1,126,63.8a5.13,5.13,0,0,1,1,1.7,5.07,5.07,0,0,1-.09,4.2,5.52,5.52,0,0,1-1.3,1.86,5,5,0,0,1-3.58,1.39,4.19,4.19,0,0,1-2-.41A9.85,9.85,0,0,1,118,70.87a1.33,1.33,0,0,0-.89-0.48,0.83,0.83,0,0,0-.83.72,14.54,14.54,0,0,0-.19,3,28.58,28.58,0,0,0,.25,4.7,1.86,1.86,0,0,0,.44.95,3.4,3.4,0,0,0,1.22.54q2.05,0.62,2.05,2.14a2.29,2.29,0,0,1-.66,1.63,3.26,3.26,0,0,1-1.76.93,33.88,33.88,0,0,1-6.43.46,20.29,20.29,0,0,1-6.14-.71,2.31,2.31,0,0,1-1.87-2.21,2.61,2.61,0,0,1,1.37-2.12,3.44,3.44,0,0,0,.91-0.79,2.23,2.23,0,0,0,.34-1,52.81,52.81,0,0,0,.36-7.69,3.45,3.45,0,0,0-.23-1.47,1.65,1.65,0,0,0-.91-0.72,2.07,2.07,0,0,1-1.62-1.85,2.28,2.28,0,0,1,1.12-1.88,13.63,13.63,0,0,1,3.74-1.56A22.22,22.22,0,0,1,114.3,62.43Z" class="hello" fill="@{fill-color}" />
+								<path d="M151.94,61.06a1.22,1.22,0,0,1,1,.65,2.67,2.67,0,0,1,.43,1.52,4.93,4.93,0,0,1-.58,2.12,5.87,5.87,0,0,1-1.4,1.89,1.23,1.23,0,0,0-.52.73s0,0.23,0,.55a6.17,6.17,0,0,1,.07.87,6.24,6.24,0,0,1-1.82,4.56,11.09,11.09,0,0,1-4.23,2.55,17,17,0,0,1-5.69.91,11.94,11.94,0,0,1-1.48-.09,8.58,8.58,0,0,0-.91-0.07,1.07,1.07,0,0,0-1.21,1.21,1.36,1.36,0,0,0,.79,1.22,4.35,4.35,0,0,0,2.13.44,21,21,0,0,0,2.69-.25,44.23,44.23,0,0,1,5.52-.52,8.15,8.15,0,0,1,4.17.89,5,5,0,0,1,1.88,1.92,5.29,5.29,0,0,1,.7,2.65,7.2,7.2,0,0,1-1.69,4.47,11.75,11.75,0,0,1-5.91,3.79,23.67,23.67,0,0,1-7.07,1,18.65,18.65,0,0,1-8.21-1.55,6.32,6.32,0,0,1-2.33-1.92,4.12,4.12,0,0,1-.87-2.46,2.94,2.94,0,0,1,.49-1.64,2.75,2.75,0,0,1,1.24-1.07,0.86,0.86,0,0,0,.68-0.59,1.32,1.32,0,0,0-.57-0.73,4.24,4.24,0,0,1-1.82-3.17,3.77,3.77,0,0,1,.88-2.26,6,6,0,0,1,2.18-1.8,0.78,0.78,0,0,0,.55-0.55,1.78,1.78,0,0,0-.68-1A6.69,6.69,0,0,1,128,70.25a5.6,5.6,0,0,1,.83-2.92A7.4,7.4,0,0,1,131.18,65a14.59,14.59,0,0,1,8.14-2.4,19.62,19.62,0,0,1,4,.46,17.78,17.78,0,0,0,2.85.41,7.93,7.93,0,0,0,4.95-2A1.65,1.65,0,0,1,151.94,61.06ZM134.58,86.54a0.55,0.55,0,0,0-.57.66,2.47,2.47,0,0,0,1.46,2.18,7.59,7.59,0,0,0,3.79.83,8.42,8.42,0,0,0,3.5-.59A1.84,1.84,0,0,0,144,88a1.22,1.22,0,0,0-.48-1,1.78,1.78,0,0,0-1.19-.4,8.56,8.56,0,0,0-1,.09,18.07,18.07,0,0,1-2.85.21,21.14,21.14,0,0,1-2.24-.11,9.9,9.9,0,0,1-1.3-.18A1.92,1.92,0,0,0,134.58,86.54Zm5-20.76a2.24,2.24,0,0,0-1.84.87A3.57,3.57,0,0,0,137,69a8.77,8.77,0,0,0,.75,3.95,2.25,2.25,0,0,0,2,1.48,2.28,2.28,0,0,0,1.92-.93,4,4,0,0,0,.71-2.47,8,8,0,0,0-.74-3.8A2.39,2.39,0,0,0,139.55,65.78Z" class="hello" fill="@{fill-color}" />
+								<path d="M176.32,73.51l-3,8.28a32,32,0,0,1-2.25,5,14.76,14.76,0,0,1-2.57,3.32A10,10,0,0,1,161.36,93a8.17,8.17,0,0,1-5.47-1.78,4.37,4.37,0,0,1-1.62-3.49,4.14,4.14,0,0,1,1.13-3,3.66,3.66,0,0,1,2.77-1.2,3.42,3.42,0,0,1,2.65,1.09,3.08,3.08,0,0,1,.64.89,14.93,14.93,0,0,1,.48,1.71,1.13,1.13,0,0,0,1.14,1,1.45,1.45,0,0,0,1.19-.62,2.41,2.41,0,0,0,.48-1.53,10.09,10.09,0,0,0-1.19-3.58L158,70.82a10.66,10.66,0,0,0-1.3-2.28,6.69,6.69,0,0,0-1.92-1.12A1.67,1.67,0,0,1,154,66.7a2,2,0,0,1-.33-1q0-2,4-2.76a35.27,35.27,0,0,1,6.14-.48,11.59,11.59,0,0,1,3.81.5,2.35,2.35,0,0,1,1.87,2.26,2.53,2.53,0,0,1-.52,1.35,2.38,2.38,0,0,0-.5,1.3,3,3,0,0,0,.24,1.14,22,22,0,0,0,1,2q0.87,1.6,1.53,1.6t1.46-1.4a5.71,5.71,0,0,0,.75-2.7,2.53,2.53,0,0,0-.57-1.71A3,3,0,0,1,172.1,65a2.13,2.13,0,0,1,1.55-1.86,10.32,10.32,0,0,1,4.15-.69q4.84,0,4.84,2.33a1.89,1.89,0,0,1-.49,1.36,4.71,4.71,0,0,1-1.79,1,3.51,3.51,0,0,0-1.73,1.37A26.91,26.91,0,0,0,176.32,73.51Z" class="hello" fill="@{fill-color}" />
+								<path d="M296.3,54.3l-3.09,3a4.41,4.41,0,0,0-1.71,2.95,3,3,0,0,0,.39,1.44,12.36,12.36,0,0,0,1.46,2l10.81,12.51a20.77,20.77,0,0,0,2,2.12,7.41,7.41,0,0,0,1.65.94A5.66,5.66,0,0,1,310,80.68a3.27,3.27,0,0,1,.65,2.11q0,3.06-4.36,3.06h-11a2.88,2.88,0,0,1-1.78-.49,13.49,13.49,0,0,1-2.07-2.43,83.32,83.32,0,0,0-6-7.11,29.49,29.49,0,0,0-2.27-2.27,2,2,0,0,0-1.2-.53q-1.68,0-1.68,3.15,0,2.57,1.1,3.55l0.92,0.64A3,3,0,0,1,284,82.88q0,1.91-2.54,2.73a30.93,30.93,0,0,1-8.55.82,34.25,34.25,0,0,1-7.8-.64,3.32,3.32,0,0,1-1.69-1.05,2.59,2.59,0,0,1-.65-1.72,3.13,3.13,0,0,1,1.73-2.63,3.27,3.27,0,0,0,1.11-1.14,8.16,8.16,0,0,0,.62-2.09,63.23,63.23,0,0,0,.58-10.05,74.21,74.21,0,0,0-.61-11.47,5.4,5.4,0,0,0-.64-2,4.18,4.18,0,0,0-1.42-1.18,2.84,2.84,0,0,1-1.62-2.57,2.74,2.74,0,0,1,1-2.23,7.33,7.33,0,0,1,3.24-1.27,39.5,39.5,0,0,1,7.4-.58,19.52,19.52,0,0,1,6.73.87,2.9,2.9,0,0,1,2,2.89,2.52,2.52,0,0,1-.3,1.34A8.07,8.07,0,0,1,281,52.39a4.12,4.12,0,0,0-.85,1.94,12.11,12.11,0,0,0-.39,3q0,2.43,1.1,2.43a1.88,1.88,0,0,0,1.28-.58,36.56,36.56,0,0,0,2.5-2.89q2.17-2.69,2.17-3.67a3.85,3.85,0,0,0-.55-1.56,2.91,2.91,0,0,1-.38-1.33,3.1,3.1,0,0,1,2.31-3q2.31-.88,7.89-0.88a27.41,27.41,0,0,1,6.59.58q2.63,0.72,2.63,3.06a3,3,0,0,1-.55,1.72,2.46,2.46,0,0,1-1.36,1,11.94,11.94,0,0,1-2.8.23,6.36,6.36,0,0,0-2.3.36A7.67,7.67,0,0,0,296.3,54.3Z" class="hello" fill="@{fill-color}" />
+								<path d="M324.54,45.8a32.06,32.06,0,0,1,6.21.58q3.93,0.78,3.93,3.32a1.78,1.78,0,0,1-.39,1.26,8.45,8.45,0,0,1-2,1.23,3.76,3.76,0,0,0-1.75,2.92,58.41,58.41,0,0,0-.42,8.78q0,11,.55,13.67a2.79,2.79,0,0,0,.62,1.29,5.28,5.28,0,0,0,1.46,1,2.74,2.74,0,0,1,1.91,2.51q0,2.31-3.53,3.18a40.27,40.27,0,0,1-9.33.93q-9.42,0-9.42-3.58,0-1.3,1.85-2.43A3.38,3.38,0,0,0,315.93,78a109,109,0,0,0,.55-14q0-7.4-.75-9.48a4.29,4.29,0,0,0-1.94-2.14,6.92,6.92,0,0,1-1.59-1.3,2.09,2.09,0,0,1-.41-1.33,2.24,2.24,0,0,1,1.2-2,13.66,13.66,0,0,1,4.23-1.32A37.25,37.25,0,0,1,324.54,45.8Z" class="hello" fill="@{fill-color}" />
+								<path d="M349.27,85.85h-2.08q-1.82,0-4.07.17-1.42.11-2,.12a5.16,5.16,0,0,1-3.15-.9,2.77,2.77,0,0,1-1.21-2.34,2.2,2.2,0,0,1,.53-1.58,3.87,3.87,0,0,1,1.75-.91,2.43,2.43,0,0,0,1.56-.94,7,7,0,0,0,.64-2.53q0.23-2.17.42-8.44t0.19-12.45a9,9,0,0,0-.38-3.24,2.86,2.86,0,0,0-1.76-1.3,2.65,2.65,0,0,1-2-2.57,2.45,2.45,0,0,1,1.37-2.21,7.67,7.67,0,0,1,3.83-.8l1.91,0q2.43,0.09,3.53.09,4.13,0,9.33-.26,1.1-.06,2.74-0.06a29.54,29.54,0,0,1,10.46,1.5,16.29,16.29,0,0,1,8.61,7.57A22.82,22.82,0,0,1,382.09,66a23.32,23.32,0,0,1-1,6.54,20.15,20.15,0,0,1-2.57,5.68A17.68,17.68,0,0,1,369.32,85a23.25,23.25,0,0,1-7.4,1.16l-3.5-.12-3-.09Q351.93,85.85,349.27,85.85Zm6.07-31.32V76.89a3.53,3.53,0,0,0,.78,2.59,3.63,3.63,0,0,0,2.6.77q8.44,0,8.44-12.83,0-7.08-2-11a7.57,7.57,0,0,0-7.34-4.31,2.76,2.76,0,0,0-1.95.55A2.5,2.5,0,0,0,355.34,54.53Z" class="hello" fill="@{fill-color}" />
+								<path d="M401.8,45.6a28.19,28.19,0,0,1,7.8,1.47,3.37,3.37,0,0,0,.93.17,8.79,8.79,0,0,0,1.73-.52,2.77,2.77,0,0,1,1-.17q1.93,0,4.09,3.06a10.25,10.25,0,0,1,2.15,5.84,4,4,0,0,1-1,2.73,3,3,0,0,1-2.35,1.11,3.42,3.42,0,0,1-1.88-.46,32.3,32.3,0,0,1-3.18-2.74q-3.47-3.24-6.82-3.24a4,4,0,0,0-2.59.78,2.5,2.5,0,0,0-1,2.05q0,2.51,4.42,3.79A65,65,0,0,1,412.81,62q7.37,3.58,7.37,10.55a12.17,12.17,0,0,1-5,10.05q-5.14,4-13.44,4a37.2,37.2,0,0,1-7.8-.88A18.58,18.58,0,0,1,388,83.68q-1.39-.92-2.5-4a17.89,17.89,0,0,1-1.11-6.05,3.36,3.36,0,0,1,.58-2.14,2.22,2.22,0,0,1,1.82-.93,2.87,2.87,0,0,1,2.11,1.13,42.31,42.31,0,0,1,2.86,4.07,7.82,7.82,0,0,0,3.39,2.69,11.39,11.39,0,0,0,4.81,1.07,6.71,6.71,0,0,0,3.47-.79,2.34,2.34,0,0,0,1.33-2,2.5,2.5,0,0,0-1-2,10.56,10.56,0,0,0-3.38-1.56,45.3,45.3,0,0,1-6.3-2.38A19.06,19.06,0,0,1,390,68q-4.57-4-4.57-9.19a11.1,11.1,0,0,1,1.18-5A12.37,12.37,0,0,1,390,49.68,17.81,17.81,0,0,1,401.8,45.6Z" class="hello" fill="@{fill-color}" />
+							</svg>
+						</a>
+					</div>
+				</div>
+			</div>
+
+			<div class="topic topic-5" data-topic-panel="inactive">
+				<div class="column">
+					<div class="nav-menu whats-new">
+	<span class="ico-menu whats-new-icon"></span>
+	<span>
+		<h3><a href="/about/new/">What's New?</a></h3>
+		<ul class="header-whats-new">
+			<li><a href="/electricity/wholesale/">Wholesale Electricity Market Data</a></li><li class="date">Nov 25, 2026</li><li><a href="/electricity/monthly/">Electric Power Monthly</a></li><li class="date">Nov 24, 2026</li><li><a href="/totalenergy/data/monthly/">Monthly Energy Review</a></li><li class="date">Nov 24, 2026</li>		</ul>
+	</span>
+</div>				</div>
+				<div class="column">
+					<div class="press-room">
+						<span class="ico-menu press-room-icon"></span>
+						<span>
+							<h3>
+								<a href="/pressroom/" title="Press Room">Press Room</a>
+							</h3>
+							<ul>
+								<li>
+									<a href="/pressroom/releases.php" title="Press Releases">Press Releases</a>
+								</li>
+								<li>
+									<a href="/pressroom/testimony.php" title="Congressional Testimony">Congressional Testimony</a>
+								</li>
+								<li>
+									<a href="/pressroom/presentations.php" title="Presentations">Presentations</a>
+								</li>
+								<li>
+									<a href="/pressroom/events/" title="Events">Events</a>
+								</li>
+							</ul>
+						</span>
+					</div>
+
+				</div>
+			</div>
+		</div>
+	</div>
+</div><script src="/global/scripts/global.min.js?v=09.02.26"></script>
+</body>
+
+</html>

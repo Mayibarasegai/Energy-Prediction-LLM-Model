@@ -1,0 +1,95 @@
+{
+  "manifest_created_utc": "2026-11-26T09:57:42.919018+00:00",
+  "files": {
+    "eia_petroleum_spot.xls": {
+      "url": "https://www.eia.gov/dnav/pet/xls/PET_PRI_SPT_S1_W.xls",
+      "sha256": "f8e802cd0e2523351801ef2c5dd73ad27b5001c265a46828939a68601064fa23",
+      "bytes": 774656
+    },
+    "eia_diesel_retail.xls": {
+      "url": "https://www.eia.gov/petroleum/gasdiesel/xls/psw18vwall.xls",
+      "sha256": "a9f7a59114307e1ccaf261d05b602bca5886732596e1e165568391eae1bd39e5",
+      "bytes": 768000
+    },
+    "eia_gasoline_retail.xls": {
+      "url": "https://www.eia.gov/petroleum/gasdiesel/xls/pswrgvwall.xls",
+      "sha256": "3d44cc66eacf04898865f9c33f814b5a22f16ec759fecdec1ac294f8ee7c57db",
+      "bytes": 7539200
+    },
+    "eia_henry_hub.xls": {
+      "url": "https://www.eia.gov/dnav/ng/hist_xls/RNGWHHDw.xls",
+      "sha256": "8451c6b2866ff99b66d666d0df373d1e44ea9332a3b52c24984f73758e0045c8",
+      "bytes": 104960
+    },
+    "eia_distillate_stocks.xls": {
+      "url": "https://www.eia.gov/dnav/pet/hist_xls/WDISTUS1w.xls",
+      "sha256": "8a7d9bd0831b99a526f23019c2e7511463fd296eead93c87826155b7c1179f75",
+      "bytes": 130048
+    },
+    "eia_distillate_exports.xls": {
+      "url": "https://www.eia.gov/dnav/pet/hist_xls/WDIEXUS2w.xls",
+      "sha256": "e1860aeb4bbaafdbdb689ef931b46fa256d8161f57ee7bdb222fd5d30e29a6e7",
+      "bytes": 65536
+    },
+    "eia_distillate_demand.xls": {
+      "url": "https://www.eia.gov/dnav/pet/hist_xls/WDIUPUS2w.xls",
+      "sha256": "5a5abcef57bd7285ff01ecb1e081f49bb385ca483b4afbd8a83e16cd8d93c557",
+      "bytes": 111104
+    },
+    "eia_refinery_utilization.xls": {
+      "url": "https://www.eia.gov/dnav/pet/hist_xls/WPULEUS3w.xls",
+      "sha256": "0662c7e15426605f677d4f7c736c47ea78eeb400e520cdf029468aa1137f0019",
+      "bytes": 112128
+    },
+    "world_bank_pink_sheet.xlsx": {
+      "url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
+      "sha256": "3c8d9d8dbb48342fdbf24777c39a8ce8964cc2fd0958f72f6779e6e4ad99cde2",
+      "bytes": 587760
+    },
+    "finqa_LICENSE.txt": {
+      "url": "https://raw.githubusercontent.com/czyssrs/FinQA/0f16e2867befa6840783e58be38c9efb9229d742/LICENSE",
+      "sha256": "92c0e67bd762c15c07ba60de09558338315a8ebf99aac4f51f487179809ac087",
+      "bytes": 1067
+    },
+    "finqa_train.json": {
+      "url": "https://raw.githubusercontent.com/czyssrs/FinQA/0f16e2867befa6840783e58be38c9efb9229d742/dataset/train.json",
+      "sha256": "49f237eb9779b569473b26b08048867d04635a7cc39ad6a7a5664c55bb428db6",
+      "bytes": 78216616
+    },
+    "finqa_dev.json": {
+      "url": "https://raw.githubusercontent.com/czyssrs/FinQA/0f16e2867befa6840783e58be38c9efb9229d742/dataset/dev.json",
+      "sha256": "a847fb7e0d61a3125a1e2909852df6b89f1ee64d2c5ff1bf689e332214deee51",
+      "bytes": 10954658
+    },
+    "finqa_test.json": {
+      "url": "https://raw.githubusercontent.com/czyssrs/FinQA/0f16e2867befa6840783e58be38c9efb9229d742/dataset/test.json",
+      "sha256": "831dbfb2e785dbc227f895ce3f24046433467aec67b09db2bd6ac7692a8a30dc",
+      "bytes": 14395143
+    },
+    "eia_glossary_petroleum.html": {
+      "url": "https://www.eia.gov/tools/glossary/index.php?id=petroleum",
+      "sha256": "7491dd82076013efd68cdbac6c539c423e4ede5b8cb5610546dc6d2840e69b54",
+      "bytes": 139476
+    },
+    "eia_glossary_natural%20gas.html": {
+      "url": "https://www.eia.gov/tools/glossary/index.php?id=natural%20gas",
+      "sha256": "e51730c98579fff972f3de3ecb204364364b06841a9f0fd8709742b8d137bc21",
+      "bytes": 86066
+    },
+    "eia_glossary_electricity.html": {
+      "url": "https://www.eia.gov/tools/glossary/index.php?id=electricity",
+      "sha256": "809813c2b30c6581b2f25e8aa862fb17d481cc6009c2991da2a82b0631ac085a",
+      "bytes": 146144
+    },
+    "eia_glossary_coal.html": {
+      "url": "https://www.eia.gov/tools/glossary/index.php?id=coal",
+      "sha256": "647b27a03fb6773bd1307d2e660a03d21e75ccac368e1ecc72eaf13211f55574",
+      "bytes": 147922
+    },
+    "eia_glossary_renewable.html": {
+      "url": "https://www.eia.gov/tools/glossary/index.php?id=renewable",
+      "sha256": "444c11a73c0e20622c7e4e049c4e5461fa8f7c42d70962a984ad9ea79bf91d92",
+      "bytes": 93760
+    }
+  }
+}

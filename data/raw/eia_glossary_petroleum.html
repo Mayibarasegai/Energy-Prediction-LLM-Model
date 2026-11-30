@@ -1,0 +1,1157 @@
+<!doctype html>
+<script language="javascript">
+<!--
+function validate(){	
+		if(document.forms.frmGlossary.glossary.value == "")
+		{
+		  alert("You must enter a value in the search term field!"); 
+		}
+		document.frmGlossary.submit();	
+ } 	
+		//-->
+</script>
+
+<html>
+
+<head>
+    <title>Glossary - U.S. Energy Information Administration (EIA)</title>
+    <meta name="description" content="Official Energy Statistics from the U.S. Government">
+    <meta property="og:title" content="Glossary - U.S. Energy Information Administration (EIA)">
+    <meta property="og:description" content="Official Energy Statistics from the U.S. Government">
+    <meta property="og:url" content="/tools/glossary/index.php">
+    <meta name="url" content="/tools/glossary/index.php">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0" />
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta http-equiv="Content-Language" content="en-us" />
+<meta http-equiv="X-UA-Compatible" content="IE=Edge" />
+<meta name="robots" content="all" />
+<meta name="agency" content="EIA - Energy Information Administration" />
+<meta name="subject" content="official energy statistics, data, analysis and forecasting" />
+<meta name="Description" content="Energy Information Administration - EIA - Official Energy Statistics from the U.S. Government" />
+<link rel="shortcut icon" href="//www.eia.gov/favicon.ico" />
+<link rel="icon" href="//www.eia.gov/favicon.ico" type="image/x-icon">
+<link rel="shortcut icon" type="image/vnd.microsoft.icon" href="//www.eia.gov/favicon.ico" />
+
+<link href="/global/styles/global.min.css?v=10.07.26" type="text/css" media="screen, projection" rel="stylesheet" />
+<link href="/global/styles/global.print.min.css?v=09.01.26" type="text/css" media="print" rel="stylesheet" />
+
+<script src="/global/scripts/vendor/jquery/jquery.min.js"></script>
+<script src="/global/scripts/vendor/jquery-migrate/jquery.migrate.min.js"></script>
+<script src="/global/scripts/vendor/jquery-ui/jquery.ui.min.js"></script>
+<script src="/global/scripts/vendor/jquery-ui/jquery.ui.touch-punch.min.js"></script>
+
+<script type="text/javascript" src="/global/scripts/jquery/highcharts/3.0.10/js/highcharts.js"></script>		<script type="text/javascript" src="/global/scripts/jquery/highcharts/3.0.10/js/highcharts-more.js"></script>
+
+		<script type="text/javascript" src="/global/scripts/jquery/highcharts/3.0.10/js/modules/exporting.js"></script>
+
+		<script type="text/javascript" src="/global/scripts/jquery/highcharts/3.0.10/js/modules/no-data-to-display.js"></script>
+
+		
+<script src="/global/scripts/jquery/ga/ga-file-downloads.js"></script>
+	
+	<!-- Global site tag (gtag.js) - Google Analytics -->
+	<script async src="https://www.googletagmanager.com/gtag/js?id=UA-25837230-1"></script>
+	<script>
+	  window.dataLayer = window.dataLayer || [];
+	  function gtag(){dataLayer.push(arguments);}
+	  gtag('js', new Date());
+
+	  gtag('config', 'UA-25837230-1');
+	</script>
+
+
+
+<script type="text/javascript" src="/global/survey/engine/js/survey_engine.js"></script>
+<link href="/global/survey/engine/css/layout.css" rel="stylesheet" type="text/css" media="screen" />
+</head>
+
+<body>
+	<div class="l-body-wrapper glossary" id="top" name="top">
+	<div id="sticker">
+    <ul>
+        <li><a href="http://x.com/eiagov/" target="_blank" class="ico-sticker twitter"></a></li>
+        <li><a href="https://www.facebook.com/eiagov" target="_blank" class="ico-sticker facebook"></a></li>
+    </ul>
+</div>	<header>
+	<div class="print">
+		<img src="/global/images/logos/eia_logo_print.png" alt="U.S. Energy Information Administration logo" />
+	</div>
+	<a href="#page-sub-nav" class="eia-accessibility">Skip to sub-navigation</a>
+	<nav class="primary-navigation">
+		<a class="logo" href="/">
+			<h1>U.S. Energy Information Administration - EIA - Independent Statistics and Analysis</h1>
+		</a>
+		<div class="nav-mobile">
+			<div class="search-menu-toggle">
+				<span class="ico-menu search-icon"></span>
+			</div>
+			<div class="nav-primary-item-link menu-toggle" data-topic="topic-1">
+				<div class="bars">
+					<div class="toggle-bar"></div>
+					<div class="toggle-bar"></div>
+					<div class="toggle-bar"></div>
+				</div>
+				<p>Menu</p>
+			</div>
+		</div>
+		<ul class="nav-primary">
+			<li class="nav-primary-item">
+				<div class="nav-primary-item-link" data-topic="topic-1">Statistics</div>
+			</li>
+			<li class="nav-primary-item">
+				<div class="nav-primary-item-link" data-topic="topic-2">Analysis</div>
+			</li>
+			<li class="nav-primary-item">
+				<div class="nav-primary-item-link" data-topic="topic-3">Tools</div>
+			</li>
+			<li class="nav-primary-item">
+				<div class="nav-primary-item-link" data-topic="topic-4">Education</div>
+			</li>
+			<li class="nav-primary-item">
+				<div class="nav-primary-item-link" data-topic="topic-5">News</div>
+			</li>
+			<li class="nav-primary-item search-toggle-button">
+				<div class="nav-primary-item-link search-menu-toggle">
+					<span class="ico-menu search-icon"></span>
+				</div>
+			</li>
+		</ul>
+		<div class="nav-search search-panel form-wrapper hide-search-panel">
+			<div class="search">
+				<form accept-charset="UTF-8" action="//search.usa.gov/search" id="search_form" method="get">
+					<input name="utf8" type="hidden" value="&#x2713;" />
+					<input id="affiliate" name="affiliate" type="hidden" value="eia.doe.gov" />
+					<!-- label class="accessibility" for="query">Enter Search Term(s):</label -->
+					<!-- span class="ico-menu search-icon"></span -->
+					<input autocomplete="off" class="usagov-search-autocomplete header-search-input" name="query" id="query" type="text" placeholder="Search eia.gov" />
+					<button type="submit" name="search" id="goBtn" class="button primary">Search</button>
+				</form>
+								<script>
+				//<![CDATA[
+				var usasearch_config = {
+					siteHandle: "eia.doe.gov"
+				};
+				var script = document.createElement("script");
+				script.type = "text/javascript";
+				script.src = "/global/scripts/search.usa.gov/remote.loader.js"; // NOTE this may need to be updated from //search.usa.gov/javascripts/remote.loader.js" periodically
+				document.getElementsByTagName("head")[0].appendChild(script);
+				//]]>
+				</script>
+							</div>
+		</div>
+	</nav>
+</header>	<div class="l-outer-wrapper">
+		<div class="l-inner-wrapper">
+			
+
+
+
+<div class="l-row header l-full-width-col no-sub-navigation">
+    <div class="title-banner bg-glossary">
+        <h1>Glossary</h1>
+    </div>
+</div>
+<div id="page-sub-nav" class="eia-accessibility">
+    This page has no sub-navigation. <a href="#page-content">Skip to page content</a>.
+</div>
+<div id="page-content"></div>
+	<div class="l-row l-full-width-col">
+		<div class="l-col">
+			<div class="primary sub-head-foot">
+				<div class="az-list">
+      <a href="index.php?id=A" id="A">A</a>
+      <a href="index.php?id=B" id="B">B</a>
+      <a href="index.php?id=C" id="C">C</a>
+      <a href="index.php?id=D" id="D">D</a>
+      <a href="index.php?id=E" id="E">E</a>
+      <a href="index.php?id=F" id="F">F</a>
+      <a href="index.php?id=G" id="G">G</a>
+      <a href="index.php?id=H" id="H">H</a>
+      <a href="index.php?id=I" id="I">I</a>
+      <a href="index.php?id=J" id="J">J</a>
+      <a href="index.php?id=K" id="K">K</a>
+      <a href="index.php?id=L" id="L">L</a>
+      <a href="index.php?id=M" id="M">M</a>
+      <a href="index.php?id=N" id="N">N</a>
+      <a href="index.php?id=O" id="O">O</a>
+      <a href="index.php?id=P" id="P">P</a>
+      <a href="index.php?id=Q" id="Q">Q</a>
+      <a href="index.php?id=R" id="R">R</a>
+      <a href="index.php?id=S" id="S">S</a>
+      <a href="index.php?id=T" id="T">T</a>
+      <a href="index.php?id=U" id="U">U</a>
+      <a href="index.php?id=V" id="V">V</a>
+      <a href="index.php?id=W" id="W">W</a>
+      <a href="index.php?id=XYZ" id="XYZ">XYZ</a>
+
+</div>				<div class="form-container do-not-print">
+					<form action="/tools/glossary/index.php" method="post" name="frmGlossary">
+						<label>Search glossary terms:</label>
+						<input class="fancy-search-box" name="glossary" placeholder="Search the glossary" onfocus="this.placeholder=''" onblur="this.placeholder='Search the glossary'" type="text" />
+						<button class="search-submit"></button>
+					</form>
+				</div>
+				<p>Browse terms related to these fuel groups:<span class="pipe"></span><a href="index.php?id=alternative fuels">alternative fuels</a><span class="pipe">|</span><a href="index.php?id=coal">coal</a><span class="pipe">|</span><a href="index.php?id=electricity">electricity</a><span class="pipe">|</span><a href="index.php?id=natural gas">natural gas</a><span class="pipe">|</span><a href="index.php?id=nuclear">nuclear</a><span class="pipe">|</span><a href="index.php?id=petroleum">petroleum</a><span class="pipe">|</span><a href="index.php?id=renewable">renewable</a></p>
+			</div>
+			<div class="primary">
+
+								<span class="filtered-term">petroleum</span>
+				                                        <p><strong><a name="alcohol"></a>Alcohol:</strong>&nbsp;&nbsp;The family name of a group of organic chemical compounds composed of carbon, hydrogen, and oxygen. The series of molecules vary in chain length and are composed of a hydrocarbon plus a hydroxyl group; CH(3)-(CH(2))n-OH (e.g., methanol, ethanol, and tertiary butyl alcohol).</p>
+                                             <p><strong><a name="alkylate"></a>Alkylate:</strong>&nbsp;&nbsp;The product of an alkylation reaction. It usually refers to the high-octane product from alkylation units. This alkylate is used in blending high octane gasoline.</p>
+                                             <p><strong><a name="alkylation"></a>Alkylation:</strong>&nbsp;&nbsp;A refining process for chemically combining isobutane with olefin hydrocarbons (e.g., propylene, butylene) through the control of temperature and pressure in the presence of anacid catalyst, usually sulfuric acid or hydrofluoric acid. The product alkylate, an isoparaffin, has high octane value and is blended with motor and aviation gasoline to improve the antiknock value of the fuel.</p>
+                                             <p><strong><a name="API_grav"></a>API gravity:</strong>&nbsp;&nbsp;American Petroleum Institute measure of specific gravity of crude oil or condensate in degrees. An arbitrary scale expressing the gravity or density of liquid petroleum products. The measuring scale is calibrated in terms of degrees API; it is calculated as follows:<ul>Degrees API = (141.5 / sp.gr.60 deg.F/60 deg.F) - 131.5</ul></p>
+                                             <p><strong><a name="aroma"></a>Aromatics:</strong>&nbsp;&nbsp;Hydrocarbons characterized by unsaturated ring structures of carbon atoms. Commercial petroleum aromatics are benzene, toluene, and xylene (BTX).</p>
+                                             <p><strong><a name="asph"></a>Asphalt:</strong>&nbsp;&nbsp;A dark brown-to-black cement-like material obtained by petroleum processing and containing bitumens as the predominant component; used primarily for road construction. It includes crude asphalt as well as the following finished products: cements, fluxes, the asphalt content of emulsions (exclusive of water), and petroleum distillates blended with asphalt to make cutback asphalts. Note: The conversion factor for asphalt is 5.5 barrels per short ton.</p>
+                                             <p><strong><a name="atm_crude_dist"></a>Atmospheric crude oil distillation:</strong>&nbsp;&nbsp;The refining process of separating crude oil components at atmospheric pressure by heating to temperatures of about 600 degrees to 750 degrees Fahrenheit (depending on the nature of the crude oil and desired products) and subsequent condensing of the fractions by cooling.</p>
+                                             <p><strong><a name="avi_gas"></a>Aviation gasoline (finished):</strong>&nbsp;&nbsp;A complex mixture of relatively volatile hydrocarbons with or without small quantities of additives, blended to form a fuel suitable for use in aviation reciprocating engines. Fuel specifications are provided in ASTM Specification D 910 and Military Specification MIL-G-5572. Note: Data on blending components are not counted in data on finished aviation gasoline.</p>
+                                             <p><strong><a name="avi_gas_blend"></a>Aviation gasoline blending components::</strong>&nbsp;&nbsp;Naphthas that will be used for blending or compounding into finished aviation gasoline (e.g., straight run gasoline, alkylate, reformate,benzene, toluene, and xylene). Excludes oxygenates (alcohols, ethers), butane, and pentanes plus. Oxygenates are reported as other hydrocarbons, hydrogen, and oxygenates.</p>
+                                             <p><strong><a name="barrel"></a>Barrel:</strong>&nbsp;&nbsp;A unit of volume equal to 42 U.S. gallons.</p>
+                                             <p><strong><a name="barr_per_cal_day"></a>Barrels per calendar day:</strong>&nbsp;&nbsp;The amount of input that a distillation facility can process under usual operating conditions. The amount is expressed in terms of capacity during a 24-hour period and reduces the maximum processing capability of all units at the facility under continuous operation (see <a href="index.php?id=B#barr_per_stream-day">Barrels per Stream Day</a>) to account for the following limitations that may delay, interrupt, or slow down production.  1. the capability of downstream processing units to absorb the output of crude oil processing facilities of a given refinery. No reduction is necessary for intermediate streams that are distributed to other than downstream facilities as part of a refinery's normal operation;   2. the types and grades of inputs to be processed;   3. the types and grades of products expected to be manufactured;   4. the environmental constraints associated with refinery operations;   5. the reduction of capacity for scheduled downtime due to such conditions as routine inspection, maintenance, repairs, and turnaround; and   6. the reduction of capacity for unscheduled downtime due to such conditions as mechanical problems, repairs, and slowdowns.</p>
+                                             <p><strong><a name="barr_per_stream-day"></a>Barrels per stream day:</strong>&nbsp;&nbsp;The maximum number of barrels of input that a distillation facility can process within a 24-hour period when running at full capacity under optimal crude and product slate conditions with no allowance for downtime.</p>
+                                             <p><strong><a name="benzene"></a>Benzene (C<sub><font size=2>6</font></sub>H<sub><font size=2>6</font></sub>):</strong>&nbsp;&nbsp;An aromatic hydrocarbon present in small proportion in some crude oils and made commercially from petroleum by the catalytic reforming of naphthenes in petroleum naphtha. Also made from coal in the manufacture of coke. Used as a solvent in the manufacture of detergents, synthetic fibers, petrochemicals, and as a component of high-octane gasoline.</p>
+                                             <p><strong><a name="biointermediates"></a>Biointermediates:</strong>&nbsp;&nbsp;Biofuels that will be further processed into a refined product at petroleum refineries or other facilities. Renewable heating oil is not considered a biointermediate on Form EIA-819, <a href= https://www.eia.gov/Survey/#eia-819>Monthly Report of Biofuels, Fuels from Non-Biogenic Wastes, Fuel Oxygenates, Isooctane, and Isooctene</a>.</p>
+                                             <p><strong><a name="blend_comp"></a>Blending components:</strong>&nbsp;&nbsp;See <a href="index.php?id=M#motor_gas_blend_comp">Motor gasoline blending components</a>.</p>
+                                             <p><strong><a name="blend_plant"></a>Blending plant:</strong>&nbsp;&nbsp;A facility that has no refining capability but is either capable of producing finished motor gasoline through mechanical blending or blends oxygenates with motor gasoline.</p>
+                                             <p><strong><a name="bond_petro_imports"></a>Bonded petroleum imports:</strong>&nbsp;&nbsp;Petroleum imported and entered into Customs bonded storage. These imports are not included in the import statistics until they are		  (1) withdrawn from storage free of duty for use as fuel for vessels and aircraft engaged in international trade; or (2) withdrawn from storage with duty paid for domestic use.</p>
+                                             <p><strong><a name="BTX"></a>BTX:</strong>&nbsp;&nbsp;The acronym for the commercial petroleum aromatics-- <a href="index.php?id=B#benzene">benzene</a>,  <a href="index.php?id=T#toluene">toluene</a>, and  <a href="index.php?id=X#xylene">xylene</a>. </p>
+                                             <p><strong><a name="bulk_sales"></a>Bulk sales:</strong>&nbsp;&nbsp;Wholesale sales of gasoline in individual transactions which exceed the size of a truckload.</p>
+                                             <p><strong><a name="bulk_station"></a>Bulk station:</strong>&nbsp;&nbsp;A facility used primarily for the storage and/or marketing of petroleum products, which has a total bulk storage capacity of less than 50,000 barrels and receives its petroleum products by tank car or truck.</p>
+                                             <p><strong><a name="bulk_term"></a>Bulk terminal:</strong>&nbsp;&nbsp;A facility used primarily for the storage and/or marketing of petroleum products, which has a total bulk storage capacity of 50,000 barrels or more and/or receives petroleum products by tanker, barge, or pipeline.</p>
+                                             <p><strong><a name="butane"></a>Butane (C<sub>4</sub>H<sub>10</sub>):</strong>&nbsp;&nbsp;A straight-chain or branch-chain hydrocarbon extracted from natural gas or refinery gas streams, which is gaseous at standard temperature and pressure. It includes isobutane and normal butane and is designated in ASTM Specification D1835 and Gas Processors Association specifications for commercial butane.</p>
+                                             <p><strong><a name="butylene"></a>Butylene (C<sub>4</sub>H<sub>8</sub>):</strong>&nbsp;&nbsp;An olefinic hydrocarbon recovered from refinery or petrochemical processes, which is gaseous at standard temperature and pressure.  Butylene is used in the production of gasoline and various petrochemical products.</p>
+                                             <p><strong><a name="capt_ref_oxy_pl"></a>Captive refinery oxygenate plants:</strong>&nbsp;&nbsp;Oxygenate production facilities located within or adjacent to a refinery complex.</p>
+                                             <p><strong><a name="cat-cracking"></a>Catalytic cracking:</strong>&nbsp;&nbsp;The refining process of breaking down the larger, heavier, and more complex hydrocarbon molecules into simpler and lighter molecules. Catalytic cracking is accomplished by the use of a catalytic agent and is an effective process for increasing the yield of gasoline from crude oil. Catalytic cracking processes fresh feeds and recycled feeds.</p>
+                                             <p><strong><a name="cat_hydro"></a>Catalytic hydrocracking:</strong>&nbsp;&nbsp;A refining process that uses hydrogen and catalysts with relatively low temperatures and high pressures for converting middle boiling or residual material to high octane gasoline, reformer charge stock, jet fuel, and /or high grade fuel oil. The process uses one or more catalysts, depending on product output, and can handle high sulfur feed stocks without prior desulfurization.</p>
+                                             <p><strong><a name="cat_treat"></a>Catalytic hydrotreating:</strong>&nbsp;&nbsp;A refining process for treating petroleum fractions from atmospheric or vacuum distillation units (e.g., naphthas, middle distillates, reformer feeds, residual fuel oil, and heavy gas oil) and other petroleum (e.g., cat cracked naphtha,coker naphtha, gas oil, etc.) in the presence of catalysts and substantial quantities of hydrogen. Hydrotreating includes desulfurization, removal of substances (e.g., nitrogen compounds) that deactivate catalysts, conversion of olefins to paraffins to reduce gum formation in gasoline, and other processes to upgrade the quality of the fractions.</p>
+                                             <p><strong><a name="cat_reform"></a>Catalytic reforming:</strong>&nbsp;&nbsp;A refining process using controlled heat and pressure with catalysts to rearrange certain hydrocarbon molecules, there by converting paraffinic and naphthenic type hydrocarbons (e.g., low octane gasoline boiling range fractions) into petrochemical feedstocks and higher octane stocks suitable for blending into finished gasoline. Catalytic reforming is reported in two categories. They are:  <ul> <li> <b>Low Pressure</b>. A processing unit operating at less than 225 pounds per square inch gauge (PSIG) measured at the outlet separator.    </li> <li> <b>High pressure</b>. A processing unit operating at either equal to or greater than 225 pounds per square inch gauge (PSIG) measured at the outlet separator.</li></ul></p>
+                                             <p><strong><a name="charge_capacity"></a>Charge capacity:</strong>&nbsp;&nbsp;The input (feed) capacity of the refinery processing facilities.</p>
+                                             <p><strong><a name="conv_gas"></a>Conventional gasoline:</strong>&nbsp;&nbsp;Finished motor gasoline not included in the oxygenated or reformulated gasoline categories. Note: This category excludes reformulated gasoline blendstock for oxygenate blending (RBOB) as well as other blendstock.</p>
+                                             <p><strong><a name="crude_oil"></a>Crude oil:</strong>&nbsp;&nbsp;A mixture of hydrocarbons that exists in liquid phase in natural underground reservoirs and remains liquid at atmospheric pressure after passing through surface separating facilities. Depending upon the characteristics of the crude stream, it may also include		  1. Small amounts of hydrocarbons that exist in gaseous phase in natural underground reservoirs but are liquid at atmospheric pressure after being recovered from oil well (casing head) gas in lease separators and are subsequently comingled with the crude stream without being separately measured. Lease condensate recovered as a liquid from natural gas wells in lease or field separation facilities and later mixed into the crude stream is also included;   2. Small amounts of nonhydrocarbons produced with the oil, such as sulfur and various metals;   3. Drip gases, and liquid hydrocarbons produced from tar sands, oil sands, gilsonite, and oil shale. <br><br>Liquids produced at natural gas processing plants are excluded. Crude oil is refined to produce a wide array of petroleum products, including heating oils; gasoline, diesel and jet fuels; lubricants; asphalt; ethane, propane, and butane; and many other products used for their energy or chemical content.</p>
+                                             <p><strong><a name="crude_oil_acqu"></a>Crude oil acquisitions (unfinished oil acquisitions):</strong>&nbsp;&nbsp;The volume of crude oil either:  <ul> <li>acquired by the respondent for processing for his own account in accordance with accounting procedures generally accepted and      consistently and historically applied by the refiner concerned, or </li>   <li> in the case of a processing agreement, delivered to another refinery for processing for the respondent's own account.</li> </ul> Crude oil that has not been added by a refiner to inventory and that is thereafter sold or otherwise disposed of without processing for the account of that refiner shall be deducted from its crude oil purchases at the time when the related cost is deducted from refinery inventory in accordance with accounting procedures generally applied by the refiner concerned. Crude oil processed by the respondent for the account of another is not a crude oil acquisition.</p>
+                                             <p><strong><a name="crude_oil_loss"></a>Crude oil losses:</strong>&nbsp;&nbsp;Represents the volume of crude oil reported by petroleum refineries as being lost in their operations. These losses are due to spills, contamination, fires, etc., as opposed to refining processing losses.</p>
+                                             <p><strong><a name="crude_oil_prod"></a>Crude oil production:</strong>&nbsp;&nbsp;The volume of crude oil produced from oil reservoirs during given periods of time. The amount of such production for a given period is measured as volumes delivered from lease storage tanks (i.e., the point of custody transfer) to pipelines, trucks, or other media for transport to refineries or terminals with adjustments for (1) net differences between opening and closing lease inventories, and (2) basic sediment and water (BSw).</p>
+                                             <p><strong><a name="crude_oil_quality"></a>Crude oil qualities:</strong>&nbsp;&nbsp;Refers to two properties of crude oil, the sulfur content, and API gravity, which affect processing complexity and product characteristics.</p>
+                                             <p><strong><a name="crude_oil_stream"></a>Crude oil stream:</strong>&nbsp;&nbsp;Crude oil produced in a particular field or a collection of crude oils with similar qualities from fields in close proximity, which the petroleum industry usually describes with a specific name, such as West Texas Intermediate or Saudi Light.</p>
+                                             <p><strong><a name="crude_oil_receipts"></a>Crude oil, refinery receipts:</strong>&nbsp;&nbsp;Receipts of domestic and foreign crude oil at a refinery. Includes all crude oil in transit except crude oil in transit by pipeline. Foreign crude oil is reported as a receipt only after entry through customs. Crude oil of foreign origin held in bonded storage is excluded.</p>
+                                             <p><strong><a name="dtw_sales"></a>Dealer tank wagon (DTW) sales:</strong>&nbsp;&nbsp;Wholesale sales of gasoline priced on a delivered basis to a retail outlet.</p>
+                                             <p><strong><a name="del_coking"></a>Delayed coking:</strong>&nbsp;&nbsp;A process by which heavier crude oil fractions can be thermally decomposed under conditions of elevated temperatures and pressure to produce a mixture of lighter oils and petroleum coke. The light oils can be processed further in other refinery units to meet product specifications. The coke can be used either as a fuel or in other applications such as the manufacturing of steel or aluminum.</p>
+                                             <p><strong><a name="denatured"></a>Denatured :</strong>&nbsp;&nbsp;Fuel ethanol that is rendered unfit for human consumption by the addition of a petroleum denaturant, typically pentanes plus or conventional motor gasoline. Fuel ethanol is usually denatured prior to transport from the ethanol production facility, by adding 2- to 5-volume-percent <a href="index.php?id=D#denaturant">denaturant.</a</p>
+                                             <p><strong><a name="desulf"></a>Desulfurization:</strong>&nbsp;&nbsp;The removal of sulfur, as from molten metals, petroleum oil, or flue gases.</p>
+                                             <p><strong><a name="disp_petro"></a>Disposition, petroleum:</strong>&nbsp;&nbsp;A set of categories used to account for how crude oil and petroleum products are transferred, distributed, or removed from the supply stream. The categories include stock change, crude oil losses, refinery inputs, exports, and products supplied for domestic consumption.</p>
+                                             <p><strong><a name="dist_fuel_oil"></a>Distillate fuel oil:</strong>&nbsp;&nbsp;A general classification for one of the petroleum fractions produced in conventional distillation operations. It includes diesel fuels and fuel oils. Products known as No. 1, No. 2, and No. 4 diesel fuel are used in on-highway diesel engines, such as those in trucks and automobiles, as well as off-highway engines, such as those in railroad locomotives and agricultural machinery. Products known as No. 1, No. 2, and No. 4 fuel oils are used primarily for space heating and electric power generation.  <ul><b> No. 1 Distillate:</b> A light petroleum distillate that can be used as either a diesel fuel (see No. 1 Diesel Fuel) or a fuel oil. See No.1 Fuel Oil .   <ul> <li><b>No. 1 Diesel Fuel</b>: A light distillate fuel oil that has distillation temperatures of 550 degrees Fahrenheit at the 90-percent point and meets the specifications defined in ASTM Specification D 975. It is used in high-speed diesel engines, such as those in city buses and similar vehicles. See <b> <a href="index.php?id=N#no1_dis">No. 1  Distillate</a></b>.</li>   <li><b>No. 1 Fuel Oil:</b> A light distillate fuel oil that has distillation temperatures of 400 degrees Fahrenheit at the 10-percent recovery point and 550 degrees Fahrenheit at the 90-percent point and meets the specifications defined in ASTM Specification D 396. It is used primarily as fuel for portable outdoor stoves and portable outdoor heaters. See <b> <a href="index.php?id=N#no1_dis">No. 1  Distillate</a></b>.</ul></ul>   <ul><b> No. 2 Distillate: </b> A petroleum distillate that can be used as either a diesel fuel (see <a href="index.php?id=N#no2_diesel"><b>No. 2 Diesel Fuel</b></a> definition) or a fuel oil. See <b> <a href="index.php?id=N#no2_fuel_oil">No. 2 Fuel oil</a></b>.   
+
+<ul><li><b>No. 2 Diesel Fuel:</b> A fuel that has a distillation temperature of 640 degrees Fahrenheit at the 90-percent recovery point and meets the specifications defined in ASTM Specification D 975. It is used in high-speed diesel engines, such as those in railroad locomotives, trucks, and automobiles. See <b><a href="index.php?id=N#no2_dist">No. 2  Distillate</b></a>.<li> 
+
+<b>No. 2 fuel oil (heating oil):</b> A distillate fuel oil that has a distillation temperatures of 400 degrees Fahrenheit at the 10-percent recovery point and 640 degrees Fahrenheit at the 90-percent recovery point and meets the specifications defined in ASTM Specification D 396. It is used in atomizing type burners for domestic heating or for moderate capacity commercial/industrial burner units. See <b><a href="index.php?id=N#no2_dist">No. 2  Distillate</b></a>.<br><br></ul>
+
+<b>No. 4 Fuel:</b> A distillate fuel oil made by blending distillate fuel oil and residual fuel oil stocks. It conforms with ASTM Specification D 396 or Federal Specification VV-F-815C and is used extensively in industrial plants and in commercial burner installations that are not equipped with preheating facilities. It also includes <b>No. 4 diesel fuel</b> used for low- and medium-speed diesel engines and conforms to ASTM Specification D 975.<br> <br>
+
+<b>No. 4 Diesel Fuel</b> and <b>No. 4 Fuel Oil:</b> See <a href="index.php?id=N#no4_fuel_oil"><b>No. 4 Fuel</b></a>.</ul> </p>
+                                             <p><strong><a name="domest"></a>Domestic:</strong>&nbsp;&nbsp;See <a href="index.php?id=U#US">United States</a>.</p>
+                                             <p><strong><a name="domestic_crude_oil"></a>Domestic crude oil:</strong>&nbsp;&nbsp;Crude oil produced in the United States including the Outer Continental Shelf (OCS).</p>
+                                             <p><strong><a name="end_stocks"></a>Ending stocks:</strong>&nbsp;&nbsp;Primary stocks of crude oil and petroleum products held in storage as of 12 midnight on the last day of the month. Primary stocks include crude oil or petroleum products held in storage at (or in) leases, refineries, natural gas processing plants, pipelines, tank farms, and bulk terminals that can store at least 50,000 barrels of petroleum products or that can receive petroleum products by tanker, barge, or pipeline. Crude oil that is in-transit by water from Alaska or that is stored on Federal leases or in the Strategic Petroleum Reserve is included. Primary Stocks exclude stocks of foreign origin that are held in bonded warehouse storage.</p>
+                                             <p><strong><a name="ETB"></a>ETBE (ethyl tertiary butyl ether):</strong>&nbsp;&nbsp;(CH<sub><font size=2>3</font></sub>)<sub><font size=2>3</font></sub>COC<sub><font size=2>2</font></sub>H: An oxygenate blend stock formed by the catalytic etherification of isobutylene with ethanol.</p>
+                                             <p><strong><a name="ethane"></a>Ethane (C<sub>2</sub>H<sub>6</sub>):</strong>&nbsp;&nbsp;A straight-chain saturated (paraffinic) hydrocarbon extracted predominantly from the natural gas stream, which is gaseous at standard temperature and pressure. It is a colorless gas that boils at a temperature of -127 degrees Fahrenheit. </p>
+                                             <p><strong><a name="ether"></a>Ether:</strong>&nbsp;&nbsp;A generic term applied to a group of organic chemical compounds composed of carbon, hydrogen, and oxygen, characterized by an oxygen atom attached to two carbon atoms (e.g., methyl tertiary butyl ether).</p>
+                                             <p><strong><a name="ethylene"></a>Ethylene (C<sub>2</sub>H<sub>4</sub>):</strong>&nbsp;&nbsp;An olefinic hydrocarbon recovered from refinery or petrochemical processes, which is gaseous at standard temperature and pressure. Ethylene is used as a petrochemical feedstock for many chemical applications and the production of consumer goods.</p>
+                                             <p><strong><a name="exports"></a>Exports:</strong>&nbsp;&nbsp;Shipments of goods from within the 50 States and the District of Columbia to U.S. possessions and territories or to foreign countries.</p>
+                                             <p><strong><a name="field_prod"></a>Field production:</strong>&nbsp;&nbsp;Represents crude oil production on leases, including <a href="index.php?id=L#lease_cond">lease condensate</a>. Excludes <a href="index.php?id=P#plant_cond">plant condensate</a> and other processed liquids. 
+<b>Note: In some EIA publications, field production includes NGPL production, in accordance with definitions used prior to January 2014.</b> </p>
+                                             <p><strong><a name="firm"></a>Firm:</strong>&nbsp;&nbsp;An association, company, corporation, estate, individual, joint venture, partnership, sole proprietorship, or any other entity, however organized, including: (a) charitable or educational institutions; (b) the Federal Government, including corporations, departments, federal agencies and other instrumentalities; and (c) state and local governments. </p>
+
+A firm may consist of (1) a parent entity, including the consolidated and unconsolidated entities (if any) that it directly or indirectly controls; (2) a parent and only its consolidated entities; (3) an unconsolidated entity; or (4) any part or combination of the above.  Reporting by parent companies is preferred to minimize the possibility of double-counting or under-reporting. </p>
+
+<ul>
+<li> <a href="index.php?id=P#parent">Parent</a> - A firm that is not directly or indirectly controlled by another entity. 
+<li> <a href="index.php?id=P#parent_consolidated_entities">Parent and its Consolidated Entities</a> - A parent and those firms (if any) that are affiliated with the parent entity for purposes of financial statements prepared in accordance with Generally Accepted Accounting Principles (GAAP). An individual shall be deemed to control a firm that is directly or indirectly controlled by him/her or by his/her father, mother, spouse, children, or grandchildren. 
+<li> <a href="index.php?id=U#uncons_ent">Unconsolidated Entity</a>Unconsolidated Entity - A firm that is affiliated with a parent entity but not consolidated with the parent entity for purposes of financial statements prepared in accordance with Generally Accepted Accounting Principles (GAAP). An individual shall be deemed to control a firm that is directly or indirectly controlled by him/her or by his/her father, mother, spouse, children, or grandchildren. 
+<li> <a href="index.php?id=A#affil">Affiliate</a> - An entity that is directly or indirectly owned, operated, or controlled by another entity. 
+<li> Parent and Affiliated Firms - A parent and those firms that are its consolidated and/or unconsolidated entities. 
+</ul></p>
+                                             <p><strong><a name="first_purch_crude"></a>First purchase (of crude oil):</strong>&nbsp;&nbsp;An equity (not custody) transaction commonly associated with the transfer of ownership of crude oil coupled with the physical removal of the crude oil from a property (lease) for the first time.  A first purchase normally occurs at the time and place of ownership transfer where the crude oil volume sold is measured and recorded on a run ticket or other similar physical evidence of purchase.  The reported price is the first purchase average cost paid by the purchaser, allowing for any adjustments (deductions or premiums) passed on to the producer or royalty owner. </p>
+                                             <p><strong><a name="first_purchaser"></a>First purchaser:</strong>&nbsp;&nbsp;A firm that acquires ownership of domestic crude oil by a first purchase transaction. Physical custody of the crude oil is not a prerequisite. In the case of multiple owners, only one firm should report to avoid double-counting.</p>
+                                             <p><strong><a name="flexi_coking"></a>Flexicoking:</strong>&nbsp;&nbsp;A thermal cracking process which converts heavy hydrocarbons such as crude oil, tar sands bitumen, and distillation residues into light hydrocarbons. Feed stocks can be any pumpable hydrocarbons including those containing high concentrations of sulfur and metals.</p>
+                                             <p><strong><a name="fluid_coking"></a>Fluid coking:</strong>&nbsp;&nbsp;A thermal cracking process utilizing the fluidized-solids technique to remove carbon (coke) for continuous conversion of heavy, low-grade oils into lighter products.</p>
+                                             <p><strong><a name="free_on_board"></a>Free on board (f.o.b.):</strong>&nbsp;&nbsp;In the international petroleum industry, this term typically refers to the price of oil or natural gas actually charged at the producing country's port of loading. The reported f.o.b. price includes deductions for any rebates and discounts or additions of premiums where applicable and should be the actual price paid to the seller with no adjustment for the cost of ocean freight, insurance, or credit.  For coal and breeze, f.o.b. has the dual meaning of the price of coal at the coal mine, or the price of coal at the producer country’s port of loading, both before the cost of insurance, freight, and credit.</p>
+                                             <p><strong><a name="fresh_feed_input"></a>Fresh feed input:</strong>&nbsp;&nbsp;Represents input of material (crude oil, unfinished oils, natural gas liquids, other hydrocarbons and oxygenates or finished products) to processing units at a refinery that is being processed (input) into a particular unit for the first time.<br><br>Examples:<br><br>(1) Unfinished oils coming out of a crude oil distillation unit which are input into a catalytic cracking unit are considered fresh feed to the catalytic cracking unit.<br><br>(2) Unfinished oils coming out of a catalytic cracking unit being looped back into the same catalytic cracking unit to be reprocessed are not considered fresh feed.</p>
+                                             <p><strong><a name="fuel_eth"></a>Fuel ethanol:</strong>&nbsp;&nbsp;Ethyl alcohol for fuel use that is produced by the fermentation of sugars. Fuel ethanol is denatured with petroleum products (for example, natural gasoline) to render it unfit for human consumption.</p>
+                                             <p><strong><a name="fuels_solv"></a>Fuels solvent deasphalting:</strong>&nbsp;&nbsp;A refining process for removing asphalt compounds from petroleum fractions, such as reduced crude oil. The recovered stream from this process is used to produce fuel products.</p>
+                                             <p><strong><a name="gas_plant_op"></a>Gas plant operator:</strong>&nbsp;&nbsp;Any firm, including a natural gas processing plant owner, that operates a gas plant and keeps the gas plant records.</p>
+                                             <p><strong><a name="gasohol"></a>Gasohol:</strong>&nbsp;&nbsp;A blend of finished motor gasoline containing alcohol (generally ethanol but sometimes methanol) at a concentration between 5.7 percent and 10 percent by volume. Also see <a href="index.php?id=O#oxygenates">Oxygenates</a>.</p>
+                                             <p><strong><a name="gasoil"></a>Gasoil:</strong>&nbsp;&nbsp;European and Asian designation for No. 2 heating oil and No. 2 diesel fuel.</p>
+                                             <p><strong><a name="gas_blend"></a>Gasoline blending components:</strong>&nbsp;&nbsp;Naphthas which will be used for blending or compounding into finished aviation or motor gasoline (e.g., straight-run gasoline, alkylate, reformate, benzene, toluene, andxylene). Excludes oxygenates (alcohols, ethers), butane, and pentanes plus.</p>
+                                             <p><strong><a name="gross_input_units"></a>Gross input to atmospheric crude oil distillation units:</strong>&nbsp;&nbsp;Total input to atmospheric crude oil distillation units. Includes all crude oil, lease condensate, natural gas plant liquids, unfinished oils, liquefied refinery gases, slop oils, and other liquid hydrocarbons produced from tar sands, gilsonite, and oil shale.</p>
+                                             <p><strong><a name="group3"></a>Group 3:</strong>&nbsp;&nbsp;A petroleum products spot market trading hub based in Tulsa, Oklahoma that serves the U.S. Mid-Continent region.</p>
+                                             <p><strong><a name="heavy_gas_oil"></a>Heavy gas oil:</strong>&nbsp;&nbsp;Petroleum distillates with an approximate boiling range from 651 degrees Fahrenheit to 1000 degrees Fahrenheit.</p>
+                                             <p><strong><a name="high_sulfur_diesel"></a>High Sulfur Diesel (HSD) fuel:</strong>&nbsp;&nbsp;Diesel fuel containing more than 500 parts per million (ppm) sulfur.</p>
+                                             <p><strong><a name="hydrogen"></a>Hydrogen:</strong>&nbsp;&nbsp;The lightest of all gases, occurring chiefly in combination with oxygen in water; exists also in acids, bases, alcohols, petroleum, and other hydrocarbons.</p>
+                                             <p><strong><a name="idle_cap"></a>Idle capacity:</strong>&nbsp;&nbsp;The component of operable capacity that is not in operation and not under active repair, but capable of being placed in operation within 30 days; and capacity not in operation but under active repair that can be completed within 90 days.</p>
+                                             <p><strong><a name="imp_crude_burn"></a>Imported crude oil burned as fuel:</strong>&nbsp;&nbsp;The amount of foreign crude oil burned as a fuel oil, usually as residual fuel oil, without being processed as such. Imported crude oil burned as fuel includes lease condensate and liquid hydrocarbons produced from tarsands, gilsonite, and oil shale.</p>
+                                             <p><strong><a name="imports"></a>Imports:</strong>&nbsp;&nbsp;Receipts of goods into the 50 States and the District of Columbia from U.S. possessions and territories or from foreign countries.</p>
+                                             <p><strong><a name="isob"></a>Isobutane (C<sub>4</sub>H<sub>10</sub>):</strong>&nbsp;&nbsp;A branch-chain saturated (paraffinic) hydrocarbon extracted from both natural gas and refinery gas streams, which is gaseous at standard temperature and pressure. It is a colorless gas that boils at a temperature of 11 degrees Fahrenheit. </p>
+                                             <p><strong><a name="isobut"></a>Isobutylene (C<sub>4</sub>H<sub>8</sub>):</strong>&nbsp;&nbsp;A branch-chain olefinic hydrocarbon recovered from refinery or petrochemical processes, which is gaseous at standard temperature and pressure. Isobutylene is used in the production of gasoline and various petrochemical products.</p>
+                                             <p><strong><a name="isohex"></a>Isohexane (C<sub><font size=2>6</font></sub>H<sub><font size=2>14</font></sub>):</strong>&nbsp;&nbsp;A saturated branch-chain hydrocarbon. It is a colorless liquid that boils at a temperature of 156.2 degrees Fahrenheit.</p>
+                                             <p><strong><a name="isom"></a>Isomerization:</strong>&nbsp;&nbsp;A refining process that alters the fundamental arrangement of atoms in the molecule without adding or removing anything from the original material. Used to convert normal butane into isobutane (C<sub><font size=2>4</font></sub>), an alkylation process feedstock, and normal pentane and hexane into isopentane (C<sub><font size=2>5</font></sub>) and isohexane (C<sub><font size=2>6</font></sub>), high-octane gasoline components.</p>
+                                             <p><strong><a name="isopent"></a>Isopentane:</strong>&nbsp;&nbsp;A saturated branched-chain hydrocarbon (C<sub><font size=2>5</font></sub>H<sub><font size=2>12</font></sub>) obtained by fractionation of natural gasoline or isomerization of normal pentane.</p>
+                                             <p><strong><a name="kerosene"></a>Kerosene:</strong>&nbsp;&nbsp;A light petroleum distillate that is used in space heaters, cook stoves, and water heaters and is suitable for use as a light source when burned in wick-fed lamps. Kerosene has a maximum distillation temperature of 400 degrees Fahrenheit at the 10-percent recovery point, a final boiling point of 572 degrees Fahrenheit, and a minimum flash point of 100 degrees Fahrenheit. Included are No. 1-K and No. 2-K, the two grades recognized by ASTM Specification D 3699 as well as all other grades of kerosene called range or stove oil, which have properties similar to those of No. 1 fuel oil. Also see Kerosene-type jet fuel.</p>
+                                             <p><strong><a name="kero_jet_fuel"></a>Kerosene-type jet fuel:</strong>&nbsp;&nbsp;A kerosene-based product having a maximum distillation temperature of 400 degrees Fahrenheit at the 10-percent recovery point and a final maximum boiling point of 572 degrees Fahrenheit and meeting ASTM Specification D 1655and Military Specifications MIL-T-5624P and MIL-T-83133D (Grades JP-5and JP-8). It is used for commercial and military turbo jet and turbo prop aircraft engines. <ul> <li> <b>Commercial</b>: Kerosene-type jet fuel intended for use in commercial aircraft.</li> <li> <b>Military</b>: Kerosene-type jet fuel intended for use in military aircraft.</li> </ul></p>
+                                             <p><strong><a name="lease_cond"></a>Lease condensate:</strong>&nbsp;&nbsp;Light liquid hydrocarbons recovered from lease separators or field facilities at associated and non-associated natural gas wells. Mostly pentanes and heavier hydrocarbons. Normally enters the crude oil stream after production. </p>
+                                             <p><strong><a name="light_gas"></a>Light gas oils:</strong>&nbsp;&nbsp;Liquid petroleum distillates heavier than naphtha, with an approximate boiling range from 401 degrees to 650 degrees Fahrenheit.</p>
+                                             <p><strong><a name="liquefied_petro_gas"></a>Liquefied petroleum gases (LPG):</strong>&nbsp;&nbsp;A group of hydrocarbon gases, primarily <a href="index.php?id=P#propane">propane</a>, <a href="index.php?id=N#norm_butane">normal butane</a>, and <a href="index.php?id=I#isob">isobutane</a>, derived from crude oil refining or natural gas processing. These gases may be marketed individually or mixed. They can be liquefied through pressurization (without requiring cryogenic refrigeration) for convenience of transportation or storage.  Excludes 
+<a href="index.php?id=E#ethane">ethane</a> and <a href="index.php?id=O#olefinic">olefins</a>. <b>Note: In some EIA publications, LPG includes ethane and marketed refinery olefin streams, in accordance with definitions used prior to January 2014.</b> </p>
+                                             <p><strong><a name="liquefied_refgas"></a>Liquefied refinery gases (LRG):</strong>&nbsp;&nbsp;Hydrocarbon gas liquids produced in refineries from processing of crude oil and unfinished oils.  They are retained in the liquid state through pressurization and/or refrigeration.  The reported categories include <a href="index.php?id=E#ethane">ethane</a>, <a href="index.php?id=P#propane">propane</a>, <a href="index.php?id=N#norm_butane">normal butane</a>,  <a href="index.php?id=I#isob">isobutane</a>, and <a href="index.php?id=R#refinery_olefins">refinery olefins</a> (ethylene, propylene, butylene, and isobutylene).</p>
+                                             <p><strong><a name="liquid_fuels"></a>Liquid fuels:</strong>&nbsp;&nbsp;All petroleum including <a href="index.php?id=C#crude_oil">crude oil</a> and products of petroleum refining, <a href="index.php?id=N#nat_gas_liquids">natural gas liquids</a>, <a href="index.php?id=B#biofuel">biofuels</a>, and liquids derived from other <a href="index.php?id=H#hydrocarbon">hydrocarbon</a> sources (including coal to liquids and gas to liquids). Not included are <a href="index.php?id=L#liquefied_natgas">liquefied natural gas (LNG)</a> and liquid hydrogen. See <a href="index.php?id=P#petroleum_other_liquids">petroleum and other liquids</a>. </p>
+                                             <p><strong><a name="lubricants"></a>Lubricants:</strong>&nbsp;&nbsp;Substances used to reduce friction between bearing surfaces, or incorporated into other materials used as processing aids in the manufacture of other products, or used as carriers of other materials. Petroleum lubricants may be produced either from distillates or residues. Lubricants include all grades of lubricating oils, from spindle oil to cylinder oil to those used in greases.</p>
+                                             <p><strong><a name="manu_vu"></a>MANE-VU (Mid-Atlantic/Northeast Visibility Union) :</strong>&nbsp;&nbsp;An organization formed by the Mid-Atlantic and Northeastern states, tribes, and federal agencies to coordinate planning activities to reduce haze (air pollution) in the region. The organization encourages a coordinated approach to meeting the requirements of EPA’s Regional Haze Rules and reducing visibility impairment in major national parks and wilderness areas in the Northeast and Mid-Atlantic regions.  <a href="http://www.otcair.org/manevu/aboutus.asp">http://www.otcair.org/manevu/aboutus.asp.</a></p>
+                                             <p><strong><a name="marama"></a>MARAMA (Mid-Atlantic Regional Air Management Association, Inc.) :</strong>&nbsp;&nbsp;A voluntary, non-profit association of ten Mid-Atlantic state and local air pollution control agencies. <a href="http://www.marama.org/about-us">http://www.marama.org/about-us.</a>
+
+
+</p>
+                                             <p><strong><a name="mark_coke"></a>Marketable coke:</strong>&nbsp;&nbsp;See <a href="index.php?id=P#petro_coke_mark">Petroleum coke, marketable </a>. </p>
+                                             <p><strong><a name="merch_oxy"></a>Merchant oxygenate plants:</strong>&nbsp;&nbsp;Oxygenate production facilities that are not associated with a petroleum refinery. Production from these facilities is sold under contract or on the spot market torefiners or other gasoline blenders.</p>
+                                             <p><strong><a name="methanol"></a>Methanol (CH<sub><font size=2>3</font></sub>OH):</strong>&nbsp;&nbsp;A light, volatile alcohol eligible for gasoline blending.</p>
+                                             <p><strong><a name="mid_dist"></a>Middle distillates:</strong>&nbsp;&nbsp;A general classification of refined petroleum products that includes distillate fuel oil and kerosene.</p>
+                                             <p><strong><a name="misc_pet_prod"></a>Miscellaneous petroleum products:</strong>&nbsp;&nbsp;Includes all finished products not classified elsewhere (e.g., petrolatum lube refining by products (aromatic extracts and tars), absorption oils, ram-jet fuel, petroleum rocket fuels, synthetic natural gas feed stocks, and specialty oils).</p>
+                                             <p><strong><a name="motor_gas"></a>Motor gasoline (finished):</strong>&nbsp;&nbsp;A complex mixture of relatively volatile hydrocarbons with or without small quantities of additives, blended to form a fuel suitable for use in spark-ignition engines. Motor gasoline, as defined in ASTM Specification D 4814 or Federal Specification VV-G-1690C, is characterized as having a boiling range of 122 to 158 degrees Fahrenheit at the 10 percent recovery point to 365 to 374 degrees Fahrenheit at the 90 percent recovery point. Motor Gasoline includes conventional gasoline; all types of oxygenated gasoline, including gasohol; and reformulated gasoline, but excludes aviation gasoline. Note: Volumetric data on blending components, such as oxygenates, are not counted in data on finished motor gasoline until the blending components are blended into the gasoline.</p>
+                                             <p><strong><a name="motor_gas_blend"></a>Motor gasoline blending:</strong>&nbsp;&nbsp;Mechanical mixing of motor gasoline blending components, and oxygenates when required, to produce finished motor gasoline. Finished motor gasoline may be further mixed with other motor gasoline blending components or oxygenates, resulting in increased volumes of finished motor gasoline and/or changes in the formulation of finished motor gasoline (e.g., conventional motor gasoline mixed with MTBE to produce oxygenated motor gasoline).</p>
+                                             <p><strong><a name="motor_gas_blend_comp"></a>Motor gasoline blending components:</strong>&nbsp;&nbsp;Naphthas (e.g., straight-run gasoline, alkylate, reformate, benzene, toluene, xylene) used for blending or compounding into finished motor gasoline. These components include reformulated gasoline blend stock for oxygenate blending (RBOB) but exclude oxygenates (alcohols, ethers), butane, and pentanes plus. Note		 Oxygenates are reported as individual components and are included in the total for other hydrocarbons, hydrogens, and oxygenates.</p>
+                                             <p><strong><a name="mtbe"></a>MTBE (methyl tertiary butyl ether) (CH<sub><font size=2>3</font></sub>)<sub><font size=2>3</font></sub>COCH<sub><font size=2>3</font></sub>:</strong>&nbsp;&nbsp;An ether intended for gasoline blending as described in <b>"Oxygenates."</b></p>
+                                             <p><strong><a name="naphtha"></a>Naphtha:</strong>&nbsp;&nbsp;A generic term applied to a refined or partially refined petroleum fraction with an approximate boiling range between 122 degrees and 400 degrees Fahrenheit.</p>
+                                             <p><strong><a name="naphtha_less"></a>Naphtha less than 401 degrees Fahrenheit:</strong>&nbsp;&nbsp;See <a href="index.php?id=P#petro_chem_feed">Petrochemical feedstocks</a>.</p>
+                                             <p><strong><a name="naphtha_jet"></a>Naphtha-type jet fuel:</strong>&nbsp;&nbsp;A fuel in the heavy naphtha boiling range having an average gravity of 52.8 degrees API, 20% to 90% distillation temperatures of 290 degrees to 470 degrees Fahrenheit, and meeting Military Specification MIL-T-5624L (Grade JP-4).It is used primarily for military turbojet and turboprop aircraft engines because it has a lower freeze point than other aviation fuels and meets engine requirements at high altitudes and speeds. Note: Beginning with January 2004 data, naphtha-type jet fuel is included in <a href="index.php?id=M#misc_pet_prod">Miscellaneous Products </a>.</p>
+                                             <p><strong><a name="ng_field"></a>Natural gas field facility:</strong>&nbsp;&nbsp;A field facility designed to process natural gas produced from more than one lease for the purpose of recovering condensate from a stream of natural gas; however, some field facilities are designed to recover propane, normal butane, pentanes plus, etc., and to control the quality of natural gas to be marketed.</p>
+                                             <p><strong><a name="nat_gas_liquids"></a>Natural Gas Liquids (NGL):</strong>&nbsp;&nbsp;A group of hydrocarbons including <a href="index.php?id=E#ethane">ethane</a>, <a href="index.php?id=P#propane">propane</a>, <a href="index.php?id=N#norm_butane">normal butane</a>, <a href="index.php?id=I#isobut">isobutane</a>, and <a href="index.php?id=N#nat_gasoline">natural gasoline</a>. Generally include <a href="index.php?id=N#ng_plant">natural gas plant liquids</a> and all liquefied refinery gases except <a href="index.php?id=O#olefinic">olefins</a>. </p>
+                                             <p><strong><a name="ng_plant"></a>Natural gas plant liquids (NGPL):</strong>&nbsp;&nbsp;Those hydrocarbons in natural gas that are separated as liquids at natural gas processing, fractionating, and cycling plants. Products obtained include <a href="index.php?id=E#ethane">ethane</a>, <a href="index.php?id=L#liquefied_petro_gas">liquefied petroleum gases</a> (<a href="index.php?id=P#propane">propane</a>, <a href="index.php?id=N#norm_butane">normal butane</a>, and <a href="index.php?id=I#isob">isobutane</a>), and <a href="index.php?id=N#nat_gasoline">natural gasoline</a>. Component products may be fractionated or mixed. <a href="index.php?id=L#lease_cond">Lease condensate</a> and <a href="index.php?id=P#plant_cond">plant condensate</a> are excluded.
+<b>Note: Some EIA publications categorize NGPL production as field production, in accordance with definitions used prior to January 2014.</b></p>
+                                             <p><strong><a name="ng_proc_plant"></a>Natural gas processing plant:</strong>&nbsp;&nbsp;Facilities designed to recover natural gas liquids from a stream of natural gas that may or may not have passed through lease separators and/or field separation facilities. These facilities control the quality of the natural gas to be marketed. Cycling plants are classified as gas processing plants.</p>
+                                             <p><strong><a name="nat_gas_iso"></a>Natural Gasoline and Isopentane:</strong>&nbsp;&nbsp;A mixture of hydrocarbons, mostly pentanes and heavier, extracted from natural gas, that meets vapor pressure, end-point, and other specifications for natural gasoline set by the Gas Processors Association. Includes isopentane which is a saturated branch-chain hydrocarbon, (C<sub><font size=2>5</font></sub>H<sub><font size=2>12</font></sub>), obtained by fractionation of natural gasoline or isomerization of normal pentane.</p>
+                                             <p><strong><a name="net_receipts"></a>Net Receipts:</strong>&nbsp;&nbsp;The difference between total movements into and total movements out of each PAD District by pipeline, tanker, and barge.</p>
+                                             <p><strong><a name="no2_fuel_oil"></a>No. 2 fuel oil (heating oil):</strong>&nbsp;&nbsp;A distillate fuel oil that has distillation temperatures of 400 degrees Fahrenheit at the 10-percent recovery point and 640 degrees Fahrenheit at the 90-percent recovery point and meets the specifications defined in ASTM Specification D 396.  It is used in atomizing type burners for domestic heating or for moderate capacity commercial/industrial burner units. See <a href="index.php?id=N#no2_dist">No. 2  Distillate</a>.</p>
+                                             <p><strong><a name="no_5_residual_fuel_oil"></a>No. 5 Residual fuel oil:</strong>&nbsp;&nbsp;A residual fuel oil of medium viscosity, used in steam-powered vessels in government service and power plants, which is also known as “Navy Special” and is defined in Military Specification MIL-F-859E, including Amendment 2 (NATO Symbol F-770). See <a href="index.php?id=R#res_fuel_oil">residual fuel oil</a>. </p>
+                                             <p><strong><a name="no6_residual_fuel_oil"></a>No. 6 Residual fuel oil:</strong>&nbsp;&nbsp;Includes Bunker C fuel oil and is used for the production of electric power, space heating, vessel bunkering, and various industrial purposes.  See <a href="index.php?id=R#res_fuel_oil">residual fuel oil</a>.  </p>
+                                             <p><strong><a name="octane_rating"></a>Octane rating:</strong>&nbsp;&nbsp;A number used to indicate gasoline's antiknock performance in motor vehicle engines. The two recognized laboratory engine test methods for determining the antiknock rating, i.e., octane rating, of gasolines are the Research method and the Motor method. To provide a single number as guidance to the consumer, the antiknock index (R + M)/2, which is the average of the Research and Motor octane numbers, was developed.</p>
+                                             <p><strong><a name="oil_form_vol_fac"></a>Oil formation volume factor:</strong>&nbsp;&nbsp;Ratio of the volume of oil at reservoir conditions to the volume of oil at standard conditions (barrels per stock tank barrel).  Formation volume factors are used to convert measured surface volumes to volumes in the reservoir and vice versa.</p>
+                                             <p><strong><a name="OPEC"></a>OPEC:</strong>&nbsp;&nbsp;See <a href="index.php?id=O#opec">Organization of Petroleum Exporting Countries</a>.</p>
+                                             <p><strong><a name="oper_util"></a>Operable utilization rate:</strong>&nbsp;&nbsp;Represents the use of the atmospheric crude oil distillation units. The rate is calculated by dividing the gross input to these units by the operable refining capacity of the units.</p>
+                                             <p><strong><a name="oper_cap2"></a>Operating capacity:</strong>&nbsp;&nbsp;The component of operable capacity that is in operation at the beginning of the period.</p>
+                                             <p><strong><a name="oper_util2"></a>Operating utilization rate:</strong>&nbsp;&nbsp;Represents the use of the atmospheric crude oil distillation units. The rate is calculated by dividing the gross input to these units by the operating refining capacity of the units.</p>
+                                             <p><strong><a name="OPRG"></a>OPRG:</strong>&nbsp;&nbsp;Oxygenated fuels Program Reformulated Gasoline is reformulated gasoline that is intended for use in an oxygenated fuels program control area during an oxygenated fuels program control period. </p>
+                                             <p><strong><a name="opec"></a>Organization of Petroleum Exporting Countries (OPEC):</strong>&nbsp;&nbsp;An intergovernmental organization whose stated objective is to "coordinate and unify the petroleum policies of member countries."  It was created at the Baghdad Conference on September 10-14,1960.  Current members (with years of membership) include: <ul><li> Algeria (1969-present) </li> <li>Equatorial Guinea (2017-present)</li><li>Gabon (1975-1994 and 2016-present) </li> <li>Iran (1960-present) </li> <li>Iraq (1960-present) </li> <li>Kuwait (1960-present) </li> <li>Libya (1962-present) </li> <li>Nigeria (1971-present) </li> <li>Republic of Congo (June 2018-present)</li> <li>Saudi Arabia (1960-present) and </li> <li>Venezuela (1960-present) </ul></p>
+                                             <p><strong><a name="opec2"></a>Organization of the Petroleum Exporting Countries (OPEC):</strong>&nbsp;&nbsp;See <a href="index.php?id=O#opec">Organization of Petroleum Exporting Countries</a>.</p>
+                                             <p><strong><a name="orig_oil_in_place"></a>Original oil-in-place:</strong>&nbsp;&nbsp;The total volume of oil held in a reservoir before production begins.</p>
+                                             <p><strong><a name="other_end"></a>Other end users:</strong>&nbsp;&nbsp;For motor gasoline, all direct sales to end users other than those made through company outlets. For No. 2 distillate, all direct sales to end users other than residential, commercial/institutional, industrial sales, and sales through company outlets. Included in the "other end users" category are sales to utilities and agricultural users.</p>
+                                             <p><strong><a name="other_oils"></a>Other oils equal to or greater than 401 degrees Fahrenheit:</strong>&nbsp;&nbsp;Oils with a boiling range equal to or greater than 401 degrees Fahrenheit that are intended for use as a petrochemical feedstock.</p>
+                                             <p><strong><a name="oth_ren_fuels"></a>Other renewable fuels:</strong>&nbsp;&nbsp;Renewable fuel that is not renewable diesel fuel, renewable heating oil, renewable jet fuel, renewable naphtha, or renewable gasoline, as used on Form EIA-819, <a href= https://www.eia.gov/Survey/#eia-819>Monthly Report of Biofuels, Fuels from Non-Biogenic Wastes, Fuel Oxygenates, Isooctane, and Isooctene</a>.</p>
+                                             <p><strong><a name="oxy_gas1"></a>Oxygenated gasoline:</strong>&nbsp;&nbsp;Finished motor gasoline, other than reformulated gasoline, having an oxygen content of 2.7percent or higher by weight and required by the U.S. Environmental Protection Agency (EPA) to be sold in areas designated by EPA as carbon monoxide (CO) nonattainment areas. See <a href="http://www.eia.doe.gov/glossary/glossary_n.htm#non_attain_area">Nonattainment area</a>. <p><i>Note:</i> Oxygenated gasoline excludes oxygenated fuels program reformulated gasoline (OPRG) and reformulated gasoline blendstock for oxygenate blending (RBOB). Data on gasohol that has at least 2.7 percent oxygen, by weight, and is intended for sale inside CO nonattainment areas are included in data on oxygenated gasoline. Other data on gasohol (for use outside of nonattainment areas) are included in data on conventional gasoline.</p>
+                                             <p><strong><a name="oxygenates"></a>Oxygenates:</strong>&nbsp;&nbsp;Substances which, when added to gasoline, increase the amount of oxygen in that gasoline blend. Fuel ethanol, Methyl Tertiary Butyl Ether (MTBE), Ethyl Tertiary Butyl Ether (ETBE), and methanol are common oxygenates.</p>
+                                             <p><strong><a name="PADD"></a>PAD Districts or PADD:</strong>&nbsp;&nbsp;See <a href="index.php?id=P#PADD_def">Petroleum Administration for Defense Districts</a>.</p>
+                                             <p><strong><a name="parent_consolidated_entities"></a>Parent and its Consolidated Entities:</strong>&nbsp;&nbsp;A parent and those firms (if any) that are affiliated with the parent entity for purposes of financial statements prepared in accordance with Generally Accepted Accounting Principles (GAAP).  An individual shall be deemed to control a firm that is directly or indirectly controlled by him/her or by his/her father, mother, spouse, children, or grandchildren. See <a href="index.php?id=F#firm">firm</a>. </p>
+                                             <p><strong><a name="pent_plus"></a>Pentanes plus:</strong>&nbsp;&nbsp;A mixture of liquid hydrocarbons, mostly pentanes and heavier, extracted from natural gas in a gas processing plant. Pentanes plus is equivalent to <a href="index.php?id=N#nat_gasoline">natural gasoline</a>.</p>
+                                             <p><strong><a name="permeability"></a>Permeability:</strong>&nbsp;&nbsp;The ability of a rock formation to transmit fluids. A measure of how much resistance a rock formation has to the movement of fluids through it.  Formations where fluids readily move through them are permeable and typically have many large, well-connected pores.  Low-permeability formations typically are made up of finer grains or mixed grains with smaller, fewer, or less-interconnected pores.  Permeability is measured in darcys.</p>
+                                             <p><strong><a name="persian_gulf"></a>Persian Gulf:</strong>&nbsp;&nbsp;The countries that surround the Persian Gulf are: Bahrain, Iran, Iraq, Kuwait, Qatar, Saudi Arabia, and the United Arab Emirates.</p>
+                                             <p><strong><a name="petro_chem_feed"></a>Petrochemical feedstocks:</strong>&nbsp;&nbsp;Chemical feedstocks derived from refined or partially refined petroleum fraction, principally for use in the manufacturing of chemicals, synthetic rubber, and a variety of plastics.</p>
+                                             <p><strong><a name="petro"></a>Petroleum:</strong>&nbsp;&nbsp;A broadly defined class of liquid hydrocarbon mixtures. Included are crude oil, lease condensate, unfinished oils, refined products obtained from the processing of crude oil, and natural gas plant liquids. Note: Volumes of finished petroleum products include non hydrocarbon compounds, such as additives and detergents, after they have been blended into the products.</p>
+                                             <p><strong><a name="PADD_def"></a>Petroleum Administration for Defense District (PADD):</strong>&nbsp;&nbsp;The 50 U.S. states and the District of Columbia are divided into five districts, with PADD 1 further split into three subdistricts. PADDs 6 and 7 encompass U.S. territories. The PADDs include the states and territories listed below:
+<ul>
+<li>PADD 1 (East Coast):</li>
+<ul>
+<li>PADD 1A (New England): Connecticut, Maine, Massachusetts, New  Hampshire, Rhode Island, and Vermont.</li>
+<li>PADD 1B (Central Atlantic): Delaware, District of Columbia, Maryland, New Jersey, New York, and Pennsylvania.</li>
+<li> PADD 1C (Lower Atlantic): Florida, Georgia, North Carolina, South Carolina, Virginia, and West Virginia.</li>
+</ul>
+<li>PADD 2 (Midwest): Illinois, Indiana, Iowa, Kansas, Kentucky, Michigan, Minnesota, Missouri, Nebraska, North Dakota, Ohio, Oklahoma, South Dakota, Tennessee, and Wisconsin. </li> 
+<li>PADD 3 (Gulf Coast): Alabama, Arkansas, Louisiana, Mississippi, New Mexico, and Texas.</li>
+<li>PADD 4 (Rocky Mountain): Colorado, Idaho, Montana, Utah, and Wyoming.</li> 
+<li>PADD 5 (West Coast): Alaska, Arizona, California, Hawaii, Nevada, Oregon, and Washington.</li>
+<li>PADD 6: U.S. Virgin Islands and Puerto Rico.</li>
+<li>PADD 7: Guam, American Samoa and the Northern Mariana Islands Territory.</li>
+
+</ul>
+<a href="/petroleum/gasdiesel/gas_geographies.cfm#statesmap">Map of the PADD districts</a>  (PADDs 6 and 7 are not shown on the map and are not included in U.S. totals for EIA data.)</p>
+                                             <p><strong><a name="petroleum_other_liquids"></a>Petroleum and other liquids:</strong>&nbsp;&nbsp;All petroleum including <a href="index.php?id=C#crude_oil">crude oil</a> and products of petroleum refining, <a href="index.php?id=N#nat_gas_liquids">natural gas liquids</a>, <a href="index.php?id=B#biofuel">biofuels</a>, and liquids derived from other <a href="index.php?id=H#hydrocarbon">hydrocarbon</a> sources (including coal to liquids and gas to liquids). Not included are <a href="index.php?id=L#liquefied_natgas">liquefied natural gas (LNG)</a> and liquid hydrogen. See <a href="index.php?id=L#liquid_fuels">liquid fuels</a>.  </p>
+                                             <p><strong><a name="petro_coke"></a>Petroleum coke:</strong>&nbsp;&nbsp;See <a href="index.php?id=C#coke_petro">Coke (petroleum)</a>.</p>
+                                             <p><strong><a name="petro_coke_cat"></a>Petroleum coke, catalyst:</strong>&nbsp;&nbsp;The carbonaceous residue that is deposited on the catalyst used in many catalytic operations (e.g., catalytic cracking). Carbon is deposited on the catalyst, thus deactivating the catalyst. The catalyst is reactivated by burning off the carbon producing heat and CO2. The carbonaceous residue is not recoverable as a product.</p>
+                                             <p><strong><a name="petro_coke_mark"></a>Petroleum coke, marketable:</strong>&nbsp;&nbsp;Those grades of coke produced in delayed or fluid cokers that may be recovered as relatively pure carbon. Marketable petroleum coke may be sold as is or further purified by calcining.</p>
+                                             <p><strong><a name="petro_consump"></a>Petroleum consumption:</strong>&nbsp;&nbsp;See <a href="index.php?id=P#prod_supp">Products supplied</a></p>
+                                             <p><strong><a name="petro_import"></a>Petroleum imports:</strong>&nbsp;&nbsp;Imports of petroleum into the 50 states and the District of Columbia from foreign countries and from Puerto Rico, the Virgin Islands, and other U.S. territories and possessions. Included are imports for the Strategic Petroleum Reserve and withdrawals from bonded warehouses for onshore consumption, offshore bunker use, and military use. Excluded are receipts of foreign petroleum into bonded warehouses and into U.S. territories and U.S. Foreign Trade Zones.</p>
+                                             <p><strong><a name="petro_jelly"></a>Petroleum jelly:</strong>&nbsp;&nbsp;A semi-solid oily product produced from de-waxing lubricating oil basestocks.</p>
+                                             <p><strong><a name="petro_prods"></a>Petroleum products:</strong>&nbsp;&nbsp;Petroleum products are obtained from the processing of crude oil (including lease condensate), natural gas, and other hydrocarbon compounds. Petroleum products include unfinished oils, liquefied petroleum gases, pentanes plus, aviation gasoline, motor gasoline, naphtha-type jet fuel, kerosene-type jet fuel, kerosene, distillate fuel oil, residual fuel oil, petrochemical feedstocks, special naphthas, lubricants, waxes, petroleum coke, asphalt, road oil, still gas, and miscellaneous products.</p>
+                                             <p><strong><a name="petro_refinery"></a>Petroleum refinery:</strong>&nbsp;&nbsp;An installation that manufactures finished petroleum products from crude oil, unfinished oils, natural gas liquids, other hydrocarbons, and alcohol.</p>
+                                             <p><strong><a name="petro_stocks_prim"></a>Petroleum stocks, primary:</strong>&nbsp;&nbsp;For individual products, quantities that are held at refineries, in pipelines and at bulk terminals that have a capacity of 50,000 barrels or more, or that are in transit thereto. Stocks held by product retailers and resellers, as well as tertiary stocks held at the point of consumption, are excluded. Stocks of individual products held at gas processing plants are excluded from individual product estimates but are included in other oils estimates and total.</p>
+                                             <p><strong><a name="pipeline_petro"></a>Pipeline (petroleum):</strong>&nbsp;&nbsp;Crude oil and product pipelines used to transport crude oil and petroleum products, respectively (including interstate, intrastate, and intracompany pipelines), within the 50 states and the District of Columbia.</p>
+                                             <p><strong><a name="plant_cond"></a>Plant condensate:</strong>&nbsp;&nbsp;Liquid hydrocarbons recovered at inlet separators or scrubbers in natural gas processing plants at atmospheric pressure and ambient temperatures. Mostly pentanes and heavier hydrocarbons. </p>
+                                             <p><strong><a name="play"></a>Play  :</strong>&nbsp;&nbsp;A set of known or postulated oil and gas accumulations sharing similar geologic, geographic, and temporal properties, such as source rock, migration pathway, timing, trapping mechanism, and hydrocarbon type. A play differs from an assessment unit; an assessment unit can include one or more plays.  A play is often used to refer to a natural gas accumulation, i.e., a natural gas shale play. <a href="http://energy.cr.usgs.gov/WEcont/chaps/GL.pdf ">http://energy.cr.usgs.gov/WEcont/chaps/GL.pdf</a>
+
+
+
+</p>
+                                             <p><strong><a name="prime_supp"></a>Prime supplier:</strong>&nbsp;&nbsp;A firm that produces, imports, or transports selected petroleum products across State boundaries and local marketing areas, and sells the product to local distributors, local retailers, or end users.</p>
+                                             <p><strong><a name="processing_gain"></a>Processing gain:</strong>&nbsp;&nbsp;The volumetric amount by which total output is greater than input for a given period of time. This difference is due to the processing of crude oil into products which, in total, have a lower specific gravity than the crude oil processed.</p>
+                                             <p><strong><a name="processing_loss"></a>Processing loss:</strong>&nbsp;&nbsp;The volumetric amount by which total refinery output is less than input for a given period of time. This difference is due to the processing of crude oil into products which, in total, have a higher specific gravity than the crude oil processed.</p>
+                                             <p><strong><a name="prod_supp"></a>Product supplied:</strong>&nbsp;&nbsp;Approximately represents consumption of petroleum products because it measures the disappearance of these products from primary sources, i.e., refineries, natural gas-processing plants, blending plants, pipelines, and bulk terminals. In general, product supplied of each product in any given period is computed as follows		 field production, plus refinery production, plus imports, plus unaccounted-for crude oil (plus net receipts when calculated on a PAD District basis) minus stock change, minus crude oil losses, minus refinery inputs, and minus exports.</p>
+                                             <p><strong><a name="prop_cg"></a>Propane, consumer grade:</strong>&nbsp;&nbsp;A normally gaseous paraffinic compound (C<sub><font size=2>3</font></sub>H<sub><font size=2>8</font></sub>), which includes all products covered by Natural Gas Policy Act Specifications for commercial and HD-5 propane and ASTM Specification D 1835. Excludes: feedstock propanes, which are propanes not classified as consumer grade propanes, including the propane portion of any natural gas liquid mixes, i.e., butane-propane mix.</p>
+                                             <p><strong><a name="propylene"></a>Propylene (C<sub>3</sub>H<sub>6</sub>):</strong>&nbsp;&nbsp;An olefinic hydrocarbon recovered from refinery or petrochemical processes, which is gaseous at standard temperature and pressure. Propylene is an important petrochemical feedstock.</p>
+                                             <p><strong><a name="rack_sales"></a>Rack sales:</strong>&nbsp;&nbsp;Wholesale truckload sales or smaller of gasoline where title transfers at a terminal.</p>
+                                             <p><strong><a name="ref_month"></a>Reference month:</strong>&nbsp;&nbsp;The calendar month and year to which the reported cost, price, and volume information relates.</p>
+                                             <p><strong><a name="refiner"></a>Refiner:</strong>&nbsp;&nbsp;A firm or the part of a firm that refines products or blends and substantially changes products, or refines liquid hydrocarbons from oil and gas field gases, or recovers liquefied petroleum gases incident to petroleum refining and sells those products to resellers, retailers, reseller/retailers or ultimate consumers. "Refiner" includes any owner of products that contracts to have those products refined and then sells the refined products to resellers, retailers, or ultimate consumers.</p>
+                                             <p><strong><a name="refinery"></a>Refinery:</strong>&nbsp;&nbsp;An installation that manufactures finished petroleum products from crude oil, unfinished oils, natural gas liquids, other hydrocarbons, and oxygenates.</p>
+                                             <p><strong><a name="ref_input_crude"></a>Refinery input, crude oil:</strong>&nbsp;&nbsp;Total crude oil (domestic plus foreign) input to crude oil distillation units and other refinery processing units (cokers, etc.).</p>
+                                             <p><strong><a name="ref_input_total"></a>Refinery input, total:</strong>&nbsp;&nbsp;The raw materials and intermediate materials processed at refineries to produce finished petroleum products. They include crude oil, products of natural gas processing plants, unfinished oils, other hydrocarbons and oxygenates, motor gasoline and aviation gasoline blending components and finished petroleum products.</p>
+                                             <p><strong><a name="ref_prod"></a>Refinery production:</strong>&nbsp;&nbsp;Petroleum products produced at a refinery or blending plant. Published production of these products equals refinery production minus refinery input. Negative production will occur when the amount of a product produced during the month is less than the amount that is reprocessed (input) or reclassified to become another product during the same month. Refinery production of unfinished oils and motor and aviation gasoline blending components appear on a net basis under refinery input.</p>
+                                             <p><strong><a name="ref_yield"></a>Refinery yield:</strong>&nbsp;&nbsp;Represents the percentage of finished product produced from input of crude oil, hydrogen, and other hydrocarbons and the net input of unfinished oils. Except for finished motor gasoline, finished aviation gasoline, and distillate fuel oil, EIA calculates refinery yield as the net production of a finished petroleum product divided by the sum of the input of crude oil, hydrogen, and other hydrocarbons and the net input of unfinished oils. For data before January 2009, EIA calculated refinery yield (except for finished motor gasoline) as the net production of a finished product divided by the sum of the input of crude oil and the net input of unfinished oils. <ul> <li>
+
+	For finished motor gasoline, subtract the input of natural gas liquids, fuel ethanol, and oxygenates plus the net input of motor gasoline blending components from net production of finished motor gasoline. Divide by the sum of the input of crude oil, hydrogen, and other hydrocarbons plus the net input of unfinished oils.  </li>
+<ul>
+<li>
+	For data before January 2009, EIA calculated refinery yield of finished motor gasoline as the net production of finished motor gasoline minus the sum of the input of natural gas liquids, other hydrocarbons, hydrogen, and oxygenates plus the net input of motor gasoline blending components. Divide this total by the sum of input of crude oil and the net input of unfinished oils.  </li>
+</ul>
+<li>
+	For finished aviation gasoline, subtract net input of aviation gasoline blending components from net production of finished aviation gasoline and then divide the total by the sum of the input of crude oil, hydrogen, and other hydrocarbons plus the net input of unfinished oils.  <li>
+
+	For distillate fuel oil, subtract the input of renewable fuels except fuel ethanol (such as biodiesel and renewable diesel fuel) from distillate fuel oil net production and then divide the total by the sum of the input of crude oil, hydrogen, and other hydrocarbons plus the net input of unfinished oils.</p>
+                                             <p><strong><a name="reform_gas"></a>Reformulated gasoline:</strong>&nbsp;&nbsp;Finished gasoline formulated for use in motor vehicles, the composition and properties of which meet the requirements of the reformulated gasoline regulations promulgated by the U.S. Environmental Protection Agency under Section 211(k) of the Clean Air Act.  It includes gasoline produced to meet or exceed emissions performance and benzene content standards of federal-program reformulated gasoline even though the gasoline may not meet all of the composition requirements (e.g. oxygen content) of federal-program reformulated gasoline.  Note: This category includes Oxygenated Fuels Program Reformulated Gasoline (OPRG). Reformulated gasoline excludes Reformulated Blendstock for Oxygenate Blending (RBOB) and Gasoline Treated as Blendstock (GTAB).</p>
+                                             <p><strong><a name="ren_gas"></a>Renewable gasoline:</strong>&nbsp;&nbsp;A renewable fuel consisting of hydrocarbon molecules and considered a replacement for petroleum motor gasoline fuel (in other words, it can be used in motor gasoline engines without modification).</p>
+                                             <p><strong><a name="ren_heat_oil"></a>Renewable heating oil:</strong>&nbsp;&nbsp;Renewable fuel consisting of hydrocarbon molecules used as a replacement for petroleum-based heating oil. This fuel may also be sold as an intermediate product to be refined further into another petroleum product.</p>
+                                             <p><strong><a name="ren_jet_fuel"></a>Renewable jet fuel:</strong>&nbsp;&nbsp;Renewable fuel consisting of hydrocarbon molecules typically blended with petroleum-based kerosene jet fuel.  Also known as sustainable aviation fuel (SAF).</p>
+                                             <p><strong><a name="ren_naphtha"></a>Renewable naphtha:</strong>&nbsp;&nbsp;A renewable fuel consisting of hydrocarbon molecules and considered a replacement for naphtha-range petrochemical feedstocks.</p>
+                                             <p><strong><a name="reseller"></a>Reseller:</strong>&nbsp;&nbsp;A firm (other than a refiner) that is engaged in a trade or business that buys refined petroleum products and then sells them to a purchaser who is not the ultimate consumer of those refined products.</p>
+                                             <p><strong><a name="res_sector"></a>Residential sector:</strong>&nbsp;&nbsp;An energy-consuming sector that consists of living quarters for private households. Common uses of energy associated with this sector include space heating, water heating, air conditioning, lighting, refrigeration, cooking, and running a variety of other appliances. The residential sector excludes institutional living quarters. Note: Various EIA programs differ in sectoral coverage.</p>
+                                             <p><strong><a name="res_fuel_oil"></a>Residual fuel oil:</strong>&nbsp;&nbsp;A general classification for the heavier oils, known as No. 5 and No. 6 fuel oils, that remain after the distillate fuel oils and lighter hydrocarbons are distilled away in refinery operations. It conforms to ASTM Specifications D 396 and D 975and Federal Specification VV-F-815C. No. 5, a residual fuel oil of medium viscosity, is also known as Navy Special and is defined in Military Specification MIL-F-859E, including Amendment 2 (NATO Symbol F-770). It is used in steam-powered vessels in government service and inshore powerplants. No. 6 fuel oil includes Bunker C fuel oil and is used for the production of electric power, space heating, vessel bunkering, and various industrial purposes.</p>
+                                             <p><strong><a name="residuum"></a>Residuum:</strong>&nbsp;&nbsp;Residue from crude oil after distilling off all but the heaviest components, with a boiling range greater than 1,000 degrees Fahrenheit.</p>
+                                             <p><strong><a name="retailer"></a>Retailer:</strong>&nbsp;&nbsp;A firm (other than a refiner, reseller, or reseller/retailer) that carries on the trade or business of purchasing refined petroleum products and reselling them to ultimate consumers without substantially changing their form.</p>
+                                             <p><strong><a name="road_oil"></a>Road oil:</strong>&nbsp;&nbsp;Any heavy petroleum oil, including residual asphaltic oil used as a dust palliative and surface treatment on roads and highways. It is generally produced in six grades, from 0, the most liquid, to 5, the most viscous.</p>
+                                             <p><strong><a name="sales"></a>Sales:</strong>&nbsp;&nbsp;See <a href="index.php?id=E#energy_sales">Energy sales</a>.</p>
+                                             <p><strong><a name="sales_resale"></a>Sales for resale:</strong>&nbsp;&nbsp;A type of wholesale sales covering energy supplied to other electric utilities, cooperatives, municipalities, and Federal and state electric agencies for resale to ultimate consumers.</p>
+                                             <p><strong><a name="sales_end"></a>Sales to end users:</strong>&nbsp;&nbsp;Sales made directly to the consumer of the product. Includes bulk consumers, such as agriculture, industry, and utilities, as well as residential and commercial consumers.</p>
+                                             <p><strong><a name="sales_type"></a>Sales type:</strong>&nbsp;&nbsp;Sales categories of sales to end-users and sales for resale.</p>
+                                             <p><strong><a name="shell_stor_cap"></a>Shell storage capacity:</strong>&nbsp;&nbsp;The design capacity of a petroleum storage tank which is always greater than or equal to working storage capacity.</p>
+                                             <p><strong><a name="sp_naph"></a>Special naphthas:</strong>&nbsp;&nbsp;All finished products within the naphtha boiling range that are used as paint thinners, cleaners, or solvents. These products are refined to a specified flash point. Special naphthas include all commercial hexane and cleaning solvents conforming to ASTM Specification D1836 and D484, respectively. Naphthas to be blended or marketed as motor gasoline or aviation gasoline, or that are to be used as petrochemical and synthetic natural gas (SNG) feedstocks are excluded.</p>
+                                             <p><strong><a name="steam"></a>Steam:</strong>&nbsp;&nbsp;Water in vapor form; used as the working fluid in steam turbines and heating systems. Also see <a href="index.php?id=D#dist_heat">District heat </a>.</p>
+                                             <p><strong><a name="still_gas"></a>Still gas:</strong>&nbsp;&nbsp;Any form or mixture of gases produced in refineries by distillation, cracking, reforming, and other processes. The principal constituents are methane and ethane. May contain hydrogen and small/trace amounts of other gases. Still gas is typically consumed as refinery fuel or used as petrochemical feedstock. Still gas burned for refinery fuel may differ in composition from marketed still gas sold to other users.</p>
+                                             <p><strong><a name="stock_chg"></a>Stock change:</strong>&nbsp;&nbsp;The difference between stocks at the beginning of the reporting period and stocks at the end of the reporting period. Note: A negative number indicates a decrease (i.e., a drawdown) in stocks and a positive number indicates an increase (i.e., a buildup) in stocks during the reporting period.</p>
+                                             <p><strong><a name="strat_pet_res"></a>Strategic Petroleum Reserve (SPR):</strong>&nbsp;&nbsp;Petroleum stocks maintained by the Federal Government for use during periods of major supply interruption.</p>
+                                             <p><strong><a name="supply"></a>Supply:</strong>&nbsp;&nbsp;The components of petroleum supply are field production, refinery production, imports, and net receipts when calculated on a PAD District basis.</p>
+                                             <p><strong><a name="tame"></a>TAME:</strong>&nbsp;&nbsp;See <a href="index.php?id=T#tame2">Tertiary Amyl Methyl Ether</a>.</p>
+                                             <p><strong><a name="tank_farm"></a>Tank farm:</strong>&nbsp;&nbsp;An installation used by trunk and gathering pipeline companies, crude oil producers, and terminal operators (except refineries) to store crude oil.</p>
+                                             <p><strong><a name="tanker_barge"></a>Tanker and barge:</strong>&nbsp;&nbsp;Vessels that transport crude oil or petroleum products. Note: Data are reported for movements between PAD Districts; from a PAD District to the Panama Canal; or from the Panama Canal to a PAD District.</p>
+                                             <p><strong><a name="ter_butyl_alc"></a>Tertiary butyl alcohol - (CH<sub><font size=2>3</font></sub>)<sub><font size=2>3</font></sub>COH:</strong>&nbsp;&nbsp;An alcohol primarily used as a chemical feedstock or a solvent or feedstock, for isobutylene production for MTBE (methyl tertiary butyl ether) and produced as a co-product of propylene oxide production or by direct hydration of isobutylene.</p>
+                                             <p><strong><a name="therm_crack"></a>Thermal cracking:</strong>&nbsp;&nbsp;A refining process in which heat and pressure are used to break down, rearrange, or combine hydrocarbon molecules. Thermal-cracking includes gas oil, visbreaking, fluid coking, delayed coking, and other thermal cracking processes (e.g., flexicoking).</p>
+                                             <p><strong><a name="therm_mat"></a>Thermal maturity:</strong>&nbsp;&nbsp;The degree of heating of a <a href="index.php?id=S#source_rock">source rock</a> over geologic time that generates oil and natural gas from organic matter present in the rock.  Thermal maturity is commonly evaluated by measuring <a href="index.php?id=V#vitrinite_reflect">vitrinite reflectance</a>.</p>
+                                             <p><strong><a name="toluene"></a>Toluene (C<sub><font size=2>6</font></sub>H<sub><font size=2>5</font></sub>CH<sub><font size=2>3</font></sub>):</strong>&nbsp;&nbsp;Colorless liquid of the aromatic group of petroleum hydrocarbons, made by the catalytic reforming of petroleum naphthas containing methyl cyclohexane. A high-octane gasoline-blending agent, solvent, and chemical intermediate, and a base for TNT (explosive).</p>
+                                             <p><strong><a name="total_org_carb"></a>Total organic carbon:</strong>&nbsp;&nbsp;The concentration of organic material in <a href="index.php?id=S#source_rock">source rocks</a> represented as a percentage by weight of organic carbon.  Approximately 0.5% total organic carbon by weight is the minimum for an effective source rock (meaning the source rock has enough organic carbon and <a href="index.php?id=T#therm_mat">thermal maturity</a> to produce oil and natural gas), although 2% is the minimum for shale gas reservoirs.  Values can exceed 10%.</p>
+                                             <p><strong><a name="unaccount_crude"></a>Unaccounted for (crude oil):</strong>&nbsp;&nbsp;Represents the arithmetic difference between the calculated supply and the calculated disposition of crude oil. The calculated supply is the sum of crude oil production plus imports minus changes in crude oil stocks. The calculated disposition of crude oil is the sum of crude oil input to refineries, crude oil exports, crude oil burned as fuel, and crude oil losses.</p>
+                                             <p><strong><a name="unfin_oils"></a>Unfinished oils:</strong>&nbsp;&nbsp;All oils requiring further processing, except those requiring only mechanical blending. Unfinished oils are produced by partial refining of crude oil and include naphthas and lighter oils, kerosene and light gas oils, heavy gas oils, and  <a href="index.php?id=R#residuum">residuum</a>.</p>
+                                             <p><strong><a name="unfrac_streams"></a>Unfractionated streams:</strong>&nbsp;&nbsp;Mixtures of unsegregated natural gas liquid components, excluding those in plant condensate. This product is extracted from natural gas.</p>
+                                             <p><strong><a name="unit_price"></a>Unit price:</strong>&nbsp;&nbsp;Total revenue derived from the sale of product during the reference month divided by the total volume sold; also known as the weighted average price. Total revenue should exclude all taxes but include transportation costs that were paid as part of the purchase price.</p>
+                                             <p><strong><a name="US"></a>United States:</strong>&nbsp;&nbsp;The 50 States and the District of Columbia. <I>Note</I>: The United States has varying degrees of jurisdiction over a number of territories and other political entities outside the 50 States and the District of Columbia, including Puerto Rico, the U.S. Virgin Islands, Guam, American Samoa, Johnston Atoll, Midway Islands, Wake Island, and the Northern Mariana Islands. EIA data programs may include data from some or all of these areas in U.S. totals. For these programs, data products will contain notes explaining the extent of geographic coverage included under the term "United States."</p>
+                                             <p><strong><a name="vac_dis"></a>Vacuum distillation:</strong>&nbsp;&nbsp;Distillation under reduced pressure (less the atmospheric) which lowers the boiling temperature of the liquid being distilled. This technique with its relatively low temperatures prevents cracking or decomposition of the charge stock.</p>
+                                             <p><strong><a name="visbreaking"></a>Visbreaking:</strong>&nbsp;&nbsp;A thermal cracking process in which heavy atmospheric or vacuum-still bottoms are cracked at moderate temperatures to increase production of distillate products and reduce viscosity of the distillation residues.</p>
+                                             <p><strong><a name="vitrinite"></a>Vitrinite:</strong>&nbsp;&nbsp;A type of woody <a href="index.php?id=K#kerogen">kerogen</a> that is relatively uniform in composition. Because vitrinite changes predictably and consistently when heated, <a href="index.php?id=V#vitrinite_reflect">vitrinite reflectance</a> is a useful measurement of the <a href="index.php?id=T#therm_mat">thermal maturity</a> of <a href="index.php?id=S#source_rock">source rock</a>.</p>
+                                             <p><strong><a name="wax"></a>Wax:</strong>&nbsp;&nbsp;A solid or semi-solid material consisting of a mixture of hydrocarbons obtained or derived from petroleum fractions, or through a Fischer-Tropsch type process, in which the straight- chained paraffin series predominates. This includes all marketable wax, whether crude or refined, with a congealing point (ASTM D 938) between 100 and 200 degrees Fahrenheit and a maximum oil content (ASTM D 3235) of 50 weight percent.</p>
+                                             <p><strong><a name="WTI_cushing"></a>West Texas Intermediate (WTI - Cushing):</strong>&nbsp;&nbsp;A crude stream produced in Texas and southern Oklahoma which serves as a reference or "marker" for pricing a number of other crude streams and which is traded in the domestic spot market at Cushing, Oklahoma.</p>
+                                             <p><strong><a name="work_cap"></a>Working storage capacity:</strong>&nbsp;&nbsp;The difference in volume between the maximum safe fill capacity and the quantity below which pump suction is ineffective (bottoms).</p>
+                                             <p><strong><a name="xylene"></a>Xylene:</strong>&nbsp;&nbsp;Colorless liquid of the aromatic group of hydrocarbons made the catalytic reforming of certain naphthenic petroleum fractions. Used as high-octane motor and aviation gasoline blending agents, solvents, chemical intermediates. Isomers are metaxylene, orthoxylene, paraxylene.</p>
+               			</div>
+			<div class="primarysub-head-foot">
+				<div class="az-list">
+      <a href="index.php?id=A" id="A">A</a>
+      <a href="index.php?id=B" id="B">B</a>
+      <a href="index.php?id=C" id="C">C</a>
+      <a href="index.php?id=D" id="D">D</a>
+      <a href="index.php?id=E" id="E">E</a>
+      <a href="index.php?id=F" id="F">F</a>
+      <a href="index.php?id=G" id="G">G</a>
+      <a href="index.php?id=H" id="H">H</a>
+      <a href="index.php?id=I" id="I">I</a>
+      <a href="index.php?id=J" id="J">J</a>
+      <a href="index.php?id=K" id="K">K</a>
+      <a href="index.php?id=L" id="L">L</a>
+      <a href="index.php?id=M" id="M">M</a>
+      <a href="index.php?id=N" id="N">N</a>
+      <a href="index.php?id=O" id="O">O</a>
+      <a href="index.php?id=P" id="P">P</a>
+      <a href="index.php?id=Q" id="Q">Q</a>
+      <a href="index.php?id=R" id="R">R</a>
+      <a href="index.php?id=S" id="S">S</a>
+      <a href="index.php?id=T" id="T">T</a>
+      <a href="index.php?id=U" id="U">U</a>
+      <a href="index.php?id=V" id="V">V</a>
+      <a href="index.php?id=W" id="W">W</a>
+      <a href="index.php?id=XYZ" id="XYZ">XYZ</a>
+
+</div>			</div>
+			<div class="primary sub-section">
+				<a href="#top" class="top">Top</a>
+			</div>
+		</div>
+	</div>
+	        </div>
+    </div>
+</div>
+<footer class="footer">
+	<div class="footer-inner">
+		<div class="l-row  l-two-col-right address-bar">
+			<div class="l-col">
+				<ul class="above-address-links">
+					<li><a href="/about/">About EIA</a><span class="right-arrow-head"></span></li>
+					<li><a href="/beta/api/">Open Data</a><span class="right-arrow-head"></span></li>
+					<li><a href="/reports/legacy/">Legacy</a><span class="right-arrow-head"></span></li>
+					<li><a href="/about/contact/">Contact Us</a><span class="right-arrow-head"></span></li>
+				</ul>
+			</div>
+			<div class="l-col">
+				<div>U.S. Energy Information Administration</div>
+				<div>1000 Independence Ave., SW</div>
+				<div>Washington, DC 20585</div>
+			</div>
+		</div>
+		<div class="footer-links">
+			<!-- col 1 -->
+			<div>Policies</div>
+			<div><a href="/about/privacy_security_policy.php">Privacy/Security</a></div>
+			<div><a href="/about/copyrights_reuse.php">Copyright &amp; Reuse</a></div>
+			<div><a href="/about/accessibility.php">Accessibility</a></div>
+			<!-- col 2 -->
+			<div><a href="/about/information_quality_guidelines.php">Information Quality</a></div>
+			<div><a href="/about/foia.php">Freedom of Information Act (FOIA)</a></div>
+			<!-- col 3 -->
+			<div>Related Sites</div>
+			<div><a href="https://www.usa.gov/">usa.gov</a></div>
+			<div><a href="https://www.energy.gov/">U.S. Department of Energy</a></div>
+			<!-- col 4 -->
+			<div>Stay Connected</div>
+			<div><a href="http://facebook.com/eiagov/" target="_blank"><span class="ico-footer facebook"></span>Facebook</a></div>
+			<div><a href="http://x.com/eiagov/" target="_blank"><span class="ico-footer twitter"></span>X</a></div>
+			<!-- col 5 -->
+			<div><a href="http://youtube.com/eiagov/" target="_blank"><span class="ico-footer youtube"></span>Youtube</a></div>
+			<div><a href="http://linkedin.com/company/u-s-energy-information-administration" target="_blank"><span class="ico-footer linkedin"></span>LinkedIn</a></div>
+			<!-- col 6 -->
+			<div><a href="/tools/emailupdates/" target="_blank"><span class="ico-footer email"></span>Email Updates</a></div>
+			<div><a href="/tools/rssfeeds/" target="_blank"><span class="ico-footer rss"></span>RSS Feeds</a></div>
+		</div>
+	</div>
+</footer>
+<div class="mega-menu-overlay">
+	<div class="mega-menu">
+		<button type="button" class="close" tabindex="0"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg" class="p-dialog-header-close-icon p-icon" aria-hidden="true">
+				<path d="M8.01186 7.00933L12.27 2.75116C12.341 2.68501 12.398 2.60524 12.4375 2.51661C12.4769 2.42798 12.4982 2.3323 12.4999 2.23529C12.5016 2.13827 12.4838 2.0419 12.4474 1.95194C12.4111 1.86197 12.357 1.78024 12.2884 1.71163C12.2198 1.64302 12.138 1.58893 12.0481 1.55259C11.9581 1.51625 11.8617 1.4984 11.7647 1.50011C11.6677 1.50182 11.572 1.52306 11.4834 1.56255C11.3948 1.60204 11.315 1.65898 11.2488 1.72997L6.99067 5.98814L2.7325 1.72997C2.59553 1.60234 2.41437 1.53286 2.22718 1.53616C2.03999 1.53946 1.8614 1.61529 1.72901 1.74767C1.59663 1.88006 1.5208 2.05865 1.5175 2.24584C1.5142 2.43303 1.58368 2.61419 1.71131 2.75116L5.96948 7.00933L1.71131 11.2675C1.576 11.403 1.5 11.5866 1.5 11.7781C1.5 11.9696 1.576 12.1532 1.71131 12.2887C1.84679 12.424 2.03043 12.5 2.2219 12.5C2.41338 12.5 2.59702 12.424 2.7325 12.2887L6.99067 8.03052L11.2488 12.2887C11.3843 12.424 11.568 12.5 11.7594 12.5C11.9509 12.5 12.1346 12.424 12.27 12.2887C12.4053 12.1532 12.4813 11.9696 12.4813 11.7781C12.4813 11.5866 12.4053 11.403 12.27 11.2675L8.01186 7.00933Z" fill="currentColor"></path>
+			</svg></button>
+		<div class="topic-selectors">
+			<div class="topic-selector topic-selector-1" data-topic="topic-1" data-topic-selector="inactive">Statistics</div>
+			<div class="topic-selector topic-selector-2" data-topic="topic-2" data-topic-selector="inactive">Analysis</div>
+			<div class="topic-selector topic-selector-3" data-topic="topic-3" data-topic-selector="inactive">Tools</div>
+			<div class="topic-selector topic-selector-4" data-topic="topic-4" data-topic-selector="inactive">Education</div>
+			<div class="topic-selector topic-selector-5" data-topic="topic-5" data-topic-selector="inactive">News</div>
+		</div>
+		<div class="topics">
+			<div class="topic topic-1" data-topic-panel="inactive">
+				<div class="column">
+					<div class="petroleum">
+						<span class="ico-menu petroleum-icon"></span>
+						<span>
+							<h3>
+								<a href="/petroleum/" title="Petroleum & Other Liquids">Petroleum &amp; Other Liquids</a>
+							</h3>
+							<p>Crude oil, gasoline, heating oil, diesel, propane, and other liquids including biofuels and natural gas liquids.</p>
+						</span>
+					</div>
+					<div class="natural-gas">
+						<span class="ico-menu natural-gas-icon"></span>
+						<span>
+							<h3>
+								<a href="/naturalgas/" title="Natural Gas">Natural Gas</a>
+							</h3>
+							<p>Exploration and reserves, storage, imports and exports, production, prices, sales.</p>
+						</span>
+					</div>
+
+					<div class="electricity">
+						<span class="ico-menu electricity-icon"></span>
+						<span>
+							<h3>
+								<a href="/electricity/" title="Electricity">Electricity</a>
+							</h3>
+							<p>Sales, revenue and prices, power plants, fuel use, stocks, generation, trade, demand &amp; emissions.</p>
+						</span>
+					</div>
+					<div class="coal">
+						<span class="ico-menu coal-icon"></span>
+						<span>
+							<h3>
+								<a href="/coal/" title="Coal">Coal</a>
+							</h3>
+							<p>Reserves, production, prices, employment and productivity, distribution, stocks, imports and exports.</p>
+						</span>
+					</div>
+					<div class="nuclear">
+						<span class="ico-menu nuclear-icon"></span>
+						<span>
+							<h3>
+								<a href="/nuclear/" title="Nuclear & Uranium">Nuclear &amp; Uranium</a>
+							</h3>
+							<p>Uranium fuel, nuclear reactors, generation, spent fuel.</p>
+						</span>
+					</div>
+
+					<div class="renewable">
+						<span class="ico-menu renewable-icon"></span>
+						<span>
+							<h3>
+								<a href="/renewable/" title="Renewable & Alternative Fuels">Renewable &amp; Alternative Fuels</a>
+							</h3>
+							<p>Includes hydropower, solar, wind, geothermal, biomass and ethanol.</p>
+						</span>
+					</div>
+
+					<div class="survey-forms">
+						<span class="ico-menu survey-forms-icon"></span>
+						<span>
+							<h3>
+								<a href="/survey/" title="EIA Survey Forms">EIA Survey Forms</a>
+							</h3>
+							<p>Forms EIA uses to collect energy data including descriptions, links to survey instructions, and additional information.</p>
+													</span>
+					</div>
+
+				</div>
+				<div class="column">
+
+					<div class="total-energy">
+						<span class="ico-menu total-energy-icon"></span>
+						<span>
+							<h3>
+								<a href="/totalenergy/" title="Total Energy">Total Energy</a>
+							</h3>
+							<p>Comprehensive data summaries, comparisons, analysis, and projections integrated across all energy sources.</p>
+							<ul>
+								<li>
+									<a href="/totalenergy/data/monthly/" title="Monthly Energy Review">Monthly Energy Review</a>
+								</li>
+								<!--li>
+										<a href="/totalenergy/data/annual/" title="Annual Energy Review">Annual Energy Review</a>
+									</li-->
+							</ul>
+						</span>
+					</div>
+
+					<div class="consumption">
+						<span class="ico-menu consumption-icon"></span>
+						<span>
+							<h3>
+								<a href="/consumption/" title="Consumption & Efficiency">Consumption &amp; Efficiency</a>
+							</h3>
+							<p>Energy use in homes, commercial buildings, manufacturing, and transportation.</p>
+							<ul>
+								<li>
+									<a href="/consumption/residential/" title="Residential Energy Consumption Survey (RECS)">Residential Energy Consumption Survey (RECS)</a>
+								</li>
+								<li>
+									<a href="/consumption/commercial/" title="Commercial Buildings Energy Consumption Survey (CBECS)">Commercial Buildings Energy Consumption Survey (CBECS)</a>
+								</li>
+								<li>
+									<a href="/consumption/manufacturing/" title="Manufacturing Energy Consumption Survey (MECS)">Manufacturing Energy Consumption Survey (MECS)</a>
+								</li>
+							</ul>
+						</span>
+					</div>
+
+					<div class="states">
+						<span class="ico-menu states-icon"></span>
+						<span>
+							<h3>
+								<a href="/states/" title="U.S. States">U.S. States</a>
+							</h3>
+							<p>State energy information, including overviews, rankings, data, and analyses.</p>
+							<!--ul>
+									<li>
+										<a href="/state/seds/" title="State Energy Data System (SEDS)">State Energy Data System (SEDS)</a>
+									</li>
+								</ul-->
+						</span>
+					</div>
+					<div class="international">
+						<span class="ico-menu international-icon"></span>
+						<span>
+							<h3>
+								<a href="/international/" title="International">International</a>
+							</h3>
+							<p>International energy information, including overviews, rankings, data, and analyses.</p>
+							<!--ul>
+									<li>
+										<a href="/international/data/browser/" title="International Energy Statistics">International Energy Statistics</a>
+									</li>
+								</ul-->
+						</span>
+					</div>
+
+					<div class="environment">
+						<span class="ico-menu environment-icon"></span>
+						<span>
+							<h3>
+								<a href="/environment/" title="Environment">Environment</a>
+							</h3>
+							<p>Greenhouse gas data, voluntary reporting, electric power plant emissions.</p>
+							<ul>
+								<li><a href="/environment/emissions/carbon/" title="U.S. Energy-Related Carbon Dioxide Emissions">U.S. Energy-Related Carbon Dioxide Emissions</a></li>
+								<!-- li><a href="/environment/emissions/state/analysis/" title="Energy-Related Carbon Dioxide Emissions at the State Level, 2005-2016">Energy-Related Carbon Dioxide Emissions at the State Level, 2005-2016</a></li -->
+								<li><a href="/environment/emissions/state/" title="Energy-Related Carbon Dioxide Emissions at the State Level">Energy-Related Carbon Dioxide Emissions at the State Level</a></li>
+							</ul>
+						</span>
+					</div>
+				</div>
+			</div>
+
+			<div class="topic topic-2" data-topic-panel="inactive">
+				<div class="column">
+					<div>
+						<span class="ico-menu analysis-projections-icon"></span>
+						<span>
+							<h3>
+								<a href="/analysis/" title="Analysis">Analysis and Projections</a>
+							</h3>
+							<p>Monthly and yearly energy forecasts, analysis of energy topics, financial analysis, congressional reports.</p>
+							<ul>
+								<li>
+									<a href="/outlooks/steo/" title="Short-Term Energy Outlook">Short-Term Energy Outlook</a>
+								</li>
+								<li>
+									<a href="/outlooks/aeo/" title="Annual Energy Outlook">Annual Energy Outlook</a>
+								</li>
+							</ul>
+						</span>
+					</div>
+
+					<div>
+						<span class="ico-menu markets-finance-icon"></span>
+						<span>
+							<h3>
+								<!--Special Reports-->
+								<a href="/reports/#T138" title="Special Reports">Special Reports</a>
+							</h3>
+							<p>Special market analysis and/or data requests.</p>
+							<ul>
+								<li>
+									<a href="/analysis/requests/residential/utility/" title="Residential Utility Disconnections Report">EIA-112 Residential Utility Disconnections</a>
+								</li>
+								<li>
+									<a href="/international/analysis/special-topics/SHIP_Act" title="SHIP Act">SHIP Act</a>
+								</li>
+								<li>
+									<a href="/finance/markets/crudeoil/" title="Energy & Financial Markets: What Drives Crude Oil Prices?">Energy &amp; Financial Markets: What Drives Crude Oil Prices?</a>
+								</li>
+							</ul>
+						</span>
+					</div>
+				</div>
+
+				<div class="column">
+					<div class="international">
+						<span class="ico-menu international-icon"></span>
+						<span>
+							<h3>
+								<a href="/international/" title="International">International</a>
+							</h3>
+							<p>International energy analyses.</p>
+							<ul>
+								<li>
+									<a href="/international/analysis/world" title="Regional Analysis Briefs">Regional Analysis Briefs</a>
+								</li>
+								<li>
+									<a href="/international/analysis/world" title="Country Analysis Briefs">Country Analysis Briefs</a>
+								</li>
+								<li>
+									<a href="/international/analysis/special-topics/World_Oil_Transit_Chokepoints" title="World Oil Transit Chokepoints">World Oil Transit Chokepoints</a>
+								</li>
+								<li>
+									<a href="/international/analysis/special-topics/OPEC_Revenues_Fact_Sheet" title="OPEC Revenue">OPEC Revenue</a>
+								</li>
+
+								<li>
+									<a href="/outlooks/steo/report/energysecurity/article.php" title="Global Energy Security data">Global Energy Security Data</a>
+								</li>
+
+							</ul>
+						</span>
+					</div>
+				</div>
+			</div>
+			<div class="topic topic-3" data-topic-panel="inactive">
+				<div class="column">
+					<!--div class="eia-glossary">
+									<span class="ico-menu eia-glossary-icon"></span>
+									<span>
+										<h3>
+											<a href="/tools/glossary/" title="Glossary">Glossary</a>
+										</h3>
+										<div class="form-wrapper">
+    <form action="/tools/glossary/index.php" method="post" name="frmGlossary">
+        <input class="fancy-search-box" name="glossary" placeholder="Search the glossary" onfocus="this.placeholder=''" onblur="this.placeholder='Search the glossary'"
+            type="text" />
+        <button class="search-submit"></button>
+    </form>
+</div>								</div-->
+					<div class="data-tools-model">
+						<span class="ico-menu data-tools-model-icon"></span>
+						<span>
+							<h3>
+								<a href="/tools/" title="Data Tools, Apps, & Maps">Data Tools, Apps, &amp; Maps</a>
+							</h3>
+							<p>Tools to customize searches, view specific data sets, study detailed documentation, and access time-series data.</p>
+						</span>
+					</div>
+					<div class="open-data">
+						<span class="ico-menu open-data-icon"></span>
+						<span>
+							<h3>
+								<a href="/opendata/" title="Open Data">Open Data</a>
+							</h3>
+							<p>EIA's free and open data available as API, Excel add-in, bulk files, and widgets</p>
+						</span>
+					</div>
+					<div class="beta">
+						<span class="ico-menu beta-icon"></span>
+						<span>
+							<h3>
+								<a href="/beta" title="EIA Beta">EIA Beta</a>
+							</h3>
+							<p>Come test out some of the products still in development and let us know what you think!</p>
+						</span>
+					</div>
+					<div class="open-source-code">
+						<span class="ico-menu open-source-code-icon"></span>
+						<span>
+							<h3>
+								<a href="/tools/open-source-code/" title="Open Source Code">Open Source Code</a>
+							</h3>
+							<p>EIA's open source code, available on GitHub.</p>
+						</span>
+					</div>
+				</div>
+				<div class="column">
+					<div class="reports">
+						<span class="ico-menu reports-icon"></span>
+						<span>
+							<h3>
+								<a href="/reports/" title="All Reports & Products">All Reports &amp; Products</a>
+							</h3>
+							<div id="header-tag-search" class="reports-publication-search form-wrapper">
+	<form id="header-bookshelf-search-form">
+		<input type="text" class="fancy-search-box" value="" tabindex="-1" placeholder="Enter tags. Tags should be separated with the + character" onfocus="this.placeholder=''" onblur="this.placeholder='Enter tags. Tags should be separated with the + character'" />
+		<button class="search-submit" id="goBtn"></button>
+		<div id="header-tags-search" class="tags-search">
+			<ul class="bookshelftags"></ul>
+		</div>
+	</form>
+</div>
+
+
+
+
+
+						</span>
+					</div>
+					<!--div class="survey-forms">
+									<span class="ico-menu survey-forms-icon"></span>
+									<span>
+										<h3>
+											<a href="/survey/" title="EIA Survey Forms">EIA Survey Forms</a>
+										</h3>
+										<p>Forms EIA uses to collect energy data including descriptions, links to survey instructions, and additional information.</p>
+																			</span>
+								</div-->
+					<div class="email-complex">
+						<span class="ico-menu email-complex-icon"></span>
+						<span>
+							<h3>
+								<a href="/tools/emailupdates/" title="Email Updates">Email Updates</a>
+							</h3>
+							<p>Sign up for email subscriptions to receive messages about specific EIA products</p>
+						</span>
+					</div>
+					<div class="rss-complex">
+						<span class="ico-menu rss-complex-icon"></span>
+						<span>
+							<h3>
+								<a href="/tools/rssfeeds/" title="RSS Feeds">RSS Feeds</a>
+							</h3>
+							<p>Subscribe to feeds for updates on EIA products including Today in Energy and What's New.</p>
+						</span>
+					</div>
+					<div class="follow-us">
+						<span class="ico-menu follow-us-icon"></span>
+						<span>
+							<h3>Follow us. . .</h3>
+							<p>
+								<a href="http://facebook.com/eiagov/" title="facebook" target="_blank">
+									<span class="ico-menu facebook"></span>
+								</a>
+								<a href="http://x.com/eiagov/" title="twitter" target="_blank">
+									<span class="ico-menu twitter"></span>
+								</a>
+								<a href="http://youtube.com/eiagov/" title="youtube" target="_blank">
+									<span class="ico-menu youtube"></span>
+								</a>
+								<!--a href="https://www.flickr.com/photos/eiagov/" title="flickr">
+                                            <span class="ico-menu flickr"></span>
+                                        </a-->
+								<a href="https://www.linkedin.com/company/u-s-energy-information-administration" title="linkedin">
+									<span class="ico-menu linkedin"></span>
+								</a>
+							</p>
+						</span>
+
+					</div>
+				</div>
+				<div class="a-z-bottom" style="--d: 280ms;">
+	<div class="nav-menu a-z-index">
+		<span class="ico-menu a-z-index-icon"></span>
+		<span>
+			<h3>
+				<a href="/tools/a-z/" title="A-Z Index">A-Z Index</a>
+			</h3>
+			<div class="a-z-list">
+				<a href="/tools/a-z/index.php?id=a" title="A">A</a> |
+				<a href="/tools/a-z/index.php?id=b" title="B">B</a> |
+				<a href="/tools/a-z/index.php?id=c" title="C">C</a> |
+				<a href="/tools/a-z/index.php?id=d" title="D">D</a> |
+				<a href="/tools/a-z/index.php?id=e" title="E">E</a> |
+				<a href="/tools/a-z/index.php?id=f" title="F">F</a> |
+				<a href="/tools/a-z/index.php?id=g" title="G">G</a> |
+				<a href="/tools/a-z/index.php?id=h" title="H">H</a> |
+				<a href="/tools/a-z/index.php?id=i" title="I">I</a> |
+				<a href="/tools/a-z/index.php?id=j" title="J">J</a> |
+				<a href="/tools/a-z/index.php?id=k" title="K">K</a> |
+				<a href="/tools/a-z/index.php?id=l" title="L">L</a> |
+				<a href="/tools/a-z/index.php?id=m" title="M">M</a> |
+				<a href="/tools/a-z/index.php?id=n" title="N">N</a> |
+				<a href="/tools/a-z/index.php?id=o" title="O">O</a> |
+				<a href="/tools/a-z/index.php?id=p" title="P">P</a> |
+				<a href="/tools/a-z/index.php?id=q" title="Q">Q</a> |
+				<a href="/tools/a-z/index.php?id=r" title="R">R</a> |
+				<a href="/tools/a-z/index.php?id=s" title="S">S</a> |
+				<a href="/tools/a-z/index.php?id=t" title="T">T</a> |
+				<a href="/tools/a-z/index.php?id=u" title="U">U</a> |
+				<a href="/tools/a-z/index.php?id=v" title="V">V</a> |
+				<a href="/tools/a-z/index.php?id=w" title="W">W</a> |
+				<a href="/tools/a-z/index.php?id=xyz" title="XYZ">XYZ</a>
+			</div>
+		</span> 
+	</div>
+</div>			</div>
+			<div class="topic topic-4" data-topic-panel="inactive">
+				<div class="column">
+					<!--div class="today-in-energy">
+									<span class="ico-menu today-in-energy-icon"></span>
+									<span>
+										<h3>
+											<a href="/todayinenergy/" title="Today in Energy">Today in Energy</a>
+										</h3>
+										<p>Short, timely articles with graphics on energy, facts, issues, and trends.</p>
+									</span>
+								</div-->
+					<div>
+						<span class="ico-menu energy-explained-icon"></span>
+						<span style="width: 100%;">
+							<h3>
+								<a href="/energyexplained/" title="Energy Explained">Energy Explained</a>
+							</h3>
+							<div class="temporary-class">
+								<ul class="energy-explained-list left">
+									<li>
+										<a href="/energyexplained/what-is-energy/" title="What is Energy?">What is Energy?</a>
+									</li>
+									<li>
+										<a href="/energyexplained/units-and-calculators/" title="Units & Calculators">Units &amp; Calculators</a>
+									</li>
+									<li>
+										<a href="/energyexplained/us-energy-facts/" title="U.S. Energy Facts">U.S. Energy Facts</a>
+									</li>
+									<li>
+										<a href="/energyexplained/use-of-energy/" title="Use of Energy">Use of Energy</a>
+									</li>
+									<li>
+										<a href="/energyexplained/energy-and-the-environment/" title="Energy & Environment">Energy &amp; Environment</a>
+									</li>
+									<li>
+										<a href="/energyexplained/oil-and-petroleum-products/" title="Petroleum">Petroleum</a>
+									</li>
+									<li>
+										<a href="/energyexplained/hydrocarbon-gas-liquids/" title="Hydrocarbon Gas Liquids">Hydrocarbon Gas Liquids</a>
+									</li>
+									<li>
+										<a href="/energyexplained/natural-gas/" title="Natural Gas">Natural Gas</a>
+									</li>
+								</ul>
+								<ul class="energy-explained-list right">
+									<li>
+										<a href="/energyexplained/coal/" title="Coal">Coal</a>
+									</li>
+									<li>
+										<a href="/energyexplained/nuclear/" title="Nuclear">Nuclear</a>
+									</li>
+									<li>
+										<a href="/energyexplained/electricity/" title="Electricity">Electricity</a>
+									</li>
+									<li>
+										<a href="/energyexplained/hydrogen/" title="Hydrogen">Hydrogen</a>
+									</li>
+									<li>
+										<a href="/energyexplained/hydropower/" title="Hydropower">Hydropower</a>
+									</li>
+									<li>
+										<a href="/energyexplained/biofuels/" title="Biofuels">Biofuels</a>
+									</li>
+									<li>
+										<a href="/energyexplained/biomass/" title="Biomass">Biomass</a>
+									</li>
+									<li>
+										<a href="/energyexplained/wind/" title="Wind">Wind</a>
+									</li>
+									<li>
+										<a href="/energyexplained/geothermal/" title="Geothermal">Geothermal</a>
+									</li>
+									<li>
+										<a href="/energyexplained/solar/" title="Solar">Solar</a>
+									</li>
+								</ul>
+							</div>
+						</span>
+					</div>
+					<div class="teachers">
+						<span class="ico-menu teachers-icon"></span>
+						<span>
+							<h3>
+								<a href="/kids/energy.php?page=6" title="For Teachers">For Teachers</a>
+							</h3>
+							<p>Lesson plans, science fair experiments, field trips, teacher guide, and career corner.</p>
+						</span>
+					</div>
+				</div>
+				<div class="column">
+					<div class="eia-glossary">
+						<span class="ico-menu eia-glossary-icon"></span>
+						<span>
+							<h3>
+								<a href="/tools/glossary/" title="Glossary">Glossary</a>
+							</h3>
+							<div class="form-wrapper">
+    <form action="/tools/glossary/index.php" method="post" name="frmGlossary">
+        <input class="fancy-search-box" name="glossary" placeholder="Search the glossary" onfocus="this.placeholder=''" onblur="this.placeholder='Search the glossary'"
+            type="text" />
+        <button class="search-submit"></button>
+    </form>
+</div>						</span>
+					</div>
+					<div>
+						<span class="ico-menu faq-icon"></span>
+						<span style="width: 100%">
+							<h3>
+								<a href="/tools/faqs/" title="FAQs">FAQs</a>
+							</h3>
+							<div class="temporary-class">
+								<ul class="faq-list left">
+									<li>
+										<a href="/tools/faqs/#coal" title="Coal">Coal</a>
+									</li>
+									<li>
+										<a href="/tools/faqs/#conversion equivalents" title="Conversion & Equivalents">Conversion &amp; Equivalents</a>
+									</li>
+									<li>
+										<a href="/tools/faqs/index.php#oil/petroleum" title="Oil/Petroleum">Oil/Petroleum</a>
+									</li>
+									<li>
+										<a href="/tools/faqs/#diesel" title="Diesel">Diesel</a>
+									</li>
+									<li>
+										<a href="/tools/faqs/#electricity" title="Electricity">Electricity</a>
+									</li>
+									<li>
+										<a href="/tools/faqs/#environment" title="Environment">Environment</a>
+									</li>
+								</ul>
+								<ul class="faq-list right">
+									<li>
+										<a href="/tools/faqs/index.php#gasoline" title="Gasoline">Gasoline</a>
+									</li>
+									<li>
+										<a href="/tools/faqs/index.php#generalenergy" title="General Energy">General Energy</a>
+									</li>
+									<li>
+										<a href="/tools/faqs/index.php#naturalgas" title="Natural Gas">Natural Gas</a>
+									</li>
+									<li>
+										<a href="/tools/faqs/index.php#nuclear" title="Nuclear">Nuclear</a>
+									</li>
+									<li>
+										<a href="/tools/faqs/index.php#prices" title="Prices">Prices</a>
+									</li>
+									<li>
+										<a href="/tools/faqs/index.php#renewables" title="Renewables">Renewables</a>
+									</li>
+								</ul>
+							</div>
+						</span>
+					</div>
+					<div class="energy-kids">
+						<a href="/kids/" class="energy-kids" title="energy kids">
+							<svg id="nav-kids" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 431.38 105.45">
+								<polygon points="410.24 96.12 9.24 96.12 27.24 80.12 428.24 80.12 410.24 96.12" fill="#e4f6ff" />
+								<image width="373" height="332" transform="translate(176.25 11.28) scale(0.24)" xlink:href="/global/images/energy-kids/energy-ant.png" />
+								<path d="M46.38,74.79H35.65a0.59,0.59,0,0,0-.71.62,3.67,3.67,0,0,0,1.61,2.79A5.37,5.37,0,0,0,40,79.51a8.12,8.12,0,0,0,2.43-.42,7.89,7.89,0,0,0,2.2-1,2.41,2.41,0,0,1,1.23-.55,1.55,1.55,0,0,1,1.16.73,2.42,2.42,0,0,1,.57,1.51q0,1.64-2.05,3.17a13.59,13.59,0,0,1-8.37,2.71,11.89,11.89,0,0,1-8-2.78,11.4,11.4,0,0,1-2.6-3.31,11.57,11.57,0,0,1-1.35-5.43,11.08,11.08,0,0,1,2.33-6.89,12.23,12.23,0,0,1,5.11-3.95,12.84,12.84,0,0,1,5-1,11.31,11.31,0,0,1,7.37,2.46,9.85,9.85,0,0,1,2.46,2.92,7.64,7.64,0,0,1,1.07,3.74A4.38,4.38,0,0,1,48,73.84,1.84,1.84,0,0,1,46.38,74.79ZM36.25,70.52h2.3A1.24,1.24,0,0,0,40,69.18a2.86,2.86,0,0,0-.71-2,2.38,2.38,0,0,0-1.85-.78,2.35,2.35,0,0,0-2,1,3.18,3.18,0,0,0-.68,1.89,1.19,1.19,0,0,0,.33,1A1.84,1.84,0,0,0,36.25,70.52Z" class="hello" fill="@{fill-color}" />
+								<path d="M77.72,70.71l0.32,8a3.25,3.25,0,0,0,.29,1.35,11.51,11.51,0,0,0,1.4,1.67,1.44,1.44,0,0,1,.34,1,2.18,2.18,0,0,1-1.8,2.1,23.53,23.53,0,0,1-6.43.59,12.66,12.66,0,0,1-4.45-.55A1.92,1.92,0,0,1,66,83.07a1.3,1.3,0,0,1,.14-0.67,11.94,11.94,0,0,1,.91-1.06q0.91-1,.91-6.39a11.21,11.21,0,0,0-.73-4.65A2.66,2.66,0,0,0,63,70.07a7.73,7.73,0,0,0-.57,3.56v4.52A6.68,6.68,0,0,0,62.59,80a11.28,11.28,0,0,0,1.13,1.94,1.76,1.76,0,0,1,.25.94q0,1.35-1.87,2a19.52,19.52,0,0,1-5.84.64q-6.34,0-6.34-2.62a1.48,1.48,0,0,1,.2-0.83A4.15,4.15,0,0,1,51,81.22a1.89,1.89,0,0,0,.75-1,17.71,17.71,0,0,0,.3-2.75q0.16-2.6.16-5.45A5.59,5.59,0,0,0,52,70a3.76,3.76,0,0,0-1.38-1.2,1.71,1.71,0,0,1-.18-3,15,15,0,0,1,3.28-1.47q2.19-.78,4.22-1.31a13.33,13.33,0,0,1,2.78-.54,1.52,1.52,0,0,1,1.15.5,1.69,1.69,0,0,1,.47,1.19s0,0.24,0,.57a2.6,2.6,0,0,0,0,.32,0.9,0.9,0,0,0,.91,1.09,1.63,1.63,0,0,0,1.16-.87,6.51,6.51,0,0,1,5.7-2.83A8.1,8.1,0,0,1,75,63.93a5.79,5.79,0,0,1,2,2.52A14.08,14.08,0,0,1,77.72,70.71Z" class="hello" fill="@{fill-color}" />
+								<path d="M100.89,74.79H90.17a0.59,0.59,0,0,0-.71.62,3.66,3.66,0,0,0,1.61,2.79,5.37,5.37,0,0,0,3.46,1.31,8.11,8.11,0,0,0,2.43-.42,7.9,7.9,0,0,0,2.2-1,2.41,2.41,0,0,1,1.23-.55,1.55,1.55,0,0,1,1.16.73,2.42,2.42,0,0,1,.57,1.51q0,1.64-2.05,3.17a13.59,13.59,0,0,1-8.37,2.71,11.89,11.89,0,0,1-8-2.78,11.4,11.4,0,0,1-2.6-3.31,11.57,11.57,0,0,1-1.35-5.43A11.09,11.09,0,0,1,82,67.22a12.23,12.23,0,0,1,5.11-3.95,12.84,12.84,0,0,1,5-1,11.31,11.31,0,0,1,7.37,2.46A9.86,9.86,0,0,1,102,67.67a7.64,7.64,0,0,1,1.07,3.74,4.38,4.38,0,0,1-.62,2.43A1.84,1.84,0,0,1,100.89,74.79ZM90.76,70.52h2.3a1.24,1.24,0,0,0,1.46-1.35,2.86,2.86,0,0,0-.71-2A2.38,2.38,0,0,0,92,66.4a2.35,2.35,0,0,0-2,1,3.18,3.18,0,0,0-.68,1.89,1.19,1.19,0,0,0,.33,1A1.84,1.84,0,0,0,90.76,70.52Z" class="hello" fill="@{fill-color}" />
+								<path d="M114.3,62.43a2,2,0,0,1,1.47.34,6.11,6.11,0,0,1,.47,2.19q0.11,1,.71,1a1.12,1.12,0,0,0,.87-0.66,5.48,5.48,0,0,1,4.77-2.85A4.56,4.56,0,0,1,126,63.8a5.13,5.13,0,0,1,1,1.7,5.07,5.07,0,0,1-.09,4.2,5.52,5.52,0,0,1-1.3,1.86,5,5,0,0,1-3.58,1.39,4.19,4.19,0,0,1-2-.41A9.85,9.85,0,0,1,118,70.87a1.33,1.33,0,0,0-.89-0.48,0.83,0.83,0,0,0-.83.72,14.54,14.54,0,0,0-.19,3,28.58,28.58,0,0,0,.25,4.7,1.86,1.86,0,0,0,.44.95,3.4,3.4,0,0,0,1.22.54q2.05,0.62,2.05,2.14a2.29,2.29,0,0,1-.66,1.63,3.26,3.26,0,0,1-1.76.93,33.88,33.88,0,0,1-6.43.46,20.29,20.29,0,0,1-6.14-.71,2.31,2.31,0,0,1-1.87-2.21,2.61,2.61,0,0,1,1.37-2.12,3.44,3.44,0,0,0,.91-0.79,2.23,2.23,0,0,0,.34-1,52.81,52.81,0,0,0,.36-7.69,3.45,3.45,0,0,0-.23-1.47,1.65,1.65,0,0,0-.91-0.72,2.07,2.07,0,0,1-1.62-1.85,2.28,2.28,0,0,1,1.12-1.88,13.63,13.63,0,0,1,3.74-1.56A22.22,22.22,0,0,1,114.3,62.43Z" class="hello" fill="@{fill-color}" />
+								<path d="M151.94,61.06a1.22,1.22,0,0,1,1,.65,2.67,2.67,0,0,1,.43,1.52,4.93,4.93,0,0,1-.58,2.12,5.87,5.87,0,0,1-1.4,1.89,1.23,1.23,0,0,0-.52.73s0,0.23,0,.55a6.17,6.17,0,0,1,.07.87,6.24,6.24,0,0,1-1.82,4.56,11.09,11.09,0,0,1-4.23,2.55,17,17,0,0,1-5.69.91,11.94,11.94,0,0,1-1.48-.09,8.58,8.58,0,0,0-.91-0.07,1.07,1.07,0,0,0-1.21,1.21,1.36,1.36,0,0,0,.79,1.22,4.35,4.35,0,0,0,2.13.44,21,21,0,0,0,2.69-.25,44.23,44.23,0,0,1,5.52-.52,8.15,8.15,0,0,1,4.17.89,5,5,0,0,1,1.88,1.92,5.29,5.29,0,0,1,.7,2.65,7.2,7.2,0,0,1-1.69,4.47,11.75,11.75,0,0,1-5.91,3.79,23.67,23.67,0,0,1-7.07,1,18.65,18.65,0,0,1-8.21-1.55,6.32,6.32,0,0,1-2.33-1.92,4.12,4.12,0,0,1-.87-2.46,2.94,2.94,0,0,1,.49-1.64,2.75,2.75,0,0,1,1.24-1.07,0.86,0.86,0,0,0,.68-0.59,1.32,1.32,0,0,0-.57-0.73,4.24,4.24,0,0,1-1.82-3.17,3.77,3.77,0,0,1,.88-2.26,6,6,0,0,1,2.18-1.8,0.78,0.78,0,0,0,.55-0.55,1.78,1.78,0,0,0-.68-1A6.69,6.69,0,0,1,128,70.25a5.6,5.6,0,0,1,.83-2.92A7.4,7.4,0,0,1,131.18,65a14.59,14.59,0,0,1,8.14-2.4,19.62,19.62,0,0,1,4,.46,17.78,17.78,0,0,0,2.85.41,7.93,7.93,0,0,0,4.95-2A1.65,1.65,0,0,1,151.94,61.06ZM134.58,86.54a0.55,0.55,0,0,0-.57.66,2.47,2.47,0,0,0,1.46,2.18,7.59,7.59,0,0,0,3.79.83,8.42,8.42,0,0,0,3.5-.59A1.84,1.84,0,0,0,144,88a1.22,1.22,0,0,0-.48-1,1.78,1.78,0,0,0-1.19-.4,8.56,8.56,0,0,0-1,.09,18.07,18.07,0,0,1-2.85.21,21.14,21.14,0,0,1-2.24-.11,9.9,9.9,0,0,1-1.3-.18A1.92,1.92,0,0,0,134.58,86.54Zm5-20.76a2.24,2.24,0,0,0-1.84.87A3.57,3.57,0,0,0,137,69a8.77,8.77,0,0,0,.75,3.95,2.25,2.25,0,0,0,2,1.48,2.28,2.28,0,0,0,1.92-.93,4,4,0,0,0,.71-2.47,8,8,0,0,0-.74-3.8A2.39,2.39,0,0,0,139.55,65.78Z" class="hello" fill="@{fill-color}" />
+								<path d="M176.32,73.51l-3,8.28a32,32,0,0,1-2.25,5,14.76,14.76,0,0,1-2.57,3.32A10,10,0,0,1,161.36,93a8.17,8.17,0,0,1-5.47-1.78,4.37,4.37,0,0,1-1.62-3.49,4.14,4.14,0,0,1,1.13-3,3.66,3.66,0,0,1,2.77-1.2,3.42,3.42,0,0,1,2.65,1.09,3.08,3.08,0,0,1,.64.89,14.93,14.93,0,0,1,.48,1.71,1.13,1.13,0,0,0,1.14,1,1.45,1.45,0,0,0,1.19-.62,2.41,2.41,0,0,0,.48-1.53,10.09,10.09,0,0,0-1.19-3.58L158,70.82a10.66,10.66,0,0,0-1.3-2.28,6.69,6.69,0,0,0-1.92-1.12A1.67,1.67,0,0,1,154,66.7a2,2,0,0,1-.33-1q0-2,4-2.76a35.27,35.27,0,0,1,6.14-.48,11.59,11.59,0,0,1,3.81.5,2.35,2.35,0,0,1,1.87,2.26,2.53,2.53,0,0,1-.52,1.35,2.38,2.38,0,0,0-.5,1.3,3,3,0,0,0,.24,1.14,22,22,0,0,0,1,2q0.87,1.6,1.53,1.6t1.46-1.4a5.71,5.71,0,0,0,.75-2.7,2.53,2.53,0,0,0-.57-1.71A3,3,0,0,1,172.1,65a2.13,2.13,0,0,1,1.55-1.86,10.32,10.32,0,0,1,4.15-.69q4.84,0,4.84,2.33a1.89,1.89,0,0,1-.49,1.36,4.71,4.71,0,0,1-1.79,1,3.51,3.51,0,0,0-1.73,1.37A26.91,26.91,0,0,0,176.32,73.51Z" class="hello" fill="@{fill-color}" />
+								<path d="M296.3,54.3l-3.09,3a4.41,4.41,0,0,0-1.71,2.95,3,3,0,0,0,.39,1.44,12.36,12.36,0,0,0,1.46,2l10.81,12.51a20.77,20.77,0,0,0,2,2.12,7.41,7.41,0,0,0,1.65.94A5.66,5.66,0,0,1,310,80.68a3.27,3.27,0,0,1,.65,2.11q0,3.06-4.36,3.06h-11a2.88,2.88,0,0,1-1.78-.49,13.49,13.49,0,0,1-2.07-2.43,83.32,83.32,0,0,0-6-7.11,29.49,29.49,0,0,0-2.27-2.27,2,2,0,0,0-1.2-.53q-1.68,0-1.68,3.15,0,2.57,1.1,3.55l0.92,0.64A3,3,0,0,1,284,82.88q0,1.91-2.54,2.73a30.93,30.93,0,0,1-8.55.82,34.25,34.25,0,0,1-7.8-.64,3.32,3.32,0,0,1-1.69-1.05,2.59,2.59,0,0,1-.65-1.72,3.13,3.13,0,0,1,1.73-2.63,3.27,3.27,0,0,0,1.11-1.14,8.16,8.16,0,0,0,.62-2.09,63.23,63.23,0,0,0,.58-10.05,74.21,74.21,0,0,0-.61-11.47,5.4,5.4,0,0,0-.64-2,4.18,4.18,0,0,0-1.42-1.18,2.84,2.84,0,0,1-1.62-2.57,2.74,2.74,0,0,1,1-2.23,7.33,7.33,0,0,1,3.24-1.27,39.5,39.5,0,0,1,7.4-.58,19.52,19.52,0,0,1,6.73.87,2.9,2.9,0,0,1,2,2.89,2.52,2.52,0,0,1-.3,1.34A8.07,8.07,0,0,1,281,52.39a4.12,4.12,0,0,0-.85,1.94,12.11,12.11,0,0,0-.39,3q0,2.43,1.1,2.43a1.88,1.88,0,0,0,1.28-.58,36.56,36.56,0,0,0,2.5-2.89q2.17-2.69,2.17-3.67a3.85,3.85,0,0,0-.55-1.56,2.91,2.91,0,0,1-.38-1.33,3.1,3.1,0,0,1,2.31-3q2.31-.88,7.89-0.88a27.41,27.41,0,0,1,6.59.58q2.63,0.72,2.63,3.06a3,3,0,0,1-.55,1.72,2.46,2.46,0,0,1-1.36,1,11.94,11.94,0,0,1-2.8.23,6.36,6.36,0,0,0-2.3.36A7.67,7.67,0,0,0,296.3,54.3Z" class="hello" fill="@{fill-color}" />
+								<path d="M324.54,45.8a32.06,32.06,0,0,1,6.21.58q3.93,0.78,3.93,3.32a1.78,1.78,0,0,1-.39,1.26,8.45,8.45,0,0,1-2,1.23,3.76,3.76,0,0,0-1.75,2.92,58.41,58.41,0,0,0-.42,8.78q0,11,.55,13.67a2.79,2.79,0,0,0,.62,1.29,5.28,5.28,0,0,0,1.46,1,2.74,2.74,0,0,1,1.91,2.51q0,2.31-3.53,3.18a40.27,40.27,0,0,1-9.33.93q-9.42,0-9.42-3.58,0-1.3,1.85-2.43A3.38,3.38,0,0,0,315.93,78a109,109,0,0,0,.55-14q0-7.4-.75-9.48a4.29,4.29,0,0,0-1.94-2.14,6.92,6.92,0,0,1-1.59-1.3,2.09,2.09,0,0,1-.41-1.33,2.24,2.24,0,0,1,1.2-2,13.66,13.66,0,0,1,4.23-1.32A37.25,37.25,0,0,1,324.54,45.8Z" class="hello" fill="@{fill-color}" />
+								<path d="M349.27,85.85h-2.08q-1.82,0-4.07.17-1.42.11-2,.12a5.16,5.16,0,0,1-3.15-.9,2.77,2.77,0,0,1-1.21-2.34,2.2,2.2,0,0,1,.53-1.58,3.87,3.87,0,0,1,1.75-.91,2.43,2.43,0,0,0,1.56-.94,7,7,0,0,0,.64-2.53q0.23-2.17.42-8.44t0.19-12.45a9,9,0,0,0-.38-3.24,2.86,2.86,0,0,0-1.76-1.3,2.65,2.65,0,0,1-2-2.57,2.45,2.45,0,0,1,1.37-2.21,7.67,7.67,0,0,1,3.83-.8l1.91,0q2.43,0.09,3.53.09,4.13,0,9.33-.26,1.1-.06,2.74-0.06a29.54,29.54,0,0,1,10.46,1.5,16.29,16.29,0,0,1,8.61,7.57A22.82,22.82,0,0,1,382.09,66a23.32,23.32,0,0,1-1,6.54,20.15,20.15,0,0,1-2.57,5.68A17.68,17.68,0,0,1,369.32,85a23.25,23.25,0,0,1-7.4,1.16l-3.5-.12-3-.09Q351.93,85.85,349.27,85.85Zm6.07-31.32V76.89a3.53,3.53,0,0,0,.78,2.59,3.63,3.63,0,0,0,2.6.77q8.44,0,8.44-12.83,0-7.08-2-11a7.57,7.57,0,0,0-7.34-4.31,2.76,2.76,0,0,0-1.95.55A2.5,2.5,0,0,0,355.34,54.53Z" class="hello" fill="@{fill-color}" />
+								<path d="M401.8,45.6a28.19,28.19,0,0,1,7.8,1.47,3.37,3.37,0,0,0,.93.17,8.79,8.79,0,0,0,1.73-.52,2.77,2.77,0,0,1,1-.17q1.93,0,4.09,3.06a10.25,10.25,0,0,1,2.15,5.84,4,4,0,0,1-1,2.73,3,3,0,0,1-2.35,1.11,3.42,3.42,0,0,1-1.88-.46,32.3,32.3,0,0,1-3.18-2.74q-3.47-3.24-6.82-3.24a4,4,0,0,0-2.59.78,2.5,2.5,0,0,0-1,2.05q0,2.51,4.42,3.79A65,65,0,0,1,412.81,62q7.37,3.58,7.37,10.55a12.17,12.17,0,0,1-5,10.05q-5.14,4-13.44,4a37.2,37.2,0,0,1-7.8-.88A18.58,18.58,0,0,1,388,83.68q-1.39-.92-2.5-4a17.89,17.89,0,0,1-1.11-6.05,3.36,3.36,0,0,1,.58-2.14,2.22,2.22,0,0,1,1.82-.93,2.87,2.87,0,0,1,2.11,1.13,42.31,42.31,0,0,1,2.86,4.07,7.82,7.82,0,0,0,3.39,2.69,11.39,11.39,0,0,0,4.81,1.07,6.71,6.71,0,0,0,3.47-.79,2.34,2.34,0,0,0,1.33-2,2.5,2.5,0,0,0-1-2,10.56,10.56,0,0,0-3.38-1.56,45.3,45.3,0,0,1-6.3-2.38A19.06,19.06,0,0,1,390,68q-4.57-4-4.57-9.19a11.1,11.1,0,0,1,1.18-5A12.37,12.37,0,0,1,390,49.68,17.81,17.81,0,0,1,401.8,45.6Z" class="hello" fill="@{fill-color}" />
+							</svg>
+						</a>
+					</div>
+				</div>
+			</div>
+
+			<div class="topic topic-5" data-topic-panel="inactive">
+				<div class="column">
+					<div class="nav-menu whats-new">
+	<span class="ico-menu whats-new-icon"></span>
+	<span>
+		<h3><a href="/about/new/">What's New?</a></h3>
+		<ul class="header-whats-new">
+			<li><a href="/electricity/wholesale/">Wholesale Electricity Market Data</a></li><li class="date">Nov 25, 2026</li><li><a href="/electricity/monthly/">Electric Power Monthly</a></li><li class="date">Nov 24, 2026</li><li><a href="/totalenergy/data/monthly/">Monthly Energy Review</a></li><li class="date">Nov 24, 2026</li>		</ul>
+	</span>
+</div>				</div>
+				<div class="column">
+					<div class="press-room">
+						<span class="ico-menu press-room-icon"></span>
+						<span>
+							<h3>
+								<a href="/pressroom/" title="Press Room">Press Room</a>
+							</h3>
+							<ul>
+								<li>
+									<a href="/pressroom/releases.php" title="Press Releases">Press Releases</a>
+								</li>
+								<li>
+									<a href="/pressroom/testimony.php" title="Congressional Testimony">Congressional Testimony</a>
+								</li>
+								<li>
+									<a href="/pressroom/presentations.php" title="Presentations">Presentations</a>
+								</li>
+								<li>
+									<a href="/pressroom/events/" title="Events">Events</a>
+								</li>
+							</ul>
+						</span>
+					</div>
+
+				</div>
+			</div>
+		</div>
+	</div>
+</div><script src="/global/scripts/global.min.js?v=09.02.26"></script>
+</body>
+
+</html>

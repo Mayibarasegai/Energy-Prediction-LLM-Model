@@ -1,0 +1,39 @@
+Exception in thread Thread-2 (_readerthread):
+Traceback (most recent call last):
+  File "D:\Anaconda3\envs\ai_scientist\Lib\threading.py", line 1045, in _bootstrap_inner
+    self.run()
+  File "D:\Anaconda3\envs\ai_scientist\Lib\threading.py", line 982, in run
+    self._target(*self._args, **self._kwargs)
+  File "D:\Anaconda3\envs\ai_scientist\Lib\subprocess.py", line 1599, in _readerthread
+    buffer.append(fh.read())
+                  ^^^^^^^^^
+  File "<frozen codecs>", line 322, in decode
+UnicodeDecodeError: 'utf-8' codec can't decode byte 0xb2 in position 7: invalid start byte
+W1126 18:51:47.789000 48384 site-packages\torch\utils\flop_counter.py:29] triton not found; flop counting will not work for triton kernels
+The fast path is not available because one of the required library is not installed. Falling back to torch implementation. To install follow https://github.com/fla-org/flash-linear-attention#installation and https://github.com/Dao-AILab/causal-conv1d
+H:\Case-Energy Prediction\finetuned-model\runtime\py311\bitsandbytes\backends\cuda\ops.py:213: FutureWarning: _check_is_size will be removed in a future PyTorch release along with guard_size_oblivious.     Use _check(i >= 0) instead.
+  torch._check_is_size(blocksize)
+Traceback (most recent call last):
+  File "H:\Case-Energy Prediction\finetuned-model\train.py", line 425, in <module>
+    train(args.smoke)
+  File "H:\Case-Energy Prediction\finetuned-model\train.py", line 361, in train
+    norm = torch.nn.utils.clip_grad_norm_(parameters, 1.0, error_if_nonfinite=True).item()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Anaconda3\envs\ai_scientist\Lib\site-packages\torch\nn\utils\clip_grad.py", line 41, in _no_grad_wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Anaconda3\envs\ai_scientist\Lib\site-packages\torch\nn\utils\clip_grad.py", line 230, in clip_grad_norm_
+    total_norm = _get_total_norm(grads, norm_type, error_if_nonfinite, foreach)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Anaconda3\envs\ai_scientist\Lib\site-packages\torch\nn\utils\clip_grad.py", line 41, in _no_grad_wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Anaconda3\envs\ai_scientist\Lib\site-packages\torch\nn\utils\clip_grad.py", line 95, in _get_total_norm
+    norms.extend(torch._foreach_norm(device_tensors, norm_type))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.AcceleratorError: CUDA error: out of memory
+Search for `cudaErrorMemoryAllocation' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+

@@ -1,0 +1,44 @@
+{
+  "seed": 20261126,
+  "total": 100000,
+  "series": 51,
+  "splits": {
+    "train": {
+      "total": 65468,
+      "tasks": {
+        "forecast": 28560,
+        "scenario": 10800,
+        "numerical": 17948,
+        "qa": 8160
+      },
+      "sha256": "9dbe4e51c49a8fbfefcc7f80571f96b2988d6447e3abfe85ee64477ec634255a"
+    },
+    "validation": {
+      "total": 13718,
+      "tasks": {
+        "numerical": 4706,
+        "forecast": 5880,
+        "qa": 1632,
+        "scenario": 1500
+      },
+      "sha256": "13b73e3f5f4800b6bb2ee10eaae780e8bfafca84cd6c2b99410a949f143f93ad"
+    },
+    "test": {
+      "total": 20814,
+      "tasks": {
+        "forecast": 7560,
+        "scenario": 2700,
+        "numerical": 8481,
+        "qa": 2073
+      },
+      "sha256": "bd4c2efaed543221278c4cfba8366eca631eec9fe3acd648ccd41ca5a59b8342"
+    }
+  },
+  "label_types": {
+    "historical_actual": 42000,
+    "synthetic_assumption": 15000,
+    "computed_from_observations": 34029,
+    "human_annotated_financial_qa": 8135,
+    "public_reference": 836
+  }
+}

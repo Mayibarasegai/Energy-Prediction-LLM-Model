@@ -1,0 +1,1177 @@
+<!doctype html>
+<script language="javascript">
+<!--
+function validate(){	
+		if(document.forms.frmGlossary.glossary.value == "")
+		{
+		  alert("You must enter a value in the search term field!"); 
+		}
+		document.frmGlossary.submit();	
+ } 	
+		//-->
+</script>
+
+<html>
+
+<head>
+    <title>Glossary - U.S. Energy Information Administration (EIA)</title>
+    <meta name="description" content="Official Energy Statistics from the U.S. Government">
+    <meta property="og:title" content="Glossary - U.S. Energy Information Administration (EIA)">
+    <meta property="og:description" content="Official Energy Statistics from the U.S. Government">
+    <meta property="og:url" content="/tools/glossary/index.php">
+    <meta name="url" content="/tools/glossary/index.php">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0" />
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta http-equiv="Content-Language" content="en-us" />
+<meta http-equiv="X-UA-Compatible" content="IE=Edge" />
+<meta name="robots" content="all" />
+<meta name="agency" content="EIA - Energy Information Administration" />
+<meta name="subject" content="official energy statistics, data, analysis and forecasting" />
+<meta name="Description" content="Energy Information Administration - EIA - Official Energy Statistics from the U.S. Government" />
+<link rel="shortcut icon" href="//www.eia.gov/favicon.ico" />
+<link rel="icon" href="//www.eia.gov/favicon.ico" type="image/x-icon">
+<link rel="shortcut icon" type="image/vnd.microsoft.icon" href="//www.eia.gov/favicon.ico" />
+
+<link href="/global/styles/global.min.css?v=10.07.26" type="text/css" media="screen, projection" rel="stylesheet" />
+<link href="/global/styles/global.print.min.css?v=09.01.26" type="text/css" media="print" rel="stylesheet" />
+
+<script src="/global/scripts/vendor/jquery/jquery.min.js"></script>
+<script src="/global/scripts/vendor/jquery-migrate/jquery.migrate.min.js"></script>
+<script src="/global/scripts/vendor/jquery-ui/jquery.ui.min.js"></script>
+<script src="/global/scripts/vendor/jquery-ui/jquery.ui.touch-punch.min.js"></script>
+
+<script type="text/javascript" src="/global/scripts/jquery/highcharts/3.0.10/js/highcharts.js"></script>		<script type="text/javascript" src="/global/scripts/jquery/highcharts/3.0.10/js/highcharts-more.js"></script>
+
+		<script type="text/javascript" src="/global/scripts/jquery/highcharts/3.0.10/js/modules/exporting.js"></script>
+
+		<script type="text/javascript" src="/global/scripts/jquery/highcharts/3.0.10/js/modules/no-data-to-display.js"></script>
+
+		
+<script src="/global/scripts/jquery/ga/ga-file-downloads.js"></script>
+	
+	<!-- Global site tag (gtag.js) - Google Analytics -->
+	<script async src="https://www.googletagmanager.com/gtag/js?id=UA-25837230-1"></script>
+	<script>
+	  window.dataLayer = window.dataLayer || [];
+	  function gtag(){dataLayer.push(arguments);}
+	  gtag('js', new Date());
+
+	  gtag('config', 'UA-25837230-1');
+	</script>
+
+
+
+<script type="text/javascript" src="/global/survey/engine/js/survey_engine.js"></script>
+<link href="/global/survey/engine/css/layout.css" rel="stylesheet" type="text/css" media="screen" />
+</head>
+
+<body>
+	<div class="l-body-wrapper glossary" id="top" name="top">
+	<div id="sticker">
+    <ul>
+        <li><a href="http://x.com/eiagov/" target="_blank" class="ico-sticker twitter"></a></li>
+        <li><a href="https://www.facebook.com/eiagov" target="_blank" class="ico-sticker facebook"></a></li>
+    </ul>
+</div>	<header>
+	<div class="print">
+		<img src="/global/images/logos/eia_logo_print.png" alt="U.S. Energy Information Administration logo" />
+	</div>
+	<a href="#page-sub-nav" class="eia-accessibility">Skip to sub-navigation</a>
+	<nav class="primary-navigation">
+		<a class="logo" href="/">
+			<h1>U.S. Energy Information Administration - EIA - Independent Statistics and Analysis</h1>
+		</a>
+		<div class="nav-mobile">
+			<div class="search-menu-toggle">
+				<span class="ico-menu search-icon"></span>
+			</div>
+			<div class="nav-primary-item-link menu-toggle" data-topic="topic-1">
+				<div class="bars">
+					<div class="toggle-bar"></div>
+					<div class="toggle-bar"></div>
+					<div class="toggle-bar"></div>
+				</div>
+				<p>Menu</p>
+			</div>
+		</div>
+		<ul class="nav-primary">
+			<li class="nav-primary-item">
+				<div class="nav-primary-item-link" data-topic="topic-1">Statistics</div>
+			</li>
+			<li class="nav-primary-item">
+				<div class="nav-primary-item-link" data-topic="topic-2">Analysis</div>
+			</li>
+			<li class="nav-primary-item">
+				<div class="nav-primary-item-link" data-topic="topic-3">Tools</div>
+			</li>
+			<li class="nav-primary-item">
+				<div class="nav-primary-item-link" data-topic="topic-4">Education</div>
+			</li>
+			<li class="nav-primary-item">
+				<div class="nav-primary-item-link" data-topic="topic-5">News</div>
+			</li>
+			<li class="nav-primary-item search-toggle-button">
+				<div class="nav-primary-item-link search-menu-toggle">
+					<span class="ico-menu search-icon"></span>
+				</div>
+			</li>
+		</ul>
+		<div class="nav-search search-panel form-wrapper hide-search-panel">
+			<div class="search">
+				<form accept-charset="UTF-8" action="//search.usa.gov/search" id="search_form" method="get">
+					<input name="utf8" type="hidden" value="&#x2713;" />
+					<input id="affiliate" name="affiliate" type="hidden" value="eia.doe.gov" />
+					<!-- label class="accessibility" for="query">Enter Search Term(s):</label -->
+					<!-- span class="ico-menu search-icon"></span -->
+					<input autocomplete="off" class="usagov-search-autocomplete header-search-input" name="query" id="query" type="text" placeholder="Search eia.gov" />
+					<button type="submit" name="search" id="goBtn" class="button primary">Search</button>
+				</form>
+								<script>
+				//<![CDATA[
+				var usasearch_config = {
+					siteHandle: "eia.doe.gov"
+				};
+				var script = document.createElement("script");
+				script.type = "text/javascript";
+				script.src = "/global/scripts/search.usa.gov/remote.loader.js"; // NOTE this may need to be updated from //search.usa.gov/javascripts/remote.loader.js" periodically
+				document.getElementsByTagName("head")[0].appendChild(script);
+				//]]>
+				</script>
+							</div>
+		</div>
+	</nav>
+</header>	<div class="l-outer-wrapper">
+		<div class="l-inner-wrapper">
+			
+
+
+
+<div class="l-row header l-full-width-col no-sub-navigation">
+    <div class="title-banner bg-glossary">
+        <h1>Glossary</h1>
+    </div>
+</div>
+<div id="page-sub-nav" class="eia-accessibility">
+    This page has no sub-navigation. <a href="#page-content">Skip to page content</a>.
+</div>
+<div id="page-content"></div>
+	<div class="l-row l-full-width-col">
+		<div class="l-col">
+			<div class="primary sub-head-foot">
+				<div class="az-list">
+      <a href="index.php?id=A" id="A">A</a>
+      <a href="index.php?id=B" id="B">B</a>
+      <a href="index.php?id=C" id="C">C</a>
+      <a href="index.php?id=D" id="D">D</a>
+      <a href="index.php?id=E" id="E">E</a>
+      <a href="index.php?id=F" id="F">F</a>
+      <a href="index.php?id=G" id="G">G</a>
+      <a href="index.php?id=H" id="H">H</a>
+      <a href="index.php?id=I" id="I">I</a>
+      <a href="index.php?id=J" id="J">J</a>
+      <a href="index.php?id=K" id="K">K</a>
+      <a href="index.php?id=L" id="L">L</a>
+      <a href="index.php?id=M" id="M">M</a>
+      <a href="index.php?id=N" id="N">N</a>
+      <a href="index.php?id=O" id="O">O</a>
+      <a href="index.php?id=P" id="P">P</a>
+      <a href="index.php?id=Q" id="Q">Q</a>
+      <a href="index.php?id=R" id="R">R</a>
+      <a href="index.php?id=S" id="S">S</a>
+      <a href="index.php?id=T" id="T">T</a>
+      <a href="index.php?id=U" id="U">U</a>
+      <a href="index.php?id=V" id="V">V</a>
+      <a href="index.php?id=W" id="W">W</a>
+      <a href="index.php?id=XYZ" id="XYZ">XYZ</a>
+
+</div>				<div class="form-container do-not-print">
+					<form action="/tools/glossary/index.php" method="post" name="frmGlossary">
+						<label>Search glossary terms:</label>
+						<input class="fancy-search-box" name="glossary" placeholder="Search the glossary" onfocus="this.placeholder=''" onblur="this.placeholder='Search the glossary'" type="text" />
+						<button class="search-submit"></button>
+					</form>
+				</div>
+				<p>Browse terms related to these fuel groups:<span class="pipe"></span><a href="index.php?id=alternative fuels">alternative fuels</a><span class="pipe">|</span><a href="index.php?id=coal">coal</a><span class="pipe">|</span><a href="index.php?id=electricity">electricity</a><span class="pipe">|</span><a href="index.php?id=natural gas">natural gas</a><span class="pipe">|</span><a href="index.php?id=nuclear">nuclear</a><span class="pipe">|</span><a href="index.php?id=petroleum">petroleum</a><span class="pipe">|</span><a href="index.php?id=renewable">renewable</a></p>
+			</div>
+			<div class="primary">
+
+								<span class="filtered-term">electricity</span>
+				                                        <p><strong><a name="acid_rain"></a>Acid rain:</strong>&nbsp;&nbsp;Also called acid precipitation or acid deposition, acid rain is precipitation containing harmful amounts of nitric and sulfuric acids formed primarily by sulfur dioxide and nitrogen oxides released into the atmosphere when fossil fuels are burned. It can be wet precipitation (rain, snow, or fog) or dry precipitation (absorbed gaseous and particulate matter, aerosol particles or dust). Acid rain has a pH below 5.6. Normal rain has a pH of about 5.6, which is slightly acidic. The term pH is a measure of acidity or alkalinity and ranges from 0 to 14. A pH measurement of 7 is regarded as neutral. Measurements below 7 indicate increased acidity, while those above indicate increased alkalinity.</p>
+                                             <p><strong><a name="adequacy"></a>Adequacy (electric):</strong>&nbsp;&nbsp;The ability of the electric system to supply the aggregate electrical demand and energy requirements of the end-use customers at all times, taking into account scheduled and reasonably expected unscheduled outages of system elements. <a href="https://www.nerc.com/pa/stand/glossary of terms/glossary_of_terms.pdf">NERC definition</a></p>
+                                             <p><strong><a name="adj_bid"></a>Adjustment bid:</strong>&nbsp;&nbsp;A bid auction conducted by the independent system operator or power exchange to redirect supply or demand of electricity when congestion is anticipated.</p>
+                                             <p><strong><a name="agg"></a>Aggregator:</strong>&nbsp;&nbsp;Any marketer, broker, public agency, city, county, or special district that combines the loads of multiple end-use customers in negotiating the purchase of electricity, the transmission of electricity, and other related services for these customers.</p>
+                                             <p><strong><a name="all_el_veh"></a>All-electric vehicle:</strong>&nbsp;&nbsp;See <a href="index.php?id=B#batt_el_veh">Battery Electric Vehicle</a>.</p>
+                                             <p><strong><a name="ampere"></a>Ampere:</strong>&nbsp;&nbsp;The unit of measurement of electrical current produced in a circuit by 1 volt acting through a resistance of 1 Ohm.</p>
+                                             <p><strong><a name="anc_services"></a>Ancillary services:</strong>&nbsp;&nbsp;Services that ensure reliability and support the transmission of electricity from generation sites to customer loads. Such services may include 	 load regulation, spinning reserve, non-spinning reserve, replacement reserve, and voltage support.</p>
+                                             <p><strong><a name="apparent_power"></a>Apparent power:</strong>&nbsp;&nbsp;The product of the voltage (in volts) and the current (in amperes). It comprises both active and reactive power.  It is measured in "volt-amperes" and often expressed in "kilovolt-amperes" (kVA) or "megavolt-amperes" (MVA).  See <a href="index.php?id=P#power">Power</a>,  <a href="index.php?id=R#reactive_power">Reactive Power</a>, <a href="index.php?id=R#real_power">Real Power</a>.
+</p>
+                                             <p><strong><a name="avail_cap"></a>Available but not needed capability:</strong>&nbsp;&nbsp;Net capability of main generating units that are operable but not considered necessary to carry load and cannot be connected to load within 30 minutes.</p>
+                                             <p><strong><a name="ave_rev_kw"></a>Average revenue per kilowatthour:</strong>&nbsp;&nbsp;The average revenue per kilowatthour of electricity sold by sector (residential, commercial, industrial, or other) and geographic area (State, Census division, and national) is calculated by dividing the total monthly revenue by the corresponding total monthly sales for each sector and geographic area.</p>
+                                             <p><strong><a name="brl"></a>b:</strong>&nbsp;&nbsp;The abbreviation for <a href="index.php?id=B#barrel">barrel(s)</a>.</p>
+                                             <p><strong><a name="balancing_authority"></a>Balancing authority (electric):</strong>&nbsp;&nbsp;The responsible entity that integrates resource plans ahead of time, maintains load-interchange-generation balance within a Balancing Authority Area, and supports Interconnection frequency in real time. <a href="https://www.nerc.com/pa/stand/glossary of terms/glossary_of_terms.pdf">NERC definition</a></p>
+                                             <p><strong><a name="base_bill"></a>Base bill:</strong>&nbsp;&nbsp;A charge calculated by taking the rate from the appropriate electric rate schedule and applying it to the level of consumption.</p>
+                                             <p><strong><a name="base_load"></a>Base load:</strong>&nbsp;&nbsp;The minimum amount of electric power delivered or required over a given period of time at a steady rate.</p>
+                                             <p><strong><a name="base_load_cap"></a>Base load capacity:</strong>&nbsp;&nbsp;The generating equipment normally operated to serve loads on an around-the-clock basis.</p>
+                                             <p><strong><a name="base_load_plant"></a>Base load plant:</strong>&nbsp;&nbsp;A plant, usually housing high-efficiency steam-electric units, which is normally operated to take all or part of the minimum load of a system, and which consequently produces electricity at an essentially constant rate and runs continuously. These units are operated to maximize system mechanical and thermal efficiency and minimize system operating costs.</p>
+                                             <p><strong><a name="batt_el_veh"></a>Battery electric vehicle (BEV):</strong>&nbsp;&nbsp;An all-electric vehicle that receives power by plugging into an electric power source and storing the power in a battery pack. BEVs do not use any petroleum-based or other liquid- or gas-based fuel during operation and do not produce tailpipe emissions.</p>
+                                             <p><strong><a name="bcf"></a>bcf:</strong>&nbsp;&nbsp;The abbreviation for billion cubic feet.</p>
+                                             <p><strong><a name="bi_lateral_agr"></a>Bilateral agreement:</strong>&nbsp;&nbsp;A written statement signed by two parties that specifies the terms for exchanging energy.</p>
+                                             <p><strong><a name="bi_lateral_el_contr"></a>Bilateral energy transaction:</strong>&nbsp;&nbsp;A transaction between two willing parties who enter into a physical or financial agreement to trade energy commodities. Bilateral transactions entail reciprocal obligations and can involve direct negotiations or deals made through brokers.</p>
+                                             <p><strong><a name="biomass"></a>Biomass:</strong>&nbsp;&nbsp;Organic nonfossil material of biological origin constituting a renewable energy source.</p>
+                                             <p><strong><a name="boiler"></a>Boiler:</strong>&nbsp;&nbsp;A device for generating steam for power, processing, or heating purposes; or hot water for heating purposes or hot water supply. Heat from an external combustion source is transmitted to a fluid contained within the tubes found in the boiler shell. This fluid is delivered to an end-use at a desired pressure, temperature, and quality.</p>
+                                             <p><strong><a name="bund_util_svc"></a>Bundled utility service (electric):</strong>&nbsp;&nbsp;A means of operation whereby energy, transmission, and distribution services, as well as ancillary and retail services, are provided by one entity.</p>
+                                             <p><strong><a name="capacity"></a>Capacity:</strong>&nbsp;&nbsp;See <a href="index.php?id=G#gen_cap">Generator capacity</a> and  (installed) <a href="index.php?id=G#gen_nameplate">Generator name plate capacity</a>.</p>
+                                             <p><strong><a name="capacity_purch"></a>Capacity (purchased):</strong>&nbsp;&nbsp;The amount of energy and capacity available for purchase from outside the system.</p>
+                                             <p><strong><a name="capac_charge"></a>Capacity charge:</strong>&nbsp;&nbsp;An element in a two-part pricing method used in capacity transactions (energy charge is the other element). The capacity charge, sometimes called Demand Charge, is assessed on the amount of capacity being purchased.</p>
+                                             <p><strong><a name="circuit"></a>Circuit:</strong>&nbsp;&nbsp;A conductor or a system of conductors through which electric current flows.</p>
+                                             <p><strong><a name="c_demand"></a>Coincidental demand:</strong>&nbsp;&nbsp;The sum of two or more demands that occur in the same time interval.</p>
+                                             <p><strong><a name="c_peak"></a>Coincidental peak load:</strong>&nbsp;&nbsp;The sum of two or more peak loads that occur in the same time interval.</p>
+                                             <p><strong><a name="comb_cycle"></a>Combined cycle:</strong>&nbsp;&nbsp;An electric generating technology in which electricity is produced from otherwise lost waste heat exiting from one or more gas (combustion) turbines. The exiting heat is routed to a conventional boiler or to a heat recovery steam generator for utilization by a steam turbine in the production of electricity. This process increases the efficiency of the electric generating unit.</p>
+                                             <p><strong><a name="comb_cycle_unit"></a>Combined cycle unit:</strong>&nbsp;&nbsp;An electric generating unit that consists of one or more combustion turbines and one or more boilers with a portion of the required energy input to the boiler(s) provided by the exhaust gas of the combustion turbine(s).</p>
+                                             <p><strong><a name="comb_pump_stor"></a>Combined pumped-storage plant:</strong>&nbsp;&nbsp;A pumped-storage hydroelectric power plant that uses both pumped water and natural stream flow to produce electricity.</p>
+                                             <p><strong><a name="comb_heat_power"></a>Combined-heat-and-power (CHP) plant:</strong>&nbsp;&nbsp;A plant designed to produce both heat and electricity from a single heat source. Note: This term is being used in place of the term "cogenerator" that was used by EIA in the past. CHP better describes the facilities because some of the plants included do not produce heat and power in a sequential fashion and, as a result, do not meet the legal definition of cogeneration specified in the Public Utility Regulatory Policies Act (PURPA).</p>
+                                             <p><strong><a name="comm_sect"></a>Commercial sector:</strong>&nbsp;&nbsp;An energy-consuming sector that consists of service-providing facilities and equipment of  businesses; Federal, State, and local governments; and other private and public organizations, such as religious, social, or fraternal groups. The commercial sector includes institutional living quarters. It also includes sewage treatment facilities. Common uses of energy associated with this sector include space heating, water heating, air conditioning, lighting, refrigeration, cooking, and running a wide variety of other equipment. Note: This sector includes generators that produce electricity and/or useful thermal output primarily to support the activities of the above-mentioned commercial establishments.</p>
+                                             <p><strong><a name="comp_trans_charge"></a>Competitive transition charge:</strong>&nbsp;&nbsp;A non-bypassable charge levied on each customer of the distribution utility, including those who are served under contracts with nonutility suppliers, for recovery of the utility's stranded costs that develop because of competition.</p>
+                                             <p><strong><a name="congest"></a>Congestion:</strong>&nbsp;&nbsp;A condition that occurs when insufficient transfer capacity is available to implement all of the preferred schedules for electricity transmission simultaneously.</p>
+                                             <p><strong><a name="conservation"></a>Conservation:</strong>&nbsp;&nbsp;A reduction in energy consumption that corresponds with a reduction in service demand.  Service demand can include buildings-sector end uses such as lighting, refrigeration, and heating; industrial processes; or vehicle transportation.  Unlike energy efficiency, which is typically a technological measure, conservation is better associated with behavior.  Examples of conservation include adjusting the thermostat to reduce the output of a heating unit, using occupancy sensors that turn off lights or appliances, and car-pooling.</p>
+                                             <p><strong><a name="contract_price"></a>Contract price:</strong>&nbsp;&nbsp;The delivery price determined when a contract is signed. It can be a fixed price or a base price escalated according to a given formula.</p>
+                                             <p><strong><a name="contract_rec"></a>Contract receipts:</strong>&nbsp;&nbsp;Purchases based on a negotiated agreement that generally covers a period of 1 or more years.</p>
+                                             <p><strong><a name="coop_util"></a>Cooperative electric utility:</strong>&nbsp;&nbsp;An electric utility legally established to be owned by and operated for the benefit of those using its service. The utility company will generate, transmit, and/or distribute supplies of electric energy to a specified area not being serviced by another utility. Such ventures are generally exempt from Federal income tax laws. Most electric cooperatives have been initially financed by the Rural Utilities Service (prior Rural Electrification Administration), U.S. Department of Agriculture.</p>
+                                             <p><strong><a name="cost-based_rates"></a>Cost-based rates (electric):</strong>&nbsp;&nbsp;A ratemaking concept used for the design and development of rate schedules to ensure that the filed rate schedules recover only the cost of providing the service. <a href=https://ferc.gov/industries-data/resources/public-reference-room/ferc-glossary>FERC definition</a></p>
+                                             <p><strong><a name="cost_service_reg"></a>Cost-of-service regulation:</strong>&nbsp;&nbsp;A traditional electric utility regulation under which a utility is allowed to set rates based on the cost of providing service to customers and the right to earn a limited profit.</p>
+                                             <p><strong><a name="current_electric"></a>Current (electric):</strong>&nbsp;&nbsp;A flow of electrons in an electrical conductor. The strength or rate of movement of the electricity is measured in amperes.</p>
+                                             <p><strong><a name="cust_choice"></a>Customer choice:</strong>&nbsp;&nbsp;The right of customers to purchase energy from a supplier other than their traditional supplier or from more than one seller in the retail market.</p>
+                                             <p><strong><a name="day_ahead_sched"></a>Day-ahead schedule:</strong>&nbsp;&nbsp;A schedule prepared by a scheduling coordinator or the independent system operator before the beginning of a trading day. This schedule indicates the levels of generation and demand scheduled for each settlement period that trading day.</p>
+                                             <p><strong><a name="demand"></a>Demand:</strong>&nbsp;&nbsp;See <a href="index.php?id=E#energy_demand">Energy demand</a>.</p>
+                                             <p><strong><a name="demand_bid"></a>Demand bid:</strong>&nbsp;&nbsp;A bid into the power exchange indicating a quantity of energy or an ancillary service that an eligible customer is willing to purchase and, if relevant, the maximum price that the customer is willing to pay.</p>
+                                             <p><strong><a name="demand_response_programs"></a>Demand response programs:</strong>&nbsp;&nbsp;Demand response programs are incentive-based programs that encourage electric power customers to temporarily reduce their demand for power at certain times in exchange for a reduction in their electricity bills. Some demand response programs allow <a href="index.php?id=E#el_power_syst">electric power system</a> operators to directly reduce <a href="index.php?id=L#load_elec">load</a>, while in others, customers retain control. Customer-controlled reductions in demand may involve actions such as curtailing load, operating onsite generation, or shifting electricity use to another time period. Demand response programs are one type of <a href="index.php?id=D#dsm">demand-side management</a>, which also covers broad, less immediate programs such as the promotion of energy-efficient equipment in <a href="index.php?id=R#res_sector">residential</a> and <a href="index.php?id=C#comm_sect">commercial</a> sectors.</p>
+                                             <p><strong><a name="dsm"></a>Demand-side management (DSM):</strong>&nbsp;&nbsp;A utility action that reduces or curtails end-use equipment or processes. DSM is often used in order to reduce customer load during peak demand and/or in times of supply constraint.  DSM includes programs that are focused, deep, and immediate such as the brief curtailment of energy-intensive processes used by a utility's most demanding industrial customers, and programs that are broad, shallow, and less immediate such as the promotion of energy-efficient equipment in residential and commercial sectors.</p>
+                                             <p><strong><a name="derate"></a>Derate:</strong>&nbsp;&nbsp;A decrease in the available capacity of an electric generating unit, commonly due to: <br><br>
+
+&#8226 A system or equipment modification <br>
+&#8226 Environmental, operational, or reliability considerations.  Causes of generator capacity deratings include high cooling water temperatures, equipment degradation, and historical performance during peak demand periods.  In this context, a derate is typically temporary and due to transient conditions. <br><br>
+
+The term derate can also refer to discounting a portion of a generating units capacity for planning purposes.
+</p>
+                                             <p><strong><a name="dereg"></a>Deregulation:</strong>&nbsp;&nbsp;The elimination of some or all regulations from a previously regulated industry or sector of an industry.</p>
+                                             <p><strong><a name="diesel_fuel"></a>Diesel fuel:</strong>&nbsp;&nbsp;A fuel composed of distillates obtained in petroleum refining operation or blends of such distillates with residual oil used in motor vehicles. The boiling point and specific gravity are higher for diesel fuels than for gasoline.</p>
+                                             <p><strong><a name="dir_access"></a>Direct access:</strong>&nbsp;&nbsp;The ability of a retail customer to purchase electricity or other energy sources directly from a supplier other than their traditional supplier.</p>
+                                             <p><strong><a name="distr"></a>Distribution:</strong>&nbsp;&nbsp;The delivery of energy to retail customers.</p>
+                                             <p><strong><a name="distribution_provide"></a>Distribution provider (electric):</strong>&nbsp;&nbsp;Provides and operates the wires between the transmission system and the end-use customer. For those end-use customers who are served at transmission voltages, the Transmission Owner also serves as the Distribution Provider.  Thus, the Distribution Provider is not defined by a specific voltage, but rather as performing the Distribution function at any voltage. <a href="https://www.nerc.com/pa/stand/glossary of terms/glossary_of_terms.pdf">NERC definition</a></p>
+                                             <p><strong><a name="dist_syst"></a>Distribution system:</strong>&nbsp;&nbsp;The portion of the transmission and facilities of an electric system that is dedicated to delivering electric energy to an end-user.</p>
+                                             <p><strong><a name="divest"></a>Divestiture:</strong>&nbsp;&nbsp;The stripping off of one utility function from the others by selling (spinning-off) or in some other way changing the ownership of the assets related to that function. Stripping off is most commonly associated with spinning-off generation assets so they are no longer owned by the shareholders that own the transmission and distribution assets.</p>
+                                             <p><strong><a name="el_ind_restr"></a>Electric industry restructuring:</strong>&nbsp;&nbsp;The process of replacing a monopolistic system of electric utility suppliers with competing sellers, allowing individual retail customers to choose their supplier but still receive delivery over the power lines of the local utility. It includes the reconfiguration of vertically-integrated electric utilities.</p>
+                                             <p><strong><a name="el_plant_phys"></a>Electric plant (physical):</strong>&nbsp;&nbsp;A facility containing prime movers, electric generators, and auxiliary equipment for converting mechanical, chemical, and/or fission energy into electric energy.</p>
+                                             <p><strong><a name="el_rate_sched"></a>Electric rate schedule:</strong>&nbsp;&nbsp;A statement of the electric rate and the terms and conditions governing its application, including attendant contract terms and conditions that have been accepted by a regulatory body with appropriate oversight authority.</p>
+                                             <p><strong><a name="el_veh"></a>Electric vehicle (EV):</strong>&nbsp;&nbsp;A general term for any on-road licensed vehicle that can plug into an electric power source and uses electric power to move. EVs plug into a source of electricity and store power in a battery pack for all or part of their power needs. Includes Battery Electric Vehicles (BEVs) and Plug-in Hybrid Vehicles (PHEVs). Can also be referred to as Plug-in Electric Vehicles (PEV).</p>
+                                             <p><strong><a name="electr"></a>Electricity:</strong>&nbsp;&nbsp;A form of energy characterized by the presence and motion of elementary charged particles generated by friction, induction, or chemical change.</p>
+                                             <p><strong><a name="electr_broker"></a>Electricity broker:</strong>&nbsp;&nbsp;An entity that arranges the sale and purchase of electric energy, the transmission of electricity, and/or other related services between buyers and sellers but does not take title to any of the power sold.</p>
+                                             <p><strong><a name="electr_cong"></a>Electricity congestion:</strong>&nbsp;&nbsp;A condition that occurs when insufficient transmission capacity is available to implement all of the desired transactions simultaneously.</p>
+                                             <p><strong><a name="electr_demand"></a>Electricity demand:</strong>&nbsp;&nbsp;The rate at which energy is delivered to loads and scheduling points by generation, transmission, and distribution facilities.</p>
+                                             <p><strong><a name="electr_demand_bid"></a>Electricity demand bid:</strong>&nbsp;&nbsp;A bid into the power exchange indicating a quantity of energy or an ancillary service that an eligible customer is willing to purchase and, if relevant, the maximum price that the customer is willing to pay.</p>
+                                             <p><strong><a name="electr_gen"></a>Electricity generation:</strong>&nbsp;&nbsp;The process of producing electric energy or the amount of electric energy produced by transforming other forms of energy, commonly expressed in kilowatthours(kWh) or megawatthours (MWh).</p>
+                                             <p><strong><a name="electr_gen_gross"></a>Electricity generation, gross:</strong>&nbsp;&nbsp;See  <a href="index.php?id=G#gross_gen">Gross generation</a>.</p>
+                                             <p><strong><a name="electr_gen_net"></a>Electricity generation, net:</strong>&nbsp;&nbsp;See <a href="index.php?id=N#net_gen">Net generation</a>.</p>
+                                             <p><strong><a name="electr_house"></a>Electricity paid by household:</strong>&nbsp;&nbsp;The household paid the electric utility company directly for all household uses of electricity (such as water heating, space heating, air-conditioning, cooking, lighting, and operating appliances.) Bills paid by a third party are not counted as paid by the household.</p>
+                                             <p><strong><a name="electr_sales"></a>Electricity sales:</strong>&nbsp;&nbsp;The amount of kilowatthours sold in a given period of time; usually grouped by classes of service, such as residential, commercial, industrial, and other. "Other" sales include sales for public street and highway lighting and other sales to public authorities, sales to railroads and railways, and interdepartmental sales.</p>
+                                             <p><strong><a name="electr_sales_ult_cust"></a>Electricity sales to ultimate customers:</strong>&nbsp;&nbsp;Electricity sales that are consumed by the customer and not available for resale. Includes electric sales to end users by third-party owners of behind-the-meter solar photovoltaic systems.</p>
+                                             <p><strong><a name="electr_only_plant"></a>Electricity-only plant:</strong>&nbsp;&nbsp;A plant designed to produce electricity only. See also Combined heat and power (CHP) plant.</p>
+                                             <p><strong><a name="energy_charge"></a>Energy charge:</strong>&nbsp;&nbsp;That portion of the charge for electric service based upon the electric energy (kWh) consumed or billed.</p>
+                                             <p><strong><a name="energy_cons_feature"></a>Energy conservation features:</strong>&nbsp;&nbsp;This includes building shell conservation features, HVAC conservation features, lighting conservation features, any conservation features, and other conservation features incorporated by the building. However, this category does not include any demand-side management (DSM) program participation by the building. Any DSM program participation is included in the DSM Programs.</p>
+                                             <p><strong><a name="energy_del"></a>Energy deliveries:</strong>&nbsp;&nbsp;Energy generated by one electric utility system and delivered to another system through one or more transmission lines.</p>
+                                             <p><strong><a name="energy_efficiency"></a>Energy Efficiency:</strong>&nbsp;&nbsp;A ratio of service provided to energy input (e.g., <a href="index.php?id=L#lpw">lumens</a> to <a href="index.php?id=W#watt">watts</a> in the case of light bulbs).  Services provided can include buildings-sector end uses such as lighting, refrigeration, and heating: industrial processes; or vehicle transportation.  Unlike conservation, which involves some reduction of service, energy efficiency provides energy reductions without sacrifice of service.  May also refer to the use of technology to reduce the energy needed for a given purpose or service. </p>
+                                             <p><strong><a name="energy_effic"></a>Energy efficiency, Electricity:</strong>&nbsp;&nbsp;Refers to programs that are aimed at reducing the energy used by specific end-use devices and systems, typically without affecting the services provided. These programs reduce overall electricity consumption (reported in megawatthours), often without explicit consideration for the timing of program-induced savings. Such savings are generally achieved by substituting technologically more advanced equipment to produce the same level of end-use services (e.g. lighting, heating, motor drive) with less electricity. Examples include high-efficiency appliances, efficient lighting programs, high-efficiency heating, ventilating and air conditioning (HVAC) systems or control modifications, efficient building design, advanced electric motor drives, and heat recovery systems.</p>
+                                             <p><strong><a name="energy_intensity"></a>Energy Intensity:</strong>&nbsp;&nbsp;A ratio of energy consumption to another metric, typically national gross domestic product in the case of a country's energy intensity.  Sector-specific intensities may refer to energy consumption per household, per unit of commercial floorspace, per dollar value industrial shipment, or another metric indicative of a sector.  Improvements in energy intensity include energy efficiency and conservation as well as structural factors not related to technology or behavior.</p>
+                                             <p><strong><a name="energy_pol_act"></a>Energy Policy Act of 1992 (EPACT):</strong>&nbsp;&nbsp;This legislation creates a new class of power generators, exempt wholesale generators, that are exempt from the provisions of the Public Holding Company Act of 1935 and grants the authority to the Federal Energy Regulatory Commission to order and condition access by eligible parties to the interconnected transmission grid.</p>
+                                             <p><strong><a name="energy_rec"></a>Energy receipts:</strong>&nbsp;&nbsp;Energy brought into a site from another location.</p>
+                                             <p><strong><a name="en_svc_prov"></a>Energy service provider:</strong>&nbsp;&nbsp;An energy entity that provides service to a retail or end-use customer.</p>
+                                             <p><strong><a name="energy_source"></a>Energy source:</strong>&nbsp;&nbsp;Any substance or natural phenomenon that can be consumed or transformed to supply heat or power. Examples include petroleum, coal, natural gas, nuclear, biomass, electricity, wind, sunlight, geothermal, water movement, and hydrogen in fuel cells.</p>
+                                             <p><strong><a name="exchange_en"></a>Exchange energy:</strong>&nbsp;&nbsp;See <a href="index.php?id=E#exchange_elec">exchange, electricity</a>.</p>
+                                             <p><strong><a name="exempt_wg"></a>Exempt wholesale generator (EWG):</strong>&nbsp;&nbsp;Wholesale generators created under the 1992 Energy Policy Act that are exempt from certain financial and legal restrictions stipulated in the Public Utilities Holding Company Act of 1935.</p>
+                                             <p><strong><a name="facil"></a>Facility:</strong>&nbsp;&nbsp;An existing or planned location or site at which prime movers, electric generators, and/or equipment for converting mechanical, chemical, and/or nuclear energy into electric energy are situated or will be situated. A facility may contain more than one generator of either the same or different prime mover type. For a cogenerator, the facility includes the industrial or commercial process.</p>
+                                             <p><strong><a name="FPAct"></a>Federal Power Act:</strong>&nbsp;&nbsp;Enacted in 1920, and amended in1935, the Act consists of three parts. The first part incorporated the Federal Water Power Act administered by the former Federal Power Commission, whose activities were confined almost entirely to licensing non-Federal hydroelectric projects. Parts II and III were added with the passage of the Public Utility Act. These parts extended the Act's jurisdiction to include regulating the interstate transmission of electrical energy and rates for its sale as wholesale in interstate commerce. The Federal Energy Regulatory Commission is now charged with the administration of this law.</p>
+                                             <p><strong><a name="Fed_Pwr_Com"></a>Federal Power Commission (FPC):</strong>&nbsp;&nbsp;The predecessor agency of the Federal Energy Regulatory Commission. The Federal Power Commission was created by an Act of Congress under the Federal Water Power Act on June 10, 1920. It was charged originally with regulating the electric power and natural gas industries. It was abolished on September 30, 1977, when the Department of Energy was created. Its functions were divided between the Department of Energy and the Federal Energy Regulatory Commission, an independent regulatory agency.</p>
+                                             <p><strong><a name="firm_pwr"></a>Firm power:</strong>&nbsp;&nbsp;Power or power-producing capacity, intended to be available at all times during the period covered by a guaranteed commitment to deliver, even under adverse conditions.</p>
+                                             <p><strong><a name="flue_gas_part_coll"></a>Flue-gas particulate collector:</strong>&nbsp;&nbsp;Equipment used to remove fly ash from the combustion gases of a boiler plant before discharge to the atmosphere. Particulate collectors include electrostatic precipitators, mechanical collectors (cyclones), fabric filters (baghouses), and wet scrubbers.</p>
+                                             <p><strong><a name="fly_ash"></a>Fly ash:</strong>&nbsp;&nbsp;Particulate matter mainly from coal ash in which the particle diameter is less than 1 x 104 meter. This ash is removed from the flue gas using flue gas particulate collectors such as fabric filters and electrostatic precipitators.</p>
+                                             <p><strong><a name="forced_outage"></a>Forced outage:</strong>&nbsp;&nbsp;The shutdown of a generating unit, transmission line, or other facility for emergency reasons or a condition in which the generating equipment is unavailable for load due to unanticipated breakdown.</p>
+                                             <p><strong><a name="foss_fuel"></a>Fossil fuel:</strong>&nbsp;&nbsp;An energy source formed in the Earth's crust from decayed organic material. The common fossil fuels are petroleum, coal, and natural gas.</p>
+                                             <p><strong><a name="foss_fuel_plant"></a>Fossil fuel plant:</strong>&nbsp;&nbsp;A plant using coal, petroleum, or gas as its source of energy.</p>
+                                             <p><strong><a name="fuelcell_el_veh"></a>Fuel cell electric vehicle (FCEV):</strong>&nbsp;&nbsp;An electric vehicle that generates on-board electricity with a fuel cell powered by hydrogen rather than relying on electricity from a high capacity battery.</p>
+                                             <p><strong><a name="fuel_exp"></a>Fuel expenses:</strong>&nbsp;&nbsp;These costs include the fuel used in the production of steam or driving another prime mover for the generation of electricity. Other associated expenses include unloading the shipped fuel and all handling of the fuel up to the point where it enters the first bunker, hopper, bucket, tank, or holder in the boiler-house structure.</p>
+                                             <p><strong><a name="full_force"></a>Full forced outage:</strong>&nbsp;&nbsp;The net capability of main generating units that are unavailable for load for emergency reasons.</p>
+                                             <p><strong><a name="fut_mark"></a>Futures market:</strong>&nbsp;&nbsp;A trade center for quoting prices on contracts for the delivery of a specified quantity of a commodity at a specified time and place in the future.</p>
+                                             <p><strong><a name="gas"></a>Gas:</strong>&nbsp;&nbsp;A non-solid, non-liquid combustible energy source that includes natural gas, coke-oven gas, blast-furnace gas, and refinery gas.</p>
+                                             <p><strong><a name="gas_turbine_plant"></a>Gas turbine plant:</strong>&nbsp;&nbsp;A plant in which the prime mover is a gas turbine. A gas turbine consists typically of an axial-flow air compressor and one or more combustion chambers where liquid or gaseous fuel is burned and the hot gases are passed to the turbine and where the hot gases expand drive the generator and are then used to run the compressor.</p>
+                                             <p><strong><a name="gen_unit"></a>Generating unit:</strong>&nbsp;&nbsp;Any combination of physically connected generators, reactors, boilers, combustion turbines, and other prime movers operated together to produce electric power.</p>
+                                             <p><strong><a name="generation"></a>Generation:</strong>&nbsp;&nbsp;The process of producing electric energy by transforming other forms of energy; also, the amount of electric energy produced, expressed in kilowatthours.</p>
+                                             <p><strong><a name="gen_co"></a>Generation company:</strong>&nbsp;&nbsp;An entity that owns or operates generating plants. The generation company may own the generation plants or interact with the short-term market on behalf of plant owners.</p>
+                                             <p><strong><a name="gen_cap"></a>Generator capacity:</strong>&nbsp;&nbsp;The maximum output, commonly expressed in megawatts (MW), that generating equipment can supply to system load, adjusted for ambient conditions.</p>
+                                             <p><strong><a name="gen_nameplate"></a>Generator nameplate capacity (installed):</strong>&nbsp;&nbsp;The maximum rated output of a generator, prime mover, or other electric power production equipment under specific conditions designated by the manufacturer. Installed generator nameplate capacity is commonly expressed in megawatts (MW) and is usually indicated on a nameplate physically attached to the generator.</p>
+                                             <p><strong><a name="geoth_plant"></a>Geothermal plant:</strong>&nbsp;&nbsp;A plant in which the prime mover is a steam turbine. The turbine is driven either by steam produced from hot water or by natural steam that derives its energy from heat found in rock.</p>
+                                             <p><strong><a name="gigawatt"></a>Gigawatt (GW):</strong>&nbsp;&nbsp;One billion watts or one thousand megawatts.</p>
+                                             <p><strong><a name="gigawatthour"></a>Gigawatthour (GWh):</strong>&nbsp;&nbsp;One billion watthours.</p>
+                                             <p><strong><a name="greenh_eff"></a>Greenhouse effect:</strong>&nbsp;&nbsp;The result of water vapor, carbon dioxide, and other atmospheric gases trapping radiant (infrared) energy, thereby keeping the earth's surface warmer than it would otherwise be. Greenhouse gases within the lower levels of the atmosphere trap this radiation, which would otherwise escape into space, and subsequent re-radiation of some of this energy back to the Earth maintains higher surface temperatures than would occur if the gases were absent.</p>
+                                             <p><strong><a name="grid"></a>Grid:</strong>&nbsp;&nbsp;The layout of an electrical distribution system. See  <a href="index.php?id=E#electr_pow_grid">electric power grid</a>.</p>
+                                             <p><strong><a name="gross_gen"></a>Gross generation:</strong>&nbsp;&nbsp;The total amount of electric energy produced by generating units and measured at the generating terminal in kilowatthours (kWh) or megawatthours (MWh).</p>
+                                             <p><strong><a name="heat_cont"></a>Heat content:</strong>&nbsp;&nbsp;The amount of heat energy available to be released by the transformation or use of a specified physical unit of an energy form (e.g., a ton of coal, a barrel of oil, a kilowatthour of electricity, a cubic foot of natural gas, or a pound of steam).  The amount of heat energy is commonly expressed in British thermal units (Btu).  Note: Heat content of combustible energy forms can be expressed in terms of either gross heat content (higher or upper heating value) or net heat content (lower heating value), depending upon whether or not the available heat energy includes or excludes the energy used to vaporize water (contained in the original energy form or created during the combustion process).  The Energy Information Administration typically uses gross heat content values.</p>
+                                             <p><strong><a name="hedging_contr"></a>Hedging contracts:</strong>&nbsp;&nbsp;Contracts which establish future prices and quantities of electricity independent of the short-term market. Derivatives may be used for this purpose.</p>
+                                             <p><strong><a name="hyb_el_veh"></a>Hybrid electric vehicle (HEV):</strong>&nbsp;&nbsp;Combines an <a href="index.php?id=I#intern_comb_eng">Internal combustion engine (ICE)</a> with a battery pack, regenerative braking, and an electric motor to provide high fuel economy. HEVs rely on gasoline or diesel fuel for power and cannot be plugged into an electric power source. The battery packs are charged by the ICE and regenerative braking.</p>
+                                             <p><strong><a name="impliedhr"></a>Implied heat rate:</strong>&nbsp;&nbsp;A calculation of the day-ahead electric price divided by the day-ahead natural gas price. Implied heat rate is also known as the ‘break-even natural gas market heat rate,’ because only a natural gas generator with an operating heat rate (measure of unit efficiency) below the implied heat rate value can make money by burning natural gas to generate power. Natural gas plants with a higher operating heat rate cannot make money at the prevailing electricity and natural gas prices.</p>
+                                             <p><strong><a name="ind_pwr_prod"></a>Independent power producer:</strong>&nbsp;&nbsp;A corporation, person, agency, authority, or other legal entity or instrumentality that owns or operates facilities for the generation of electricity for use primarily by the public, and that is not an electric utility.</p>
+                                             <p><strong><a name="ind_syst_op"></a>Independent system operator (ISO):</strong>&nbsp;&nbsp;An independent, federally regulated entity established to coordinate regional transmission in a non-discriminatory manner and ensure the safety and reliability of the electric system. <a href=https://ferc.gov/industries-data/resources/public-reference-room/ferc-glossary>FERC definition</a></p>
+                                             <p><strong><a name="interchange"></a>Interchange (electric):</strong>&nbsp;&nbsp;Energy transfers that cross Balancing Authority boundaries. <a href="https://www.nerc.com/pa/stand/glossary of terms/glossary_of_terms.pdf">NERC definition</a></p>
+                                             <p><strong><a name="inter_auth"></a>Interchange authority (electric):</strong>&nbsp;&nbsp;The responsible entity that authorizes implementation of valid and balanced Interchange Schedules between Balancing Authority Areas, and ensures communication of Interchange information for reliability assessment purposes. <a href="https://www.nerc.com/pa/stand/glossary of terms/glossary_of_terms.pdf">NERC definition</a></p>
+                                             <p><strong><a name="inter_trans"></a>Interchange transaction (electric):</strong>&nbsp;&nbsp;An agreement to transfer energy from a seller to a buyer that crosses one or more Balancing Authority Area boundaries. <a href="https://www.nerc.com/pa/stand/glossary of terms/glossary_of_terms.pdf">NERC definition</a></p>
+                                             <p><strong><a name="inter_service_el"></a>Interdepartmental service (electric):</strong>&nbsp;&nbsp;Interdepartmental service includes amounts charged by the electric department at tariff or other specified rates for electricity supplied by it to other utility departments.</p>
+                                             <p><strong><a name="inter_load_el"></a>Intermediate load (electric system):</strong>&nbsp;&nbsp;The range from base load to a point between base load and peak. This point may be the midpoint, a percent of the peak load, or the load over a specified time period.</p>
+                                             <p><strong><a name="intern_comb_eng"></a>Internal combustion engine (ICE):</strong>&nbsp;&nbsp;Generates mechanical power by burning a liquid, such as gasoline, diesel, or biofuels, or a gaseous fuel, such as compressed natural gas.</p>
+                                             <p><strong><a name="intern_comb_plant"></a>Internal combustion plant:</strong>&nbsp;&nbsp;A plant in which the prime mover is an internal combustion engine. An internal combustion engine has one or more cylinders in which the process of combustion takes place, converting energy released from the rapid burning of a fuel-air mixture into mechanical energy. Diesel or gas-fired engines are the principal types used in electric plants. The plant is usually operated during periods of high demand for electricity.</p>
+                                             <p><strong><a name="inter_gas"></a>Interruptible gas:</strong>&nbsp;&nbsp;Gas sold to customers with a provision that permits curtailment or cessation of service at the discretion of the distributing company under certain circumstances, as specified in the service contract.</p>
+                                             <p><strong><a name="inter_load"></a>Interruptible load:</strong>&nbsp;&nbsp;This Demand-Side Management category represents the consumer load that, in accordance with contractual arrangements, can be interrupted at the time of annual peak load by the action of the consumer at the direct request of the system operator. This type of control usually involves large-volume commercial and industrial consumers. Interruptible Load does not include Direct Load Control.</p>
+                                             <p><strong><a name="inter_load_or_dem"></a>Interruptible load or interruptible demand (electric):</strong>&nbsp;&nbsp;Demand that the end-use customer makes available to its Load-Serving Entity via contract or agreement for curtailment. <a href="https://www.nerc.com/pa/stand/glossary of terms/glossary_of_terms.pdf">NERC definition</a></p>
+                                             <p><strong><a name="inv_util"></a>Investor-owned utility (IOU):</strong>&nbsp;&nbsp;A privately-owned electric utility whose stock is publicly traded. It is rate regulated and authorized to achieve an allowed rate of return.</p>
+                                             <p><strong><a name="jet_fuel"></a>Jet fuel:</strong>&nbsp;&nbsp;A refined petroleum product used in jet aircraft engines. It includes kerosene-type jet fuel and naphtha-type jet fuel.</p>
+                                             <p><strong><a name="kwatt"></a>Kilowatt (kW):</strong>&nbsp;&nbsp;One thousand watts.</p>
+                                             <p><strong><a name="kwhour"></a>Kilowatthour (kWh):</strong>&nbsp;&nbsp;A measure of electricity defined as a unit of work or energy, measured as 1 kilowatt (1,000watts) of power expended for 1 hour. One kWh is equivalent to 3,412 Btu.</p>
+                                             <p><strong><a name="load_elec"></a>Load (electric):</strong>&nbsp;&nbsp;An end-use device or customer that receives power from the electric system. Source: <a href="https://www.nerc.com/pa/stand/glossary of terms/glossary_of_terms.pdf"> Glossary of Terms Used in NERC Reliability Standards</a></p>
+                                             <p><strong><a name="load_loss"></a>Load loss (3 hours):</strong>&nbsp;&nbsp;Any significant incident on an electric utility system that results in a continuous outage of 3 hours or longer to more than 50,000 customers or more than one half of the total customers being served immediately prior to the incident, whichever is less.</p>
+                                             <p><strong><a name="load_entity"></a>Load-serving entity (electric):</strong>&nbsp;&nbsp;Secures energy and transmission service (and related Interconnect Operations Services) to serve the electrical demand and energy requirements of its end-use customers. See <a href="https://www.nerc.com/pa/stand/glossary of terms/glossary_of_terms.pdf">NERC definition</a>.</p>
+                                             <p><strong><a name="Loc_marg_price"></a>Locational marginal price:</strong>&nbsp;&nbsp;A locational marginal price (LMP) is the price for electricity that reflects the incremental cost to increase electricity generation to satisfy electricity demand at a specific location—node, load zone, reliability region, or hub. This price accounts for the dispatched set of generators and the limitations of the transmission system. LMPs may have multiple components, such as charges for energy, congestion, transmission system losses, and carbon charges. Both day-ahead and real-time LMPs exist. Real-time LMPs can be set for hourly or sub-hourly blocks. Regional transmission organizations and independent system operators use LMPs to help establish price signals to meet electricity demand.</p>
+                                             <p><strong><a name="man_gas"></a>Manufactured gas:</strong>&nbsp;&nbsp;A gas obtained by destructive distillation of coal or by the thermal decomposition of oil, or by the reaction of steam passing through a bed of heated coal or coke. Examples are coal gases, coke oven gases, producer gas, blast furnace gas, blue (water) gas, carbureted water gas. Btu content varies widely.</p>
+                                             <p><strong><a name="mark_clear_price"></a>Market clearing price:</strong>&nbsp;&nbsp;The price at which supply equals demand for the Day-ahead or hour-ahead markets.</p>
+                                             <p><strong><a name="mark_pricing"></a>Market-based pricing:</strong>&nbsp;&nbsp;Prices of electric power or other forms of energy determined in an open market system of supply and demand under which prices are set solely by agreement as to what buyers will pay and sellers will accept. Such prices could recover less or more than full costs, depending upon what the buyers and sellers see as their relevant opportunities and risks.</p>
+                                             <p><strong><a name="max_demand"></a>Maximum demand:</strong>&nbsp;&nbsp;The greatest of all demands of the load that has occurred within a specified period of time.</p>
+                                             <p><strong><a name="mega_watt"></a>Megawatt (MW):</strong>&nbsp;&nbsp;One million watts of electricity.</p>
+                                             <p><strong><a name="mega_watt_hr"></a>Megawatthour (MWh):</strong>&nbsp;&nbsp;One thousand kilowatt-hours or 1million watt-hours.</p>
+                                             <p><strong><a name="native_load"></a>Native load (electric):</strong>&nbsp;&nbsp;The end-use customers that the Load-Serving Entity is obligated to serve.  <a href="https://www.nerc.com/pa/stand/glossary of terms/glossary_of_terms.pdf">NERC definition</a></p>
+                                             <p><strong><a name="N_E_R_C"></a>NERC:</strong>&nbsp;&nbsp;See <a href="index.php?id=N#nerc">North American Electric Reliability Corporation</a>.</p>
+                                             <p><strong><a name="net_act_inter"></a>Net actual interchange (electric):</strong>&nbsp;&nbsp;The algebraic sum of all metered interchange over all interconnections between two physically Adjacent Balancing Authority Areas. <a href="https://www.nerc.com/pa/stand/glossary of terms/glossary_of_terms.pdf">NERC definition</a></p>
+                                             <p><strong><a name="net_energy_elec"></a>Net energy for load (electric):</strong>&nbsp;&nbsp;Net Balancing Authority Area generation, plus energy received from other Balancing Authority Areas, less energy delivered to Balancing Authority Areas through interchange. It includes Balancing Authority Area losses but excludes energy required for storage at energy storage facilities. <a href="https://www.nerc.com/pa/stand/glossary of terms/glossary_of_terms.pdf">NERC definition</a></p>
+                                             <p><strong><a name="net_gen"></a>Net generation:</strong>&nbsp;&nbsp;The amount of gross generation less the electrical energy consumed at the generating station(s) for station service or auxiliaries. Note: Electricity required for pumping at pumped-storage plants is regarded as electricity for station service and is deducted from gross generation.</p>
+                                             <p><strong><a name="net_sum_cap"></a>Net summer capacity:</strong>&nbsp;&nbsp;The maximum output, commonly expressed in megawatts (MW), that generating equipment can supply to system load, as demonstrated by a multi-hour test, at the time of summer peak demand (period of June 1 through September 30.)  This output reflects a reduction in capacity due to electricity use for station service or auxiliaries.</p>
+                                             <p><strong><a name="net_win_cap"></a>Net winter capacity:</strong>&nbsp;&nbsp;The maximum output, commonly expressed in megawatts (MW), that generating equipment can supply to system load, as demonstrated by a multi-hour test, at the time of peak winter demand (period of December 1 through February 28).  This output reflects a reduction in capacity due to electricity use for station service or auxiliaries.</p>
+                                             <p><strong><a name="noncoin_peak_load"></a>Noncoincidental peak load:</strong>&nbsp;&nbsp;The sum of two or more peak loads on individual systems that do not occur in the same time interval. Meaningful only when considering loads within a limited period of time, such as a day, week, month, a heating or cooling season, and usually for not more than 1 year.</p>
+                                             <p><strong><a name="nonfirm_power"></a>Nonfirm power:</strong>&nbsp;&nbsp;Power or power-producing capacity supplied or available under a commitment having limited or no assured availability.</p>
+                                             <p><strong><a name="nerc"></a>North American Electric Reliability Corporation (NERC):</strong>&nbsp;&nbsp;A nonprofit corporation formed in 2006 as the successor to the North American Electric Reliability Council established to develop and maintain mandatory reliability standards for the bulk electric system, with the fundamental goal of maintaining and improving the reliability of that system. NERC consists of regional reliability entities covering the interconnected power regions of the contiguous United States, Canada, and Mexico. See the  <a href="http://www.eia.doe.gov/cneaf/electricity/chg_str_fuel/html/fig02.html">North American Electric Reliability Corporation (NERC) Regions</a>.</p>
+                                             <p><strong><a name="nuc_fuel"></a>Nuclear fuel:</strong>&nbsp;&nbsp;Fissionable materials that have been enriched to such a composition that, when placed in a nuclear reactor, will support a self-sustaining fission chain reaction, producing heat in a controlled manner for process use.</p>
+                                             <p><strong><a name="off_peak_gas"></a>Off peak gas:</strong>&nbsp;&nbsp;Gas that is to be delivered and taken on demand when demand is not at its peak.</p>
+                                             <p><strong><a name="ohm"></a>Ohm:</strong>&nbsp;&nbsp;A measure of the electrical resistance of a material equal to the resistance of a circuit in which the potential difference of 1 volt produces a current of 1 ampere.</p>
+                                             <p><strong><a name="open_access"></a>Open access:</strong>&nbsp;&nbsp;A regulatory mandate to allow others to use a utility's transmission and distribution facilities to move bulk power from one point to another on a nondiscriminatory basis for a cost-based fee.</p>
+                                             <p><strong><a name="open_access_elec"></a>Open access (electric):</strong>&nbsp;&nbsp;Federal Energy Regulatory Commission Order No. 888 requires public utilities to provide non-discriminatory transmission service over their transmission facilities to third parties to move bulk power from one point to another on a nondiscriminatory basis for a cost-based fee.   Order 890 expanded Open Access to cover the methodology for calculating available transmission transfer capability; improvements that opened a coordinated transmission planning processes; standardization of energy and generation imbalance charges; and other reforms regarding the designation and undesignation of transmission network resources. See <a href="https://www.nerc.com/pa/stand/glossary of terms/glossary_of_terms.pdf">NERC definition</a>.</p>
+                                             <p><strong><a name="open_access_tar"></a>Open access transmission tariff (electric):</strong>&nbsp;&nbsp;Electronic transmission tariff accepted by the U.S. Federal Energy Regulatory Commission requiring the Transmission Service Provider to furnish to all shippers with non-discriminating service comparable to that provided by Transmission Owners to themselves. <a href="https://www.nerc.com/pa/stand/glossary of terms/glossary_of_terms.pdf">NERC definition</a>.</p>
+                                             <p><strong><a name="oper_nuc_unit"></a>Operable nuclear unit (foreign):</strong>&nbsp;&nbsp;A nuclear generating unit outside the United States that generates electricity for a grid.</p>
+                                             <p><strong><a name="other_gen"></a>Other generation:</strong>&nbsp;&nbsp;Electricity originating from these sources biomass, fuel cells, geothermal heat, solar power, waste, wind, and wood.</p>
+                                             <p><strong><a name="outage"></a>Outage:</strong>&nbsp;&nbsp;The period during which a generating unit, transmission line, or other facility is out of service.</p>
+                                             <p><strong><a name="peak_demand"></a>Peak demand:</strong>&nbsp;&nbsp;The maximum load during a specified period of time.</p>
+                                             <p><strong><a name="peak_load_plant"></a>Peak load plant:</strong>&nbsp;&nbsp;A plant usually housing old, low-efficiency steam units, gas turbines, diesels, or pumped-storage hydroelectric equipment normally used during the peak-load periods.</p>
+                                             <p><strong><a name="peak_cap"></a>Peaking capacity:</strong>&nbsp;&nbsp;Capacity of generating equipment normally reserved for operation during the hours of highest daily, weekly, or seasonal loads. Some generating equipment may be operated at certain times as peaking capacity and at other times to serve loads on an around-the-clock basis.</p>
+                                             <p><strong><a name="perc_diff"></a>Percent difference:</strong>&nbsp;&nbsp;The relative change in a quantity over a specified time period. It is calculated as follows: the current value has the previous value subtracted from it; this new number is divided by the absolute value of the previous value; then this new number is multiplied by 100.</p>
+                                             <p><strong><a name="petro"></a>Petroleum:</strong>&nbsp;&nbsp;A broadly defined class of liquid hydrocarbon mixtures. Included are crude oil, lease condensate, unfinished oils, refined products obtained from the processing of crude oil, and natural gas plant liquids. Note: Volumes of finished petroleum products include non hydrocarbon compounds, such as additives and detergents, after they have been blended into the products.</p>
+                                             <p><strong><a name="plan_gen"></a>Planned generator:</strong>&nbsp;&nbsp;A proposal by a company to install electric generating equipment at an existing or planned facility or site. The proposal is based on the owner having obtained either (1) all environmental and regulatory approvals, (2) a signed contract for the electric energy, or (3) financial closure for the facility.</p>
+                                             <p><strong><a name="plan_authority"></a>Planning authority (electric):</strong>&nbsp;&nbsp;The responsible entity that coordinates and integrates transmission facility and service plans, resource plans, and protection systems. <a href="https://www.nerc.com/pa/stand/glossary of terms/glossary_of_terms.pdf">NERC definition</a></p>
+                                             <p><strong><a name="plant"></a>Plant:</strong>&nbsp;&nbsp;A term commonly used either as a synonym for an industrial establishment or a generating facility or to refer to a particular process within an establishment.</p>
+                                             <p><strong><a name="plant_use"></a>Plant use:</strong>&nbsp;&nbsp;The electric energy used in the operation of a plant. Included is the energy required for pumping at pump-storage plants.</p>
+                                             <p><strong><a name="plant_elec"></a>Plant-use electricity:</strong>&nbsp;&nbsp;The electric energy used in the operation of a plant. This energy total is subtracted from the gross energy production of the plant.</p>
+                                             <p><strong><a name="plug_in_el_veh"></a>Plug-in electric vehicle (PEV):</strong>&nbsp;&nbsp;See <a href="index.php?id=E#el_veh">Electric Vehicle</a>.</p>
+                                             <p><strong><a name="plug_in_hyb_el_veh"></a>Plug-in hybrid electric vehicle (PHEV):</strong>&nbsp;&nbsp;A vehicle that can both (1) plug into an electric power source and store power in a battery pack and (2) use petroleum-based or other liquid- or gas-based fuel to power an <a href="index.php?id=I#intern_comb_eng">Internal combustion engine (ICE)</a>.</p>
+                                             <p><strong><a name="power"></a>Power:</strong>&nbsp;&nbsp;The rate of producing, transferring, or using energy, most commonly associated with electricity.  Power is measured in watts and often expressed in kilowatts (kW) or megawatts (mW).  Also known as "real" or "active" power.  See <a href="index.php?id=A#active_power">Active Power</a>,  <a href="index.php?id=A#apparent_power">Apparent Power</a>, <a href="index.php?id=R#reactive_power">Reactive Power</a>,  <a href="index.php?id=R#real_power">Real Power</a></p>
+                                             <p><strong><a name="pow_ex"></a>Power exchange:</strong>&nbsp;&nbsp;An entity providing a competitive spot market for electric power through day- and/or hour-ahead auction of generation and demand bids.</p>
+                                             <p><strong><a name="pow_ex_gen"></a>Power exchange generation:</strong>&nbsp;&nbsp;Generation scheduled by the power exchange. See definition for <a href="index.php?id=P#pow_ex">power exchange</a>.</p>
+                                             <p><strong><a name="pow_ex_load"></a>Power exchange load:</strong>&nbsp;&nbsp;Load that has been scheduled by the power exchange and is received through the use of transmission or distribution facilities owned by participating transmission owners.</p>
+                                             <p><strong><a name="pow_mark"></a>Power marketers:</strong>&nbsp;&nbsp;Business entities engaged in buying and selling electricity. Power marketers do not usually own generating or transmission facilities. Power marketers, as opposed to brokers, take ownership of the electricity and are involved in interstate trade. These entities file with the Federal Energy Regulatory Commission (FERC) for status as a power marketer.</p>
+                                             <p><strong><a name="power_pool"></a>Power pool:</strong>&nbsp;&nbsp;An association of two or more interconnected electric systems having an agreement to coordinate operations and planning for improved reliability and efficiencies.</p>
+                                             <p><strong><a name="pow_prod_plant"></a>Power production plant:</strong>&nbsp;&nbsp;All the land and land rights, structures and improvements, boiler or reactor vessel equipment, engines and engine-driven generator, turbo generator units, accessory electric equipment, and miscellaneous power plant equipment are grouped together for each individual facility.</p>
+                                             <p><strong><a name="price"></a>Price:</strong>&nbsp;&nbsp;The amount of money or consideration-in-kind for which a service is bought, sold, or offered for sale.</p>
+                                             <p><strong><a name="prime_mover"></a>Prime mover:</strong>&nbsp;&nbsp;The engine, turbine, water wheel, or similar machine that drives an electric generator; or, for reporting purposes, a device that converts energy to electricity directly (e.g., photovoltaic solar and fuel cells).</p>
+                                             <p><strong><a name="production"></a>Production:</strong>&nbsp;&nbsp;See production terms associated with specific energy types.</p>
+                                             <p><strong><a name="profit"></a>Profit:</strong>&nbsp;&nbsp;The income remaining after all business expenses are paid.</p>
+                                             <p><strong><a name="propane"></a>Propane (C<sub>3</sub>H<sub>8</sub>):</strong>&nbsp;&nbsp;A straight-chain saturated (paraffinic) hydrocarbon extracted from natural gas or refinery gas streams, which is gaseous at standard temperature and pressure. It is a colorless gas that boils at a temperature of -44 degrees Fahrenheit. It includes all products designated in ASTM Specification D1835 and Gas Processors Association specifications for commercial (HD-5) propane.</p>
+                                             <p><strong><a name="paspa"></a>Public authority service to public authorities:</strong>&nbsp;&nbsp;Public authority service includes electricity supplied and services rendered to municipalities or divisions or agencies of State or Federal governments under special contracts, agreements, or service classifications applicable only to public authorities.</p>
+                                             <p><strong><a name="pshl"></a>Public street and highway lighting:</strong>&nbsp;&nbsp;Electricity supplied and services rendered for the purpose of lighting streets, highways, parks, and other public places; or for traffic or other signal system service, for municipalities or other divisions or agencies of State or Federal governments.</p>
+                                             <p><strong><a name="purpa"></a>Public Utility Regulatory Policies Act of 1978:</strong>&nbsp;&nbsp;The Public Utility Regulatory Policies Act of1978, passed by the U.S. Congress. This statute requires States to implement utility conservation programs and create special markets for co-generators and small producers who meet certain standards, including the requirement that States set the prices and quantities of power the utilities must buy from such facilities.</p>
+                                             <p><strong><a name="pump_hydro"></a>Pumped-storage hydroelectric plant:</strong>&nbsp;&nbsp;A plant that usually generates electric energy during peak load periods by using water previously pumped into an elevated storage reservoir during off-peak periods when excess generating capacity is available to do so. When additional generating capacity is needed, the water can be released from the reservoir through a conduit to turbine generators located in a power plant at a lower level.</p>
+                                             <p><strong><a name="purch_adj"></a>Purchased power adjustment:</strong>&nbsp;&nbsp;A clause in a rate schedule that provides for adjustments to the bill when energy from another electric system is acquired and its cost varies from a specified unit base amount.</p>
+                                             <p><strong><a name="ppshp"></a>Pure pumped-storage hydroelectric plant:</strong>&nbsp;&nbsp;A plant that produces power only from water that has previously been pumped to an upper reservoir.</p>
+                                             <p><strong><a name="qual_facil"></a>Qualifying facility (QF):</strong>&nbsp;&nbsp;A cogeneration or small power production facility that meets certain ownership, operating, and efficiency criteria established by the Federal Energy Regulatory Commission (FERC) pursuant to the Public Utility Regulatory Policies Act (PURPA).</p>
+                                             <p><strong><a name="rail_elec_service"></a>Railroad and railway electric service:</strong>&nbsp;&nbsp;Electricity supplied to railroads and interurban and street railways, for general railroad use, including the propulsion of cars or locomotives, where such electricity is supplied under separate and distinct rate schedules.</p>
+                                             <p><strong><a name="rate_base"></a>Rate base:</strong>&nbsp;&nbsp;The value of property upon which a utility is permitted to earn a specified rate of return as established by a regulatory authority. The rate base generally represents the value of property used by the utility in providing service and may be calculated by any one or a combination of the following accounting methods: fair value, prudent investment, reproduction cost, or original cost. Depending on which method is used, the rate base includes cash, working capital, materials and supplies, deductions for accumulated provisions for depreciation, contributions in aid of construction, customer advances for construction, accumulated deferred income taxes, and accumulated deferred investment tax credits. </p>
+                                             <p><strong><a name="rate_base_elec"></a>Rate base (electric):</strong>&nbsp;&nbsp;The value of property, upon which, a utility is permitted to earn a specified rate of return as established by a regulatory authority. See <a href=https://ferc.gov/industries-data/resources/public-reference-room/ferc-glossary>FERC definition</a>.</p>
+                                             <p><strong><a name="ratemak_auth"></a>Ratemaking authority:</strong>&nbsp;&nbsp;A utility commission's legal authority to fix, modify, approve, or disapprove rates as determined by the powers given the commission by a State or Federal legislature.</p>
+                                             <p><strong><a name="reactive_power"></a>Reactive power:</strong>&nbsp;&nbsp;The portion of electricity that establishes and sustains the electric and magnetic fields of alternating-current equipment.  Reactive power must be supplied to most types of magnetic equipment, such as motors and transformers. Reactive power is provided by generators, synchronous condensers, or electrostatic equipment such as capacitors and directly influences electric system voltage. It is a derived value equal to the vector difference between the apparent power and the real power. It is usually expressed as kilovolt-amperes reactive (KVAR) or megavolt-ampere reactive (MVAR).  See <a href="index.php?id=A#apparent_power">Apparent Power</a>, <a href="index.php?id=P#power">Power</a>, <a href="index.php?id=R#real_power">Real Power</a>.</p>
+                                             <p><strong><a name="real_power"></a>Real Power:</strong>&nbsp;&nbsp;The component of electric power that performs work, typically measured in kilowatts (kW) or megawatts(MW)--sometimes referred to as Active Power.  The terms "real" or "active" are often used to modify the base term "power" to differentiate it from Reactive Power and Apparent Power. See <a href="index.php?id=A#apparent_power">Apparent Power</a>, <a href="index.php?id=P#power">Power</a>, <a href="index.php?id=R#reactive_power">Reactive Power</a>.</p>
+                                             <p><strong><a name="receipts"></a>Receipts:</strong>&nbsp;&nbsp;<ul>         <li> Deliveries of fuel to an electric plant    <li> Purchases of fuel     <li> All revenues received by an exporter for the reported quantity exported     <li> Also see <a href="index.php?id=R#received">Received</a>. </ul></p>
+                                             <p><strong><a name="reg_trans_group"></a>Regional Transmission Group:</strong>&nbsp;&nbsp;A utility industry concept that the Federal Energy Regulatory Commission (FERC) embraced for the certification of voluntary groups that would be responsible for transmission planning and use on a regional basis.</p>
+                                             <p><strong><a name="regulation"></a>Regulation:</strong>&nbsp;&nbsp;The governmental function of controlling or directing economic entities through the process of rulemaking and adjudication.</p>
+                                             <p><strong><a name="rel_coord"></a>Reliability coordinator (electric):</strong>&nbsp;&nbsp;The entity that is the highest level of authority who is responsible for the reliable operation of the Bulk Electric System, has the Wide Area view of the Bulk Electric System, and has the operating tools, processes and procedures, including the authority to prevent or mitigate emergency operating situations in both next-day analysis and real-time operations.  The Reliability Coordinator has the purview that is broad enough to enable the calculation of Interconnection Reliability Operating Limits, which may be based on the operating parameters of transmission systems beyond any Transmission Operators vision. See <a href="https://www.nerc.com/pa/stand/glossary of terms/glossary_of_terms.pdf">NERC definition</a>.</p>
+                                             <p><strong><a name="reregulation"></a>Reregulation:</strong>&nbsp;&nbsp;The design and implementation of regulatory practices to be applied to the remaining regulated entities after restructuring of the vertically-integrated electric utility. The remaining regulated entities would be those that continue to exhibit characteristics of a natural monopoly, where imperfections in the market prevent the realization of more competitive results, and where, in light of other policy considerations, competitive results are unsatisfactory in one or more respects. Regulation could employ the same or different regulatory practices as those used before restructuring.</p>
+                                             <p><strong><a name="reserve_margin"></a>Reserve margin (operating):</strong>&nbsp;&nbsp;The amount of unused available capability of an electric power system (at peak load for a utility system) as a percentage of total capability.</p>
+                                             <p><strong><a name="res_census"></a>Restricted-universe census:</strong>&nbsp;&nbsp;This is the complete enumeration of data from a specifically defined subset of entities including, for example, those that exceed a given level of sales or generator nameplate capacity.</p>
+                                             <p><strong><a name="restructuring"></a>Restructuring:</strong>&nbsp;&nbsp;The process of replacing a monopoly system of electric utilities with competing sellers, allowing individual retail customers to choose their electricity supplier but still receive delivery over the power lines of the local utility. It includes the reconfiguration of the vertically-integrated electric utility.</p>
+                                             <p><strong><a name="retail_sales"></a>Retail sales (electric):</strong>&nbsp;&nbsp;Sales made directly to the customer that consumes the electricity.</p>
+                                             <p><strong><a name="retail_wheel"></a>Retail wheeling:</strong>&nbsp;&nbsp;The process of moving electric power from a point of generation across third-party-owned transmission and distribution systems to a retail customer.</p>
+                                             <p><strong><a name="revenue"></a>Revenue - (electricity):</strong>&nbsp;&nbsp;The total amount of money received by an entity from sales of its products and/or services; gains from the sales or exchanges of assets, interest, and dividends earned on investments; and other increases in the owner's equity, except those arising from capital adjustments.</p>
+                                             <p><strong><a name="right_of_way"></a>Right-of-way (electric):</strong>&nbsp;&nbsp;A corridor of land on which electric lines may be located. The Transmission Owner may own the land in fee, own an easement, or have certain franchise, prescription, or license rights to construct and maintain lines. See <a href="https://www.nerc.com/pa/stand/glossary of terms/glossary_of_terms.pdf">NERC definition</a>.</p>
+                                             <p><strong><a name="run_cap"></a>Running and quick-start capability:</strong>&nbsp;&nbsp;The net capability of generating units that carry load or have quick-start capability. In general, quick-start capability refers to generating units that can be available for load within a 30-minute period.</p>
+                                             <p><strong><a name="sales_resale_elec"></a>Sales for resale (electric):</strong>&nbsp;&nbsp;A type of wholesale sales covering energy supplied to other electric utilities, cooperatives, municipalities, and Federal and state electric agencies for resale to ultimate consumers. <a href=https://ferc.gov/industries-data/resources/public-reference-room/ferc-glossary>FERC definition</a></p>
+                                             <p><strong><a name="sched_out"></a>Scheduled outage:</strong>&nbsp;&nbsp;The shutdown of a generating unit, transmission line, or other facility for inspection or maintenance, in accordance with an advance schedule.</p>
+                                             <p><strong><a name="sched_coor"></a>Scheduling coordinators:</strong>&nbsp;&nbsp;Entities certified by the Federal Energy Regulatory Commission (FERC) that act on behalf of generators, supply aggregators (wholesale marketers), retailers, and customers to schedule the distribution of electricity.</p>
+                                             <p><strong><a name="securitization"></a>Securitization:</strong>&nbsp;&nbsp;A proposal for issuing bonds that would be used to buy down existing power contracts or other obligations. The bonds would be repaid by designating a portion of future customer bill payments. Customer bills would be lowered, since the cost of bond payments would be less than the power contract costs that would be avoided.</p>
+                                             <p><strong><a name="securitize"></a>Securitize:</strong>&nbsp;&nbsp;To aggregate contracts into one pool, which then offers shares for sale in the investment market. This strategy diversifies project risks from what they would be if each project were financed individually, thereby reducing the cost of financing.</p>
+                                             <p><strong><a name="sm_pow_prod"></a>Small power producer (SPP):</strong>&nbsp;&nbsp;Under the Public Utility Regulatory Policies Act (PURPA), a small power production facility (or small power producer) generates electricity using waste, renewable (biomass, conventional hydroelectric, wind and solar, and geothermal) energy as a primary energy source. Fossil fuels can be used, but renewable resource must provide at least 75 percent of the total energy input. (See Code of Federal Regulations, Title 18, Part 292.)</p>
+                                             <p><strong><a name="sparkspread"></a>Spark spread:</strong>&nbsp;&nbsp;A measurement of the difference between the price that a generator can obtain from selling one megawatt hour (MWh) of electricity and the cost of the natural gas needed to generate the MWh of electricity. Spark spread is a measure of potential profit for generating electricity on a particular day.<BR>
+<BR>
+A key component in the spark spread equation is the heat rate (measure of efficiency) of the generating unit. A common measure for heat rate used in the trade press is 7,000 Btu/kWh. This heat rate is broadly representative of the efficiency of newer natural gas combined-cycle power plants. (By way of comparison, a plant that has a 50% efficiency rate has a heat rate of 6,824 Btu/kWh.) The most efficient natural gas combined-cycle power plants have heat rates somewhat below the 7,000 Btu/kWh threshold; they can make money even when the implied (breakeven) heat rate is a little below 7,000 Btu/kWh. Conversely, as the level of plant efficiency decreases, the spark spread diminishes—thus, older, less efficient plants have lower spark spreads than those with a heat rate of 7,000 Btu/kWh.  </p>
+                                             <p><strong><a name="spin_res"></a>Spinning reserve:</strong>&nbsp;&nbsp;That reserve generating capacity running at a zero load and synchronized to the electric system.</p>
+                                             <p><strong><a name="spot_purch"></a>Spot purchases:</strong>&nbsp;&nbsp;A single shipment of fuel or volumes of fuel purchased for delivery within 1 year. Spot purchases are often made by a user to fulfill a certain portion of energy requirements, to meet unanticipated energy needs, or to take advantage of low-fuel prices.</p>
+                                             <p><strong><a name="stability"></a>Stability:</strong>&nbsp;&nbsp;The property of a system or element by virtue of which its output will ultimately attain a steady state. The amount of power that can be transferred from one machine to another following a disturbance. The stability of a power system is its ability to develop restoring forces equal to or greater than the disturbing forces so as to maintain a state of equilibrium.</p>
+                                             <p><strong><a name="stability"></a>Stability (electric):</strong>&nbsp;&nbsp;The ability of an electric system to maintain a state of equilibrium during normal and abnormal conditions or disturbances. <a href="https://www.nerc.com/pa/stand/glossary of terms/glossary_of_terms.pdf">NERC definition</a></p>
+                                             <p><strong><a name="standby_fac"></a>Standby facility:</strong>&nbsp;&nbsp;A facility that supports a utility system and is generally running under no-load. It is available to replace or supplement a facility normally in service.</p>
+                                             <p><strong><a name="standby_serv"></a>Standby service:</strong>&nbsp;&nbsp;Support service that is available as needed to supplement a customer, a utility system, or another utility if a schedule or an agreement authorizes the transaction. The service is not regularly used.</p>
+                                             <p><strong><a name="sepp"></a>Steam electric power plant (conventional):</strong>&nbsp;&nbsp;A plant in which the prime mover is a steam turbine. The steam used to drive the turbine is produced in a boiler where fossil fuels are burned.</p>
+                                             <p><strong><a name="stran_bene"></a>Stranded benefits:</strong>&nbsp;&nbsp;Benefits associated with regulated retail electric service which may be at risk under open market retail competition. Examples include conservation programs, fuel diversity, reliability of supply, and tax revenues based on utility revenues.</p>
+                                             <p><strong><a name="stran_costs"></a>Stranded costs:</strong>&nbsp;&nbsp;Costs incurred by a utility which may not be recoverable under market-based retail competition. Examples include undepreciated generating facilities, deferred costs, and long-term contract costs.</p>
+                                             <p><strong><a name="substation"></a>Substation:</strong>&nbsp;&nbsp;Facility equipment that switches, changes, or regulates electric voltage.</p>
+                                             <p><strong><a name="super_cont"></a>Supervisory Control and Data Acquisition (electric):</strong>&nbsp;&nbsp;A system of remote control and telemetry used to monitor and control the transmission system. <a href="https://www.nerc.com/pa/stand/glossary of terms/glossary_of_terms.pdf">NERC definition</a></p>
+                                             <p><strong><a name="switch_stat"></a>Switching station:</strong>&nbsp;&nbsp;Facility equipment used to tie together two or more electric circuits through switches. The switches are selectively arranged to permit a circuit to be disconnected or to change the electric connection between the circuits.</p>
+                                             <p><strong><a name="sys_elec"></a>System (electric):</strong>&nbsp;&nbsp;Physically connected generation, transmission, and distribution facilities operated as an integrated unit under one central management or operating supervision.</p>
+                                             <p><strong><a name="system_oper"></a>System operator (electric):</strong>&nbsp;&nbsp;An individual at a control center (Balancing Authority, Transmission Operator, Generator Operator, Reliability Coordinator) whose responsibility it is to monitor and control that electric system in real time. <a href="https://www.nerc.com/pa/stand/glossary of terms/glossary_of_terms.pdf">NERC definition</a></p>
+                                             <p><strong><a name="telemetering"></a>Telemetering (electric):</strong>&nbsp;&nbsp;The process by which measurable electrical quantities from substations and generating stations are instantaneously transmitted to the control center, and, by which, operating commands from the control center are transmitted to the substations and generating stations. <a href="https://www.nerc.com/pa/stand/glossary of terms/glossary_of_terms.pdf">NERC definition</a></p>
+                                             <p><strong><a name="terawatthour"></a>Terawatthour:</strong>&nbsp;&nbsp;One trillion watt hours.</p>
+                                             <p><strong><a name="therm_rating"></a>Thermal rating (electric):</strong>&nbsp;&nbsp;The maximum amount of electrical current that a transmission line or electrical facility can conduct over a specified time period before it sustains permanent damage by overheating or before it sags to the point that it violates public safety requirements. <a href="https://www.nerc.com/pa/stand/glossary of terms/glossary_of_terms.pdf">NERC definition</a></p>
+                                             <p><strong><a name="tie_line"></a>Tie line (electric):</strong>&nbsp;&nbsp;A circuit connecting two Balancing Authority Areas. Also, describes circuits within an individual electrical system. <a href="https://www.nerc.com/pa/stand/glossary of terms/glossary_of_terms.pdf">NERC definition</a></p>
+                                             <p><strong><a name="transformer"></a>Transformer:</strong>&nbsp;&nbsp;An electrical device for changing the voltage of alternating current.</p>
+                                             <p><strong><a name="trans_electric"></a>Transmission (electric):</strong>&nbsp;&nbsp;An interconnected group of lines and associated equipment for the movement or transfer of electric energy between points of supply and points at which it is transformed for delivery to customers or is delivered to other electric systems. <a href="https://www.nerc.com/pa/stand/glossary of terms/glossary_of_terms.pdf">NERC definition</a></p>
+                                             <p><strong><a name="transmission"></a>Transmission (electric) (verb):</strong>&nbsp;&nbsp;The movement or transfer of electric energy over an interconnected group of lines and associated equipment between points of supply and points at which it is transformed for delivery to consumers or is delivered to other electric systems. Transmission is considered to end when the energy is transformed for distribution to the consumer.</p>
+                                             <p><strong><a name="trans_constraint"></a>Transmission constraint (electric):</strong>&nbsp;&nbsp;A limitation on one or more transmission elements that may be reached during normal or contingency system operations. <a href="https://www.nerc.com/pa/stand/glossary of terms/glossary_of_terms.pdf">NERC definition</a></p>
+                                             <p><strong><a name="trans_line"></a>Transmission line (electric):</strong>&nbsp;&nbsp;A system of structures, wires, insulators and associated hardware that carry electric energy from one point to another in an electric power system.  Lines are operated at relatively high voltages varying from 69 kV up to 765 kV, and are capable of transmitting large quantities of electricity over long distances. <a href="https://www.nerc.com/pa/stand/glossary of terms/glossary_of_terms.pdf">NERC definition</a></p>
+                                             <p><strong><a name="trans_operator"></a>Transmission operator (electric):</strong>&nbsp;&nbsp;The entity responsible for the reliability of its localized transmission system, and that operates or directs the operations of the transmission facilities. <a href="https://www.nerc.com/pa/stand/glossary of terms/glossary_of_terms.pdf">NERC definition</a></p>
+                                             <p><strong><a name="trans_owner"></a>Transmission owner (electric):</strong>&nbsp;&nbsp;The entity that owns and maintains transmission facilities. <a href="https://www.nerc.com/pa/stand/glossary of terms/glossary_of_terms.pdf">NERC definition</a></p>
+                                             <p><strong><a name="trans_serv_provide"></a>Transmission Service Provider (electric):</strong>&nbsp;&nbsp;The entity that administers the transmission tariff and provides Transmission Service to Transmission Customers under applicable transmission service agreements. <a href="https://www.nerc.com/pa/stand/glossary of terms/glossary_of_terms.pdf">NERC definition</a></p>
+                                             <p><strong><a name="trans_sys"></a>Transmission system (electric):</strong>&nbsp;&nbsp;An interconnected group of electric transmission lines and associated equipment for moving or transferring electric energy in bulk between points of supply and points at which it is transformed for delivery over the distribution system lines to consumers or is delivered to other electric systems.</p>
+                                             <p><strong><a name="trans_util"></a>Transmitting utility:</strong>&nbsp;&nbsp;A regulated entity which owns and may construct and maintain wires used to transmit wholesale power. It may or may not handle the power dispatch and coordination functions. It is regulated to provide non-discriminatory connections, comparable service, and cost recovery.</p>
+                                             <p><strong><a name="turbine"></a>Turbine:</strong>&nbsp;&nbsp;A machine for generating rotary mechanical power from the energy of a stream of fluid (such as water, steam, or hot gas). Turbines convert the kinetic energy of fluids to mechanical energy through the principles of impulse and reaction, or a mixture of the two.</p>
+                                             <p><strong><a name="ult_cust"></a>Ultimate customer:</strong>&nbsp;&nbsp;A customer that purchases electricity for its own use and not for resale.</p>
+                                             <p><strong><a name="unbundling"></a>Unbundling:</strong>&nbsp;&nbsp;Separating vertically integrated monopoly functions into their component parts for the purpose of separate service offerings.</p>
+                                             <p><strong><a name="uni_sys_acc"></a>Uniform system of accounts:</strong>&nbsp;&nbsp;Prescribed financial rules and regulations established by the Federal Energy Regulatory Commission for utilities subject to its jurisdiction under the authority granted by the Federal Power Act.</p>
+                                             <p><strong><a name="uprate"></a>Uprate:</strong>&nbsp;&nbsp;An increase in available electric generating unit power capacity due to a system or equipment modification.  An uprate is typically a permanent increase in the capacity of a unit.</p>
+                                             <p><strong><a name="use_therm_out"></a>Useful thermal output:</strong>&nbsp;&nbsp;The thermal energy made available in a combined-heat-and-power system for use in any industrial or commercial process, heating or cooling application, or delivered to other end users, i.e., total thermal energy made available for processes and applications other than electrical generation.</p>
+                                             <p><strong><a name="util_dis_co"></a>Utility distribution companies:</strong>&nbsp;&nbsp;The entities that will continue to provide regulated services for the distribution of electricity to customers and serve customers who do not choose direct access. Regardless of where a consumer chooses to purchase power, the customer's current utility, also known as the utility distribution company, will deliver the power to the consumer.</p>
+                                             <p><strong><a name="vert_int"></a>Vertical integration:</strong>&nbsp;&nbsp;The combination within a firm or business enterprise of one or more stages of production or distribution. In the electric industry, it refers to the historical arrangement whereby a utility owns its own generating plants, transmission system, and distribution lines to provide all aspects of electric service.</p>
+                                             <p><strong><a name="volt_red"></a>Voltage reduction:</strong>&nbsp;&nbsp;Any intentional reduction of system voltage by 3 percent or greater for reasons of maintaining the continuity of service of the bulk electric power supply system.</p>
+                                             <p><strong><a name="v_wires_charge"></a>Volumetric wires charge:</strong>&nbsp;&nbsp;See <a href="index.php?id=Q#q_wires_charge">Quantity wires charge</a>.</p>
+                                             <p><strong><a name="waste_coal"></a>Waste coal:</strong>&nbsp;&nbsp;Usable material that is a byproduct of previous coal processing operations.  Waste coal is usually composed of mixed coal, soil, and rock (mine waste).  Most waste coal is burned as-is in unconventional fluidized-bed combustors.  For some uses, waste coal may be partially cleaned by removing some extraneous noncombustible constituents.  Examples of waste coal include fine coal, coal obtained from a refuse bank or slurry dam, anthracite culm, bituminous gob, and lignite waste.</p>
+                                             <p><strong><a name="waste_oT"></a>Waste oils and tar:</strong>&nbsp;&nbsp;Petroleum-based materials that are worthless for any purpose other than fuel use.</p>
+                                             <p><strong><a name="watt"></a>Watt (W):</strong>&nbsp;&nbsp;The unit of electrical power equal to one ampere under a pressure of one volt. A Watt is equal to 1/746 horse power.</p>
+                                             <p><strong><a name="watthour"></a>Watthour (Wh):</strong>&nbsp;&nbsp;The electrical energy unit of measure equal to one watt of power supplied to, or taken from, an electric circuit steadily for one hour.</p>
+                                             <p><strong><a name="wheel_serv"></a>Wheeling service:</strong>&nbsp;&nbsp;The movement of electricity from one system to another over transmission facilities of interconnecting systems. Wheeling service contracts can be established between two or more systems.</p>
+                                             <p><strong><a name="whole_comp"></a>Wholesale competition:</strong>&nbsp;&nbsp;A system whereby a distributor of power would have the option to buy its power from a variety of power producers, and the power producers would be able to compete to sell their power to a variety of distribution companies.</p>
+                                             <p><strong><a name="whole_pwr"></a>Wholesale power market:</strong>&nbsp;&nbsp;The purchase and sale of electricity from generators to resellers (who sell to retail customers), along with the ancillary services needed to maintain reliability and power quality at the transmission level.</p>
+                                             <p><strong><a name="whole_sales"></a>Wholesale sales:</strong>&nbsp;&nbsp;Energy supplied to other electric utilities, cooperatives, municipals, and Federal and state electric agencies for resale to ultimate consumers.</p>
+                                             <p><strong><a name="whole_trans"></a>Wholesale transmission services:</strong>&nbsp;&nbsp;The transmission of electric energy sold, or to be sold, in the wholesale electric power market.</p>
+                                             <p><strong><a name="wind_energy"></a>Wind energy:</strong>&nbsp;&nbsp;Kinetic energy present in wind motion that can be converted to mechanical energy for driving pumps, mills, and electric power generators.</p>
+                                             <p><strong><a name="wires_charge"></a>Wires charge:</strong>&nbsp;&nbsp;A broad term referring to fees levied on power suppliers or their customers for the use of the transmission or distribution wires.</p>
+               			</div>
+			<div class="primarysub-head-foot">
+				<div class="az-list">
+      <a href="index.php?id=A" id="A">A</a>
+      <a href="index.php?id=B" id="B">B</a>
+      <a href="index.php?id=C" id="C">C</a>
+      <a href="index.php?id=D" id="D">D</a>
+      <a href="index.php?id=E" id="E">E</a>
+      <a href="index.php?id=F" id="F">F</a>
+      <a href="index.php?id=G" id="G">G</a>
+      <a href="index.php?id=H" id="H">H</a>
+      <a href="index.php?id=I" id="I">I</a>
+      <a href="index.php?id=J" id="J">J</a>
+      <a href="index.php?id=K" id="K">K</a>
+      <a href="index.php?id=L" id="L">L</a>
+      <a href="index.php?id=M" id="M">M</a>
+      <a href="index.php?id=N" id="N">N</a>
+      <a href="index.php?id=O" id="O">O</a>
+      <a href="index.php?id=P" id="P">P</a>
+      <a href="index.php?id=Q" id="Q">Q</a>
+      <a href="index.php?id=R" id="R">R</a>
+      <a href="index.php?id=S" id="S">S</a>
+      <a href="index.php?id=T" id="T">T</a>
+      <a href="index.php?id=U" id="U">U</a>
+      <a href="index.php?id=V" id="V">V</a>
+      <a href="index.php?id=W" id="W">W</a>
+      <a href="index.php?id=XYZ" id="XYZ">XYZ</a>
+
+</div>			</div>
+			<div class="primary sub-section">
+				<a href="#top" class="top">Top</a>
+			</div>
+		</div>
+	</div>
+	        </div>
+    </div>
+</div>
+<footer class="footer">
+	<div class="footer-inner">
+		<div class="l-row  l-two-col-right address-bar">
+			<div class="l-col">
+				<ul class="above-address-links">
+					<li><a href="/about/">About EIA</a><span class="right-arrow-head"></span></li>
+					<li><a href="/beta/api/">Open Data</a><span class="right-arrow-head"></span></li>
+					<li><a href="/reports/legacy/">Legacy</a><span class="right-arrow-head"></span></li>
+					<li><a href="/about/contact/">Contact Us</a><span class="right-arrow-head"></span></li>
+				</ul>
+			</div>
+			<div class="l-col">
+				<div>U.S. Energy Information Administration</div>
+				<div>1000 Independence Ave., SW</div>
+				<div>Washington, DC 20585</div>
+			</div>
+		</div>
+		<div class="footer-links">
+			<!-- col 1 -->
+			<div>Policies</div>
+			<div><a href="/about/privacy_security_policy.php">Privacy/Security</a></div>
+			<div><a href="/about/copyrights_reuse.php">Copyright &amp; Reuse</a></div>
+			<div><a href="/about/accessibility.php">Accessibility</a></div>
+			<!-- col 2 -->
+			<div><a href="/about/information_quality_guidelines.php">Information Quality</a></div>
+			<div><a href="/about/foia.php">Freedom of Information Act (FOIA)</a></div>
+			<!-- col 3 -->
+			<div>Related Sites</div>
+			<div><a href="https://www.usa.gov/">usa.gov</a></div>
+			<div><a href="https://www.energy.gov/">U.S. Department of Energy</a></div>
+			<!-- col 4 -->
+			<div>Stay Connected</div>
+			<div><a href="http://facebook.com/eiagov/" target="_blank"><span class="ico-footer facebook"></span>Facebook</a></div>
+			<div><a href="http://x.com/eiagov/" target="_blank"><span class="ico-footer twitter"></span>X</a></div>
+			<!-- col 5 -->
+			<div><a href="http://youtube.com/eiagov/" target="_blank"><span class="ico-footer youtube"></span>Youtube</a></div>
+			<div><a href="http://linkedin.com/company/u-s-energy-information-administration" target="_blank"><span class="ico-footer linkedin"></span>LinkedIn</a></div>
+			<!-- col 6 -->
+			<div><a href="/tools/emailupdates/" target="_blank"><span class="ico-footer email"></span>Email Updates</a></div>
+			<div><a href="/tools/rssfeeds/" target="_blank"><span class="ico-footer rss"></span>RSS Feeds</a></div>
+		</div>
+	</div>
+</footer>
+<div class="mega-menu-overlay">
+	<div class="mega-menu">
+		<button type="button" class="close" tabindex="0"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg" class="p-dialog-header-close-icon p-icon" aria-hidden="true">
+				<path d="M8.01186 7.00933L12.27 2.75116C12.341 2.68501 12.398 2.60524 12.4375 2.51661C12.4769 2.42798 12.4982 2.3323 12.4999 2.23529C12.5016 2.13827 12.4838 2.0419 12.4474 1.95194C12.4111 1.86197 12.357 1.78024 12.2884 1.71163C12.2198 1.64302 12.138 1.58893 12.0481 1.55259C11.9581 1.51625 11.8617 1.4984 11.7647 1.50011C11.6677 1.50182 11.572 1.52306 11.4834 1.56255C11.3948 1.60204 11.315 1.65898 11.2488 1.72997L6.99067 5.98814L2.7325 1.72997C2.59553 1.60234 2.41437 1.53286 2.22718 1.53616C2.03999 1.53946 1.8614 1.61529 1.72901 1.74767C1.59663 1.88006 1.5208 2.05865 1.5175 2.24584C1.5142 2.43303 1.58368 2.61419 1.71131 2.75116L5.96948 7.00933L1.71131 11.2675C1.576 11.403 1.5 11.5866 1.5 11.7781C1.5 11.9696 1.576 12.1532 1.71131 12.2887C1.84679 12.424 2.03043 12.5 2.2219 12.5C2.41338 12.5 2.59702 12.424 2.7325 12.2887L6.99067 8.03052L11.2488 12.2887C11.3843 12.424 11.568 12.5 11.7594 12.5C11.9509 12.5 12.1346 12.424 12.27 12.2887C12.4053 12.1532 12.4813 11.9696 12.4813 11.7781C12.4813 11.5866 12.4053 11.403 12.27 11.2675L8.01186 7.00933Z" fill="currentColor"></path>
+			</svg></button>
+		<div class="topic-selectors">
+			<div class="topic-selector topic-selector-1" data-topic="topic-1" data-topic-selector="inactive">Statistics</div>
+			<div class="topic-selector topic-selector-2" data-topic="topic-2" data-topic-selector="inactive">Analysis</div>
+			<div class="topic-selector topic-selector-3" data-topic="topic-3" data-topic-selector="inactive">Tools</div>
+			<div class="topic-selector topic-selector-4" data-topic="topic-4" data-topic-selector="inactive">Education</div>
+			<div class="topic-selector topic-selector-5" data-topic="topic-5" data-topic-selector="inactive">News</div>
+		</div>
+		<div class="topics">
+			<div class="topic topic-1" data-topic-panel="inactive">
+				<div class="column">
+					<div class="petroleum">
+						<span class="ico-menu petroleum-icon"></span>
+						<span>
+							<h3>
+								<a href="/petroleum/" title="Petroleum & Other Liquids">Petroleum &amp; Other Liquids</a>
+							</h3>
+							<p>Crude oil, gasoline, heating oil, diesel, propane, and other liquids including biofuels and natural gas liquids.</p>
+						</span>
+					</div>
+					<div class="natural-gas">
+						<span class="ico-menu natural-gas-icon"></span>
+						<span>
+							<h3>
+								<a href="/naturalgas/" title="Natural Gas">Natural Gas</a>
+							</h3>
+							<p>Exploration and reserves, storage, imports and exports, production, prices, sales.</p>
+						</span>
+					</div>
+
+					<div class="electricity">
+						<span class="ico-menu electricity-icon"></span>
+						<span>
+							<h3>
+								<a href="/electricity/" title="Electricity">Electricity</a>
+							</h3>
+							<p>Sales, revenue and prices, power plants, fuel use, stocks, generation, trade, demand &amp; emissions.</p>
+						</span>
+					</div>
+					<div class="coal">
+						<span class="ico-menu coal-icon"></span>
+						<span>
+							<h3>
+								<a href="/coal/" title="Coal">Coal</a>
+							</h3>
+							<p>Reserves, production, prices, employment and productivity, distribution, stocks, imports and exports.</p>
+						</span>
+					</div>
+					<div class="nuclear">
+						<span class="ico-menu nuclear-icon"></span>
+						<span>
+							<h3>
+								<a href="/nuclear/" title="Nuclear & Uranium">Nuclear &amp; Uranium</a>
+							</h3>
+							<p>Uranium fuel, nuclear reactors, generation, spent fuel.</p>
+						</span>
+					</div>
+
+					<div class="renewable">
+						<span class="ico-menu renewable-icon"></span>
+						<span>
+							<h3>
+								<a href="/renewable/" title="Renewable & Alternative Fuels">Renewable &amp; Alternative Fuels</a>
+							</h3>
+							<p>Includes hydropower, solar, wind, geothermal, biomass and ethanol.</p>
+						</span>
+					</div>
+
+					<div class="survey-forms">
+						<span class="ico-menu survey-forms-icon"></span>
+						<span>
+							<h3>
+								<a href="/survey/" title="EIA Survey Forms">EIA Survey Forms</a>
+							</h3>
+							<p>Forms EIA uses to collect energy data including descriptions, links to survey instructions, and additional information.</p>
+													</span>
+					</div>
+
+				</div>
+				<div class="column">
+
+					<div class="total-energy">
+						<span class="ico-menu total-energy-icon"></span>
+						<span>
+							<h3>
+								<a href="/totalenergy/" title="Total Energy">Total Energy</a>
+							</h3>
+							<p>Comprehensive data summaries, comparisons, analysis, and projections integrated across all energy sources.</p>
+							<ul>
+								<li>
+									<a href="/totalenergy/data/monthly/" title="Monthly Energy Review">Monthly Energy Review</a>
+								</li>
+								<!--li>
+										<a href="/totalenergy/data/annual/" title="Annual Energy Review">Annual Energy Review</a>
+									</li-->
+							</ul>
+						</span>
+					</div>
+
+					<div class="consumption">
+						<span class="ico-menu consumption-icon"></span>
+						<span>
+							<h3>
+								<a href="/consumption/" title="Consumption & Efficiency">Consumption &amp; Efficiency</a>
+							</h3>
+							<p>Energy use in homes, commercial buildings, manufacturing, and transportation.</p>
+							<ul>
+								<li>
+									<a href="/consumption/residential/" title="Residential Energy Consumption Survey (RECS)">Residential Energy Consumption Survey (RECS)</a>
+								</li>
+								<li>
+									<a href="/consumption/commercial/" title="Commercial Buildings Energy Consumption Survey (CBECS)">Commercial Buildings Energy Consumption Survey (CBECS)</a>
+								</li>
+								<li>
+									<a href="/consumption/manufacturing/" title="Manufacturing Energy Consumption Survey (MECS)">Manufacturing Energy Consumption Survey (MECS)</a>
+								</li>
+							</ul>
+						</span>
+					</div>
+
+					<div class="states">
+						<span class="ico-menu states-icon"></span>
+						<span>
+							<h3>
+								<a href="/states/" title="U.S. States">U.S. States</a>
+							</h3>
+							<p>State energy information, including overviews, rankings, data, and analyses.</p>
+							<!--ul>
+									<li>
+										<a href="/state/seds/" title="State Energy Data System (SEDS)">State Energy Data System (SEDS)</a>
+									</li>
+								</ul-->
+						</span>
+					</div>
+					<div class="international">
+						<span class="ico-menu international-icon"></span>
+						<span>
+							<h3>
+								<a href="/international/" title="International">International</a>
+							</h3>
+							<p>International energy information, including overviews, rankings, data, and analyses.</p>
+							<!--ul>
+									<li>
+										<a href="/international/data/browser/" title="International Energy Statistics">International Energy Statistics</a>
+									</li>
+								</ul-->
+						</span>
+					</div>
+
+					<div class="environment">
+						<span class="ico-menu environment-icon"></span>
+						<span>
+							<h3>
+								<a href="/environment/" title="Environment">Environment</a>
+							</h3>
+							<p>Greenhouse gas data, voluntary reporting, electric power plant emissions.</p>
+							<ul>
+								<li><a href="/environment/emissions/carbon/" title="U.S. Energy-Related Carbon Dioxide Emissions">U.S. Energy-Related Carbon Dioxide Emissions</a></li>
+								<!-- li><a href="/environment/emissions/state/analysis/" title="Energy-Related Carbon Dioxide Emissions at the State Level, 2005-2016">Energy-Related Carbon Dioxide Emissions at the State Level, 2005-2016</a></li -->
+								<li><a href="/environment/emissions/state/" title="Energy-Related Carbon Dioxide Emissions at the State Level">Energy-Related Carbon Dioxide Emissions at the State Level</a></li>
+							</ul>
+						</span>
+					</div>
+				</div>
+			</div>
+
+			<div class="topic topic-2" data-topic-panel="inactive">
+				<div class="column">
+					<div>
+						<span class="ico-menu analysis-projections-icon"></span>
+						<span>
+							<h3>
+								<a href="/analysis/" title="Analysis">Analysis and Projections</a>
+							</h3>
+							<p>Monthly and yearly energy forecasts, analysis of energy topics, financial analysis, congressional reports.</p>
+							<ul>
+								<li>
+									<a href="/outlooks/steo/" title="Short-Term Energy Outlook">Short-Term Energy Outlook</a>
+								</li>
+								<li>
+									<a href="/outlooks/aeo/" title="Annual Energy Outlook">Annual Energy Outlook</a>
+								</li>
+							</ul>
+						</span>
+					</div>
+
+					<div>
+						<span class="ico-menu markets-finance-icon"></span>
+						<span>
+							<h3>
+								<!--Special Reports-->
+								<a href="/reports/#T138" title="Special Reports">Special Reports</a>
+							</h3>
+							<p>Special market analysis and/or data requests.</p>
+							<ul>
+								<li>
+									<a href="/analysis/requests/residential/utility/" title="Residential Utility Disconnections Report">EIA-112 Residential Utility Disconnections</a>
+								</li>
+								<li>
+									<a href="/international/analysis/special-topics/SHIP_Act" title="SHIP Act">SHIP Act</a>
+								</li>
+								<li>
+									<a href="/finance/markets/crudeoil/" title="Energy & Financial Markets: What Drives Crude Oil Prices?">Energy &amp; Financial Markets: What Drives Crude Oil Prices?</a>
+								</li>
+							</ul>
+						</span>
+					</div>
+				</div>
+
+				<div class="column">
+					<div class="international">
+						<span class="ico-menu international-icon"></span>
+						<span>
+							<h3>
+								<a href="/international/" title="International">International</a>
+							</h3>
+							<p>International energy analyses.</p>
+							<ul>
+								<li>
+									<a href="/international/analysis/world" title="Regional Analysis Briefs">Regional Analysis Briefs</a>
+								</li>
+								<li>
+									<a href="/international/analysis/world" title="Country Analysis Briefs">Country Analysis Briefs</a>
+								</li>
+								<li>
+									<a href="/international/analysis/special-topics/World_Oil_Transit_Chokepoints" title="World Oil Transit Chokepoints">World Oil Transit Chokepoints</a>
+								</li>
+								<li>
+									<a href="/international/analysis/special-topics/OPEC_Revenues_Fact_Sheet" title="OPEC Revenue">OPEC Revenue</a>
+								</li>
+
+								<li>
+									<a href="/outlooks/steo/report/energysecurity/article.php" title="Global Energy Security data">Global Energy Security Data</a>
+								</li>
+
+							</ul>
+						</span>
+					</div>
+				</div>
+			</div>
+			<div class="topic topic-3" data-topic-panel="inactive">
+				<div class="column">
+					<!--div class="eia-glossary">
+									<span class="ico-menu eia-glossary-icon"></span>
+									<span>
+										<h3>
+											<a href="/tools/glossary/" title="Glossary">Glossary</a>
+										</h3>
+										<div class="form-wrapper">
+    <form action="/tools/glossary/index.php" method="post" name="frmGlossary">
+        <input class="fancy-search-box" name="glossary" placeholder="Search the glossary" onfocus="this.placeholder=''" onblur="this.placeholder='Search the glossary'"
+            type="text" />
+        <button class="search-submit"></button>
+    </form>
+</div>								</div-->
+					<div class="data-tools-model">
+						<span class="ico-menu data-tools-model-icon"></span>
+						<span>
+							<h3>
+								<a href="/tools/" title="Data Tools, Apps, & Maps">Data Tools, Apps, &amp; Maps</a>
+							</h3>
+							<p>Tools to customize searches, view specific data sets, study detailed documentation, and access time-series data.</p>
+						</span>
+					</div>
+					<div class="open-data">
+						<span class="ico-menu open-data-icon"></span>
+						<span>
+							<h3>
+								<a href="/opendata/" title="Open Data">Open Data</a>
+							</h3>
+							<p>EIA's free and open data available as API, Excel add-in, bulk files, and widgets</p>
+						</span>
+					</div>
+					<div class="beta">
+						<span class="ico-menu beta-icon"></span>
+						<span>
+							<h3>
+								<a href="/beta" title="EIA Beta">EIA Beta</a>
+							</h3>
+							<p>Come test out some of the products still in development and let us know what you think!</p>
+						</span>
+					</div>
+					<div class="open-source-code">
+						<span class="ico-menu open-source-code-icon"></span>
+						<span>
+							<h3>
+								<a href="/tools/open-source-code/" title="Open Source Code">Open Source Code</a>
+							</h3>
+							<p>EIA's open source code, available on GitHub.</p>
+						</span>
+					</div>
+				</div>
+				<div class="column">
+					<div class="reports">
+						<span class="ico-menu reports-icon"></span>
+						<span>
+							<h3>
+								<a href="/reports/" title="All Reports & Products">All Reports &amp; Products</a>
+							</h3>
+							<div id="header-tag-search" class="reports-publication-search form-wrapper">
+	<form id="header-bookshelf-search-form">
+		<input type="text" class="fancy-search-box" value="" tabindex="-1" placeholder="Enter tags. Tags should be separated with the + character" onfocus="this.placeholder=''" onblur="this.placeholder='Enter tags. Tags should be separated with the + character'" />
+		<button class="search-submit" id="goBtn"></button>
+		<div id="header-tags-search" class="tags-search">
+			<ul class="bookshelftags"></ul>
+		</div>
+	</form>
+</div>
+
+
+
+
+
+						</span>
+					</div>
+					<!--div class="survey-forms">
+									<span class="ico-menu survey-forms-icon"></span>
+									<span>
+										<h3>
+											<a href="/survey/" title="EIA Survey Forms">EIA Survey Forms</a>
+										</h3>
+										<p>Forms EIA uses to collect energy data including descriptions, links to survey instructions, and additional information.</p>
+																			</span>
+								</div-->
+					<div class="email-complex">
+						<span class="ico-menu email-complex-icon"></span>
+						<span>
+							<h3>
+								<a href="/tools/emailupdates/" title="Email Updates">Email Updates</a>
+							</h3>
+							<p>Sign up for email subscriptions to receive messages about specific EIA products</p>
+						</span>
+					</div>
+					<div class="rss-complex">
+						<span class="ico-menu rss-complex-icon"></span>
+						<span>
+							<h3>
+								<a href="/tools/rssfeeds/" title="RSS Feeds">RSS Feeds</a>
+							</h3>
+							<p>Subscribe to feeds for updates on EIA products including Today in Energy and What's New.</p>
+						</span>
+					</div>
+					<div class="follow-us">
+						<span class="ico-menu follow-us-icon"></span>
+						<span>
+							<h3>Follow us. . .</h3>
+							<p>
+								<a href="http://facebook.com/eiagov/" title="facebook" target="_blank">
+									<span class="ico-menu facebook"></span>
+								</a>
+								<a href="http://x.com/eiagov/" title="twitter" target="_blank">
+									<span class="ico-menu twitter"></span>
+								</a>
+								<a href="http://youtube.com/eiagov/" title="youtube" target="_blank">
+									<span class="ico-menu youtube"></span>
+								</a>
+								<!--a href="https://www.flickr.com/photos/eiagov/" title="flickr">
+                                            <span class="ico-menu flickr"></span>
+                                        </a-->
+								<a href="https://www.linkedin.com/company/u-s-energy-information-administration" title="linkedin">
+									<span class="ico-menu linkedin"></span>
+								</a>
+							</p>
+						</span>
+
+					</div>
+				</div>
+				<div class="a-z-bottom" style="--d: 280ms;">
+	<div class="nav-menu a-z-index">
+		<span class="ico-menu a-z-index-icon"></span>
+		<span>
+			<h3>
+				<a href="/tools/a-z/" title="A-Z Index">A-Z Index</a>
+			</h3>
+			<div class="a-z-list">
+				<a href="/tools/a-z/index.php?id=a" title="A">A</a> |
+				<a href="/tools/a-z/index.php?id=b" title="B">B</a> |
+				<a href="/tools/a-z/index.php?id=c" title="C">C</a> |
+				<a href="/tools/a-z/index.php?id=d" title="D">D</a> |
+				<a href="/tools/a-z/index.php?id=e" title="E">E</a> |
+				<a href="/tools/a-z/index.php?id=f" title="F">F</a> |
+				<a href="/tools/a-z/index.php?id=g" title="G">G</a> |
+				<a href="/tools/a-z/index.php?id=h" title="H">H</a> |
+				<a href="/tools/a-z/index.php?id=i" title="I">I</a> |
+				<a href="/tools/a-z/index.php?id=j" title="J">J</a> |
+				<a href="/tools/a-z/index.php?id=k" title="K">K</a> |
+				<a href="/tools/a-z/index.php?id=l" title="L">L</a> |
+				<a href="/tools/a-z/index.php?id=m" title="M">M</a> |
+				<a href="/tools/a-z/index.php?id=n" title="N">N</a> |
+				<a href="/tools/a-z/index.php?id=o" title="O">O</a> |
+				<a href="/tools/a-z/index.php?id=p" title="P">P</a> |
+				<a href="/tools/a-z/index.php?id=q" title="Q">Q</a> |
+				<a href="/tools/a-z/index.php?id=r" title="R">R</a> |
+				<a href="/tools/a-z/index.php?id=s" title="S">S</a> |
+				<a href="/tools/a-z/index.php?id=t" title="T">T</a> |
+				<a href="/tools/a-z/index.php?id=u" title="U">U</a> |
+				<a href="/tools/a-z/index.php?id=v" title="V">V</a> |
+				<a href="/tools/a-z/index.php?id=w" title="W">W</a> |
+				<a href="/tools/a-z/index.php?id=xyz" title="XYZ">XYZ</a>
+			</div>
+		</span> 
+	</div>
+</div>			</div>
+			<div class="topic topic-4" data-topic-panel="inactive">
+				<div class="column">
+					<!--div class="today-in-energy">
+									<span class="ico-menu today-in-energy-icon"></span>
+									<span>
+										<h3>
+											<a href="/todayinenergy/" title="Today in Energy">Today in Energy</a>
+										</h3>
+										<p>Short, timely articles with graphics on energy, facts, issues, and trends.</p>
+									</span>
+								</div-->
+					<div>
+						<span class="ico-menu energy-explained-icon"></span>
+						<span style="width: 100%;">
+							<h3>
+								<a href="/energyexplained/" title="Energy Explained">Energy Explained</a>
+							</h3>
+							<div class="temporary-class">
+								<ul class="energy-explained-list left">
+									<li>
+										<a href="/energyexplained/what-is-energy/" title="What is Energy?">What is Energy?</a>
+									</li>
+									<li>
+										<a href="/energyexplained/units-and-calculators/" title="Units & Calculators">Units &amp; Calculators</a>
+									</li>
+									<li>
+										<a href="/energyexplained/us-energy-facts/" title="U.S. Energy Facts">U.S. Energy Facts</a>
+									</li>
+									<li>
+										<a href="/energyexplained/use-of-energy/" title="Use of Energy">Use of Energy</a>
+									</li>
+									<li>
+										<a href="/energyexplained/energy-and-the-environment/" title="Energy & Environment">Energy &amp; Environment</a>
+									</li>
+									<li>
+										<a href="/energyexplained/oil-and-petroleum-products/" title="Petroleum">Petroleum</a>
+									</li>
+									<li>
+										<a href="/energyexplained/hydrocarbon-gas-liquids/" title="Hydrocarbon Gas Liquids">Hydrocarbon Gas Liquids</a>
+									</li>
+									<li>
+										<a href="/energyexplained/natural-gas/" title="Natural Gas">Natural Gas</a>
+									</li>
+								</ul>
+								<ul class="energy-explained-list right">
+									<li>
+										<a href="/energyexplained/coal/" title="Coal">Coal</a>
+									</li>
+									<li>
+										<a href="/energyexplained/nuclear/" title="Nuclear">Nuclear</a>
+									</li>
+									<li>
+										<a href="/energyexplained/electricity/" title="Electricity">Electricity</a>
+									</li>
+									<li>
+										<a href="/energyexplained/hydrogen/" title="Hydrogen">Hydrogen</a>
+									</li>
+									<li>
+										<a href="/energyexplained/hydropower/" title="Hydropower">Hydropower</a>
+									</li>
+									<li>
+										<a href="/energyexplained/biofuels/" title="Biofuels">Biofuels</a>
+									</li>
+									<li>
+										<a href="/energyexplained/biomass/" title="Biomass">Biomass</a>
+									</li>
+									<li>
+										<a href="/energyexplained/wind/" title="Wind">Wind</a>
+									</li>
+									<li>
+										<a href="/energyexplained/geothermal/" title="Geothermal">Geothermal</a>
+									</li>
+									<li>
+										<a href="/energyexplained/solar/" title="Solar">Solar</a>
+									</li>
+								</ul>
+							</div>
+						</span>
+					</div>
+					<div class="teachers">
+						<span class="ico-menu teachers-icon"></span>
+						<span>
+							<h3>
+								<a href="/kids/energy.php?page=6" title="For Teachers">For Teachers</a>
+							</h3>
+							<p>Lesson plans, science fair experiments, field trips, teacher guide, and career corner.</p>
+						</span>
+					</div>
+				</div>
+				<div class="column">
+					<div class="eia-glossary">
+						<span class="ico-menu eia-glossary-icon"></span>
+						<span>
+							<h3>
+								<a href="/tools/glossary/" title="Glossary">Glossary</a>
+							</h3>
+							<div class="form-wrapper">
+    <form action="/tools/glossary/index.php" method="post" name="frmGlossary">
+        <input class="fancy-search-box" name="glossary" placeholder="Search the glossary" onfocus="this.placeholder=''" onblur="this.placeholder='Search the glossary'"
+            type="text" />
+        <button class="search-submit"></button>
+    </form>
+</div>						</span>
+					</div>
+					<div>
+						<span class="ico-menu faq-icon"></span>
+						<span style="width: 100%">
+							<h3>
+								<a href="/tools/faqs/" title="FAQs">FAQs</a>
+							</h3>
+							<div class="temporary-class">
+								<ul class="faq-list left">
+									<li>
+										<a href="/tools/faqs/#coal" title="Coal">Coal</a>
+									</li>
+									<li>
+										<a href="/tools/faqs/#conversion equivalents" title="Conversion & Equivalents">Conversion &amp; Equivalents</a>
+									</li>
+									<li>
+										<a href="/tools/faqs/index.php#oil/petroleum" title="Oil/Petroleum">Oil/Petroleum</a>
+									</li>
+									<li>
+										<a href="/tools/faqs/#diesel" title="Diesel">Diesel</a>
+									</li>
+									<li>
+										<a href="/tools/faqs/#electricity" title="Electricity">Electricity</a>
+									</li>
+									<li>
+										<a href="/tools/faqs/#environment" title="Environment">Environment</a>
+									</li>
+								</ul>
+								<ul class="faq-list right">
+									<li>
+										<a href="/tools/faqs/index.php#gasoline" title="Gasoline">Gasoline</a>
+									</li>
+									<li>
+										<a href="/tools/faqs/index.php#generalenergy" title="General Energy">General Energy</a>
+									</li>
+									<li>
+										<a href="/tools/faqs/index.php#naturalgas" title="Natural Gas">Natural Gas</a>
+									</li>
+									<li>
+										<a href="/tools/faqs/index.php#nuclear" title="Nuclear">Nuclear</a>
+									</li>
+									<li>
+										<a href="/tools/faqs/index.php#prices" title="Prices">Prices</a>
+									</li>
+									<li>
+										<a href="/tools/faqs/index.php#renewables" title="Renewables">Renewables</a>
+									</li>
+								</ul>
+							</div>
+						</span>
+					</div>
+					<div class="energy-kids">
+						<a href="/kids/" class="energy-kids" title="energy kids">
+							<svg id="nav-kids" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 431.38 105.45">
+								<polygon points="410.24 96.12 9.24 96.12 27.24 80.12 428.24 80.12 410.24 96.12" fill="#e4f6ff" />
+								<image width="373" height="332" transform="translate(176.25 11.28) scale(0.24)" xlink:href="/global/images/energy-kids/energy-ant.png" />
+								<path d="M46.38,74.79H35.65a0.59,0.59,0,0,0-.71.62,3.67,3.67,0,0,0,1.61,2.79A5.37,5.37,0,0,0,40,79.51a8.12,8.12,0,0,0,2.43-.42,7.89,7.89,0,0,0,2.2-1,2.41,2.41,0,0,1,1.23-.55,1.55,1.55,0,0,1,1.16.73,2.42,2.42,0,0,1,.57,1.51q0,1.64-2.05,3.17a13.59,13.59,0,0,1-8.37,2.71,11.89,11.89,0,0,1-8-2.78,11.4,11.4,0,0,1-2.6-3.31,11.57,11.57,0,0,1-1.35-5.43,11.08,11.08,0,0,1,2.33-6.89,12.23,12.23,0,0,1,5.11-3.95,12.84,12.84,0,0,1,5-1,11.31,11.31,0,0,1,7.37,2.46,9.85,9.85,0,0,1,2.46,2.92,7.64,7.64,0,0,1,1.07,3.74A4.38,4.38,0,0,1,48,73.84,1.84,1.84,0,0,1,46.38,74.79ZM36.25,70.52h2.3A1.24,1.24,0,0,0,40,69.18a2.86,2.86,0,0,0-.71-2,2.38,2.38,0,0,0-1.85-.78,2.35,2.35,0,0,0-2,1,3.18,3.18,0,0,0-.68,1.89,1.19,1.19,0,0,0,.33,1A1.84,1.84,0,0,0,36.25,70.52Z" class="hello" fill="@{fill-color}" />
+								<path d="M77.72,70.71l0.32,8a3.25,3.25,0,0,0,.29,1.35,11.51,11.51,0,0,0,1.4,1.67,1.44,1.44,0,0,1,.34,1,2.18,2.18,0,0,1-1.8,2.1,23.53,23.53,0,0,1-6.43.59,12.66,12.66,0,0,1-4.45-.55A1.92,1.92,0,0,1,66,83.07a1.3,1.3,0,0,1,.14-0.67,11.94,11.94,0,0,1,.91-1.06q0.91-1,.91-6.39a11.21,11.21,0,0,0-.73-4.65A2.66,2.66,0,0,0,63,70.07a7.73,7.73,0,0,0-.57,3.56v4.52A6.68,6.68,0,0,0,62.59,80a11.28,11.28,0,0,0,1.13,1.94,1.76,1.76,0,0,1,.25.94q0,1.35-1.87,2a19.52,19.52,0,0,1-5.84.64q-6.34,0-6.34-2.62a1.48,1.48,0,0,1,.2-0.83A4.15,4.15,0,0,1,51,81.22a1.89,1.89,0,0,0,.75-1,17.71,17.71,0,0,0,.3-2.75q0.16-2.6.16-5.45A5.59,5.59,0,0,0,52,70a3.76,3.76,0,0,0-1.38-1.2,1.71,1.71,0,0,1-.18-3,15,15,0,0,1,3.28-1.47q2.19-.78,4.22-1.31a13.33,13.33,0,0,1,2.78-.54,1.52,1.52,0,0,1,1.15.5,1.69,1.69,0,0,1,.47,1.19s0,0.24,0,.57a2.6,2.6,0,0,0,0,.32,0.9,0.9,0,0,0,.91,1.09,1.63,1.63,0,0,0,1.16-.87,6.51,6.51,0,0,1,5.7-2.83A8.1,8.1,0,0,1,75,63.93a5.79,5.79,0,0,1,2,2.52A14.08,14.08,0,0,1,77.72,70.71Z" class="hello" fill="@{fill-color}" />
+								<path d="M100.89,74.79H90.17a0.59,0.59,0,0,0-.71.62,3.66,3.66,0,0,0,1.61,2.79,5.37,5.37,0,0,0,3.46,1.31,8.11,8.11,0,0,0,2.43-.42,7.9,7.9,0,0,0,2.2-1,2.41,2.41,0,0,1,1.23-.55,1.55,1.55,0,0,1,1.16.73,2.42,2.42,0,0,1,.57,1.51q0,1.64-2.05,3.17a13.59,13.59,0,0,1-8.37,2.71,11.89,11.89,0,0,1-8-2.78,11.4,11.4,0,0,1-2.6-3.31,11.57,11.57,0,0,1-1.35-5.43A11.09,11.09,0,0,1,82,67.22a12.23,12.23,0,0,1,5.11-3.95,12.84,12.84,0,0,1,5-1,11.31,11.31,0,0,1,7.37,2.46A9.86,9.86,0,0,1,102,67.67a7.64,7.64,0,0,1,1.07,3.74,4.38,4.38,0,0,1-.62,2.43A1.84,1.84,0,0,1,100.89,74.79ZM90.76,70.52h2.3a1.24,1.24,0,0,0,1.46-1.35,2.86,2.86,0,0,0-.71-2A2.38,2.38,0,0,0,92,66.4a2.35,2.35,0,0,0-2,1,3.18,3.18,0,0,0-.68,1.89,1.19,1.19,0,0,0,.33,1A1.84,1.84,0,0,0,90.76,70.52Z" class="hello" fill="@{fill-color}" />
+								<path d="M114.3,62.43a2,2,0,0,1,1.47.34,6.11,6.11,0,0,1,.47,2.19q0.11,1,.71,1a1.12,1.12,0,0,0,.87-0.66,5.48,5.48,0,0,1,4.77-2.85A4.56,4.56,0,0,1,126,63.8a5.13,5.13,0,0,1,1,1.7,5.07,5.07,0,0,1-.09,4.2,5.52,5.52,0,0,1-1.3,1.86,5,5,0,0,1-3.58,1.39,4.19,4.19,0,0,1-2-.41A9.85,9.85,0,0,1,118,70.87a1.33,1.33,0,0,0-.89-0.48,0.83,0.83,0,0,0-.83.72,14.54,14.54,0,0,0-.19,3,28.58,28.58,0,0,0,.25,4.7,1.86,1.86,0,0,0,.44.95,3.4,3.4,0,0,0,1.22.54q2.05,0.62,2.05,2.14a2.29,2.29,0,0,1-.66,1.63,3.26,3.26,0,0,1-1.76.93,33.88,33.88,0,0,1-6.43.46,20.29,20.29,0,0,1-6.14-.71,2.31,2.31,0,0,1-1.87-2.21,2.61,2.61,0,0,1,1.37-2.12,3.44,3.44,0,0,0,.91-0.79,2.23,2.23,0,0,0,.34-1,52.81,52.81,0,0,0,.36-7.69,3.45,3.45,0,0,0-.23-1.47,1.65,1.65,0,0,0-.91-0.72,2.07,2.07,0,0,1-1.62-1.85,2.28,2.28,0,0,1,1.12-1.88,13.63,13.63,0,0,1,3.74-1.56A22.22,22.22,0,0,1,114.3,62.43Z" class="hello" fill="@{fill-color}" />
+								<path d="M151.94,61.06a1.22,1.22,0,0,1,1,.65,2.67,2.67,0,0,1,.43,1.52,4.93,4.93,0,0,1-.58,2.12,5.87,5.87,0,0,1-1.4,1.89,1.23,1.23,0,0,0-.52.73s0,0.23,0,.55a6.17,6.17,0,0,1,.07.87,6.24,6.24,0,0,1-1.82,4.56,11.09,11.09,0,0,1-4.23,2.55,17,17,0,0,1-5.69.91,11.94,11.94,0,0,1-1.48-.09,8.58,8.58,0,0,0-.91-0.07,1.07,1.07,0,0,0-1.21,1.21,1.36,1.36,0,0,0,.79,1.22,4.35,4.35,0,0,0,2.13.44,21,21,0,0,0,2.69-.25,44.23,44.23,0,0,1,5.52-.52,8.15,8.15,0,0,1,4.17.89,5,5,0,0,1,1.88,1.92,5.29,5.29,0,0,1,.7,2.65,7.2,7.2,0,0,1-1.69,4.47,11.75,11.75,0,0,1-5.91,3.79,23.67,23.67,0,0,1-7.07,1,18.65,18.65,0,0,1-8.21-1.55,6.32,6.32,0,0,1-2.33-1.92,4.12,4.12,0,0,1-.87-2.46,2.94,2.94,0,0,1,.49-1.64,2.75,2.75,0,0,1,1.24-1.07,0.86,0.86,0,0,0,.68-0.59,1.32,1.32,0,0,0-.57-0.73,4.24,4.24,0,0,1-1.82-3.17,3.77,3.77,0,0,1,.88-2.26,6,6,0,0,1,2.18-1.8,0.78,0.78,0,0,0,.55-0.55,1.78,1.78,0,0,0-.68-1A6.69,6.69,0,0,1,128,70.25a5.6,5.6,0,0,1,.83-2.92A7.4,7.4,0,0,1,131.18,65a14.59,14.59,0,0,1,8.14-2.4,19.62,19.62,0,0,1,4,.46,17.78,17.78,0,0,0,2.85.41,7.93,7.93,0,0,0,4.95-2A1.65,1.65,0,0,1,151.94,61.06ZM134.58,86.54a0.55,0.55,0,0,0-.57.66,2.47,2.47,0,0,0,1.46,2.18,7.59,7.59,0,0,0,3.79.83,8.42,8.42,0,0,0,3.5-.59A1.84,1.84,0,0,0,144,88a1.22,1.22,0,0,0-.48-1,1.78,1.78,0,0,0-1.19-.4,8.56,8.56,0,0,0-1,.09,18.07,18.07,0,0,1-2.85.21,21.14,21.14,0,0,1-2.24-.11,9.9,9.9,0,0,1-1.3-.18A1.92,1.92,0,0,0,134.58,86.54Zm5-20.76a2.24,2.24,0,0,0-1.84.87A3.57,3.57,0,0,0,137,69a8.77,8.77,0,0,0,.75,3.95,2.25,2.25,0,0,0,2,1.48,2.28,2.28,0,0,0,1.92-.93,4,4,0,0,0,.71-2.47,8,8,0,0,0-.74-3.8A2.39,2.39,0,0,0,139.55,65.78Z" class="hello" fill="@{fill-color}" />
+								<path d="M176.32,73.51l-3,8.28a32,32,0,0,1-2.25,5,14.76,14.76,0,0,1-2.57,3.32A10,10,0,0,1,161.36,93a8.17,8.17,0,0,1-5.47-1.78,4.37,4.37,0,0,1-1.62-3.49,4.14,4.14,0,0,1,1.13-3,3.66,3.66,0,0,1,2.77-1.2,3.42,3.42,0,0,1,2.65,1.09,3.08,3.08,0,0,1,.64.89,14.93,14.93,0,0,1,.48,1.71,1.13,1.13,0,0,0,1.14,1,1.45,1.45,0,0,0,1.19-.62,2.41,2.41,0,0,0,.48-1.53,10.09,10.09,0,0,0-1.19-3.58L158,70.82a10.66,10.66,0,0,0-1.3-2.28,6.69,6.69,0,0,0-1.92-1.12A1.67,1.67,0,0,1,154,66.7a2,2,0,0,1-.33-1q0-2,4-2.76a35.27,35.27,0,0,1,6.14-.48,11.59,11.59,0,0,1,3.81.5,2.35,2.35,0,0,1,1.87,2.26,2.53,2.53,0,0,1-.52,1.35,2.38,2.38,0,0,0-.5,1.3,3,3,0,0,0,.24,1.14,22,22,0,0,0,1,2q0.87,1.6,1.53,1.6t1.46-1.4a5.71,5.71,0,0,0,.75-2.7,2.53,2.53,0,0,0-.57-1.71A3,3,0,0,1,172.1,65a2.13,2.13,0,0,1,1.55-1.86,10.32,10.32,0,0,1,4.15-.69q4.84,0,4.84,2.33a1.89,1.89,0,0,1-.49,1.36,4.71,4.71,0,0,1-1.79,1,3.51,3.51,0,0,0-1.73,1.37A26.91,26.91,0,0,0,176.32,73.51Z" class="hello" fill="@{fill-color}" />
+								<path d="M296.3,54.3l-3.09,3a4.41,4.41,0,0,0-1.71,2.95,3,3,0,0,0,.39,1.44,12.36,12.36,0,0,0,1.46,2l10.81,12.51a20.77,20.77,0,0,0,2,2.12,7.41,7.41,0,0,0,1.65.94A5.66,5.66,0,0,1,310,80.68a3.27,3.27,0,0,1,.65,2.11q0,3.06-4.36,3.06h-11a2.88,2.88,0,0,1-1.78-.49,13.49,13.49,0,0,1-2.07-2.43,83.32,83.32,0,0,0-6-7.11,29.49,29.49,0,0,0-2.27-2.27,2,2,0,0,0-1.2-.53q-1.68,0-1.68,3.15,0,2.57,1.1,3.55l0.92,0.64A3,3,0,0,1,284,82.88q0,1.91-2.54,2.73a30.93,30.93,0,0,1-8.55.82,34.25,34.25,0,0,1-7.8-.64,3.32,3.32,0,0,1-1.69-1.05,2.59,2.59,0,0,1-.65-1.72,3.13,3.13,0,0,1,1.73-2.63,3.27,3.27,0,0,0,1.11-1.14,8.16,8.16,0,0,0,.62-2.09,63.23,63.23,0,0,0,.58-10.05,74.21,74.21,0,0,0-.61-11.47,5.4,5.4,0,0,0-.64-2,4.18,4.18,0,0,0-1.42-1.18,2.84,2.84,0,0,1-1.62-2.57,2.74,2.74,0,0,1,1-2.23,7.33,7.33,0,0,1,3.24-1.27,39.5,39.5,0,0,1,7.4-.58,19.52,19.52,0,0,1,6.73.87,2.9,2.9,0,0,1,2,2.89,2.52,2.52,0,0,1-.3,1.34A8.07,8.07,0,0,1,281,52.39a4.12,4.12,0,0,0-.85,1.94,12.11,12.11,0,0,0-.39,3q0,2.43,1.1,2.43a1.88,1.88,0,0,0,1.28-.58,36.56,36.56,0,0,0,2.5-2.89q2.17-2.69,2.17-3.67a3.85,3.85,0,0,0-.55-1.56,2.91,2.91,0,0,1-.38-1.33,3.1,3.1,0,0,1,2.31-3q2.31-.88,7.89-0.88a27.41,27.41,0,0,1,6.59.58q2.63,0.72,2.63,3.06a3,3,0,0,1-.55,1.72,2.46,2.46,0,0,1-1.36,1,11.94,11.94,0,0,1-2.8.23,6.36,6.36,0,0,0-2.3.36A7.67,7.67,0,0,0,296.3,54.3Z" class="hello" fill="@{fill-color}" />
+								<path d="M324.54,45.8a32.06,32.06,0,0,1,6.21.58q3.93,0.78,3.93,3.32a1.78,1.78,0,0,1-.39,1.26,8.45,8.45,0,0,1-2,1.23,3.76,3.76,0,0,0-1.75,2.92,58.41,58.41,0,0,0-.42,8.78q0,11,.55,13.67a2.79,2.79,0,0,0,.62,1.29,5.28,5.28,0,0,0,1.46,1,2.74,2.74,0,0,1,1.91,2.51q0,2.31-3.53,3.18a40.27,40.27,0,0,1-9.33.93q-9.42,0-9.42-3.58,0-1.3,1.85-2.43A3.38,3.38,0,0,0,315.93,78a109,109,0,0,0,.55-14q0-7.4-.75-9.48a4.29,4.29,0,0,0-1.94-2.14,6.92,6.92,0,0,1-1.59-1.3,2.09,2.09,0,0,1-.41-1.33,2.24,2.24,0,0,1,1.2-2,13.66,13.66,0,0,1,4.23-1.32A37.25,37.25,0,0,1,324.54,45.8Z" class="hello" fill="@{fill-color}" />
+								<path d="M349.27,85.85h-2.08q-1.82,0-4.07.17-1.42.11-2,.12a5.16,5.16,0,0,1-3.15-.9,2.77,2.77,0,0,1-1.21-2.34,2.2,2.2,0,0,1,.53-1.58,3.87,3.87,0,0,1,1.75-.91,2.43,2.43,0,0,0,1.56-.94,7,7,0,0,0,.64-2.53q0.23-2.17.42-8.44t0.19-12.45a9,9,0,0,0-.38-3.24,2.86,2.86,0,0,0-1.76-1.3,2.65,2.65,0,0,1-2-2.57,2.45,2.45,0,0,1,1.37-2.21,7.67,7.67,0,0,1,3.83-.8l1.91,0q2.43,0.09,3.53.09,4.13,0,9.33-.26,1.1-.06,2.74-0.06a29.54,29.54,0,0,1,10.46,1.5,16.29,16.29,0,0,1,8.61,7.57A22.82,22.82,0,0,1,382.09,66a23.32,23.32,0,0,1-1,6.54,20.15,20.15,0,0,1-2.57,5.68A17.68,17.68,0,0,1,369.32,85a23.25,23.25,0,0,1-7.4,1.16l-3.5-.12-3-.09Q351.93,85.85,349.27,85.85Zm6.07-31.32V76.89a3.53,3.53,0,0,0,.78,2.59,3.63,3.63,0,0,0,2.6.77q8.44,0,8.44-12.83,0-7.08-2-11a7.57,7.57,0,0,0-7.34-4.31,2.76,2.76,0,0,0-1.95.55A2.5,2.5,0,0,0,355.34,54.53Z" class="hello" fill="@{fill-color}" />
+								<path d="M401.8,45.6a28.19,28.19,0,0,1,7.8,1.47,3.37,3.37,0,0,0,.93.17,8.79,8.79,0,0,0,1.73-.52,2.77,2.77,0,0,1,1-.17q1.93,0,4.09,3.06a10.25,10.25,0,0,1,2.15,5.84,4,4,0,0,1-1,2.73,3,3,0,0,1-2.35,1.11,3.42,3.42,0,0,1-1.88-.46,32.3,32.3,0,0,1-3.18-2.74q-3.47-3.24-6.82-3.24a4,4,0,0,0-2.59.78,2.5,2.5,0,0,0-1,2.05q0,2.51,4.42,3.79A65,65,0,0,1,412.81,62q7.37,3.58,7.37,10.55a12.17,12.17,0,0,1-5,10.05q-5.14,4-13.44,4a37.2,37.2,0,0,1-7.8-.88A18.58,18.58,0,0,1,388,83.68q-1.39-.92-2.5-4a17.89,17.89,0,0,1-1.11-6.05,3.36,3.36,0,0,1,.58-2.14,2.22,2.22,0,0,1,1.82-.93,2.87,2.87,0,0,1,2.11,1.13,42.31,42.31,0,0,1,2.86,4.07,7.82,7.82,0,0,0,3.39,2.69,11.39,11.39,0,0,0,4.81,1.07,6.71,6.71,0,0,0,3.47-.79,2.34,2.34,0,0,0,1.33-2,2.5,2.5,0,0,0-1-2,10.56,10.56,0,0,0-3.38-1.56,45.3,45.3,0,0,1-6.3-2.38A19.06,19.06,0,0,1,390,68q-4.57-4-4.57-9.19a11.1,11.1,0,0,1,1.18-5A12.37,12.37,0,0,1,390,49.68,17.81,17.81,0,0,1,401.8,45.6Z" class="hello" fill="@{fill-color}" />
+							</svg>
+						</a>
+					</div>
+				</div>
+			</div>
+
+			<div class="topic topic-5" data-topic-panel="inactive">
+				<div class="column">
+					<div class="nav-menu whats-new">
+	<span class="ico-menu whats-new-icon"></span>
+	<span>
+		<h3><a href="/about/new/">What's New?</a></h3>
+		<ul class="header-whats-new">
+			<li><a href="/electricity/wholesale/">Wholesale Electricity Market Data</a></li><li class="date">Nov 25, 2026</li><li><a href="/electricity/monthly/">Electric Power Monthly</a></li><li class="date">Nov 24, 2026</li><li><a href="/totalenergy/data/monthly/">Monthly Energy Review</a></li><li class="date">Nov 24, 2026</li>		</ul>
+	</span>
+</div>				</div>
+				<div class="column">
+					<div class="press-room">
+						<span class="ico-menu press-room-icon"></span>
+						<span>
+							<h3>
+								<a href="/pressroom/" title="Press Room">Press Room</a>
+							</h3>
+							<ul>
+								<li>
+									<a href="/pressroom/releases.php" title="Press Releases">Press Releases</a>
+								</li>
+								<li>
+									<a href="/pressroom/testimony.php" title="Congressional Testimony">Congressional Testimony</a>
+								</li>
+								<li>
+									<a href="/pressroom/presentations.php" title="Presentations">Presentations</a>
+								</li>
+								<li>
+									<a href="/pressroom/events/" title="Events">Events</a>
+								</li>
+							</ul>
+						</span>
+					</div>
+
+				</div>
+			</div>
+		</div>
+	</div>
+</div><script src="/global/scripts/global.min.js?v=09.02.26"></script>
+</body>
+
+</html>

@@ -1,0 +1,36 @@
+{
+  "base_model": "Qwen/Qwen3.5-9B",
+  "base_dtype": "NF4 double quant + BF16 embeddings/head",
+  "checkpoint": {
+    "revision": "220c703421073067939e7ad5cd733b5a85e07118"
+  },
+  "device": "NVIDIA RTX 4070 Laptop",
+  "train_rows": 65468,
+  "epochs": 1,
+  "planned_optimizer_steps": 32734,
+  "train_seed": 20261126,
+  "sequence_tokens": 512,
+  "microbatch": 1,
+  "gradient_accumulation": 2,
+  "optimizer": "AdamW",
+  "peak_lr": 0.0001,
+  "warmup_steps": 100,
+  "weight_decay": 0.01,
+  "max_grad_norm": 1.0,
+  "adapter_rank": 16,
+  "adapter_alpha": 32,
+  "adapter_dropout": 0.05,
+  "adapter_block_zero_based": 31,
+  "adapter_targets": [
+    "q_proj",
+    "k_proj",
+    "v_proj",
+    "o_proj",
+    "gate_proj",
+    "up_proj",
+    "down_proj"
+  ],
+  "validation_rows_per_task": 16,
+  "validation_seed": 20261127,
+  "checkpoint_steps": 200
+}

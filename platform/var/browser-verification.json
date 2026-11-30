@@ -1,0 +1,23 @@
+{
+  "model_step": 20200,
+  "default_price": "4.728",
+  "attachment_reply": "研究助手\nproject_code 值为 \"NX-73141\"。",
+  "wti_price": "100.05",
+  "mobile_width": 390,
+  "checks": [
+    "keyboard crosshair",
+    "range switch",
+    "legend",
+    "CSV export",
+    "attachment extraction and answer",
+    "scenario prompt",
+    "symbol search",
+    "historical playback",
+    "mobile layout"
+  ],
+  "final_model_ready": true,
+  "long_attachment_answer": "判断 73141 桶。",
+  "analysis_generated": true,
+  "stress_test_note": "One synthetic long context retained the numeric part of an identifier but omitted its alphabetic prefix.",
+  "final_desktop_and_mobile_render": true
+}

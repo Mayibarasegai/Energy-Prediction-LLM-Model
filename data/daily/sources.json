@@ -1,0 +1,15 @@
+{
+  "downloaded_at": "2026-11-27T08:55:03.096012+00:00",
+  "files": {
+    "eia_petroleum_daily.xls": {
+      "url": "https://www.eia.gov/dnav/pet/xls/PET_PRI_SPT_S1_D.xls",
+      "sha256": "13637c60a638f8a2192d7b787db18020f115945af1b4475860a3c8c978a938b8",
+      "bytes": 3406848
+    },
+    "eia_henry_hub_daily.xls": {
+      "url": "https://www.eia.gov/dnav/ng/hist_xls/RNGWHHDd.xls",
+      "sha256": "07e6d824468acb67ddae87ad2d8eba3789b1d5b5d9e4d15e92eec2641e4e15ce",
+      "bytes": 296448
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "phase": "completed",
+  "step": 32734,
+  "truncated_train_rows": 12,
+  "best": {
+    "step": 20200,
+    "score": 0.4542104253344267,
+    "checkpoint": "checkpoint-020200",
+    "evaluated_at": "2026-11-26T21:27:58.148892+00:00"
+  },
+  "updated": "2026-11-27T03:52:45.047509+00:00"
+}

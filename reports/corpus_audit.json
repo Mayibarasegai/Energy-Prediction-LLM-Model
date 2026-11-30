@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "unique_rows": 100000,
+  "tasks": {
+    "forecast": 42000,
+    "scenario": 15000,
+    "numerical": 31135,
+    "qa": 11865
+  },
+  "label_types": {
+    "historical_actual": 42000,
+    "synthetic_assumption": 15000,
+    "computed_from_observations": 34029,
+    "human_annotated_financial_qa": 8135,
+    "public_reference": 836
+  },
+  "catalog_series": 51,
+  "series_used_for_forecasts": 47,
+  "unique_forecast_series_origin_horizon": 42000,
+  "distinct_finqa_group_ids": 799,
+  "checks": [
+    "JSON schema and unique prompts",
+    "split file hashes",
+    "all historical forecast target values",
+    "numeric formula recomputation",
+    "all feature cutoff dates",
+    "no historical period reused across splits",
+    "FinQA report groups disjoint across splits"
+  ]
+}

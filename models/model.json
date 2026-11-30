@@ -1,0 +1,10 @@
+{
+  "base": "https://huggingface.co/Qwen/Qwen3.5-9B",
+  "quantization": "published lmstudio-community Q4_K_M, text-only GGUF",
+  "revision": "1379f25c6b505a3fc737bd7818cb09389cf807c1",
+  "url": "https://huggingface.co/lmstudio-community/Qwen3.5-9B-GGUF/resolve/1379f25c6b505a3fc737bd7818cb09389cf807c1/Qwen3.5-9B-Q4_K_M.gguf",
+  "mirror": "https://www.modelscope.cn/api/v1/models/lmstudio-community/Qwen3.5-9B-GGUF/repo?Revision=master&FilePath=Qwen3.5-9B-Q4_K_M.gguf",
+  "license": "Apache-2.0",
+  "bytes": 5627044256,
+  "sha256": "cd76ec205963b3b33350093e6904d9de16c4e666fd104e1f632d25c7f15f2a13"
+}

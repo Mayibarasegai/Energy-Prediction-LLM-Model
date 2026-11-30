@@ -1,0 +1,23 @@
+Exception in thread Thread-2 (_readerthread):
+Traceback (most recent call last):
+  File "D:\Anaconda3\envs\ai_scientist\Lib\threading.py", line 1045, in _bootstrap_inner
+    self.run()
+  File "D:\Anaconda3\envs\ai_scientist\Lib\threading.py", line 982, in run
+    self._target(*self._args, **self._kwargs)
+  File "D:\Anaconda3\envs\ai_scientist\Lib\subprocess.py", line 1599, in _readerthread
+    buffer.append(fh.read())
+                  ^^^^^^^^^
+  File "<frozen codecs>", line 322, in decode
+UnicodeDecodeError: 'utf-8' codec can't decode byte 0xb2 in position 7: invalid start byte
+W1126 18:47:51.645000 38892 site-packages\torch\utils\flop_counter.py:29] triton not found; flop counting will not work for triton kernels
+The fast path is not available because one of the required library is not installed. Falling back to torch implementation. To install follow https://github.com/fla-org/flash-linear-attention#installation and https://github.com/Dao-AILab/causal-conv1d
+Traceback (most recent call last):
+  File "H:\Case-Energy Prediction\finetuned-model\train.py", line 375, in <module>
+    train(args.smoke)
+  File "H:\Case-Energy Prediction\finetuned-model\train.py", line 268, in train
+    core, tokenizer = load_base()
+                      ^^^^^^^^^^^
+  File "H:\Case-Energy Prediction\finetuned-model\train.py", line 98, in load_base
+    with safe_open(BASE / "model.safetensors", framework="pt", device="cpu") as source:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: 页面文件太小，无法完成操作。 (os error 1455)
