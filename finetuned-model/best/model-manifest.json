@@ -12,8 +12,8 @@
   "files": [
     {
       "path": "adapter_config.json",
-      "bytes": 1105,
-      "sha256": "58954e07f34f34856b39de979a9507b5967b8a3952675e955b70b48e1f998c2a"
+      "bytes": 1058,
+      "sha256": "57595418ea4f874d3821e4a586e8263f5bae09110dfe5666ee0af67b5c38effa"
     },
     {
       "path": "adapter_model.safetensors",
@@ -22,8 +22,8 @@
     },
     {
       "path": "evaluation.json",
-      "bytes": 470,
-      "sha256": "0f214736e687d71a7df2a5580a9db15fda62a0fd6668b47e314f21f8b9365f9f"
+      "bytes": 446,
+      "sha256": "60e7682e602c79b6fa6ef9dc7c9b16857f6cf9a531207013cfe17d59ede9de35"
     },
     {
       "path": "gguf/energy-lora-20200-17bffc281a.gguf",
@@ -32,8 +32,8 @@
     },
     {
       "path": "selection.json",
-      "bytes": 146,
-      "sha256": "417a9682a9e9601dbcce3e7819c1950eed18288bb318af19d55af17cab903179"
+      "bytes": 141,
+      "sha256": "6a06efb6f14a90d7eb9024ae74557ed575c345bd28913fc3292d51c66eee8dd7"
     }
   ]
 }
